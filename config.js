@@ -1,15 +1,13 @@
-// Preencha com os dados do SEU projeto Firebase.
-// Estes valores são identificadores públicos do app web, não senhas.
+// Identificadores públicos do app web Firebase (não são senhas).
 // A proteção real fica nas regras do Firestore (firestore.rules).
 export const firebaseConfig = {
-  apiKey: "COLE_AQUI",
-  authDomain: "SEU-PROJETO.firebaseapp.com",
-  projectId: "SEU-PROJETO",
-  storageBucket: "SEU-PROJETO.firebasestorage.app",
-  messagingSenderId: "COLE_AQUI",
-  appId: "COLE_AQUI"
+  apiKey: "AIzaSyAQWgitT7zQkFpbWvXEqN8524Oe0zwBJms",
+  authDomain: "questoes-ineditas-perfil-4.firebaseapp.com",
+  projectId: "questoes-ineditas-perfil-4",
+  storageBucket: "questoes-ineditas-perfil-4.firebasestorage.app",
+  messagingSenderId: "642691833747",
+  appId: "1:642691833747:web:c468a69eca610fce5c9266"
 };
 
-// Troque pelo único e-mail Google autorizado.
-// Use exatamente o mesmo e-mail em firestore.rules.
-export const ALLOWED_EMAIL = "seu-email@gmail.com";
+// Único e-mail Google autorizado (mesmo de firestore.rules).
+export const ALLOWED_EMAIL = "joaopaulozx123@gmail.com";
