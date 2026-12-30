@@ -1,0 +1,426 @@
+import { initializeApp } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js";
+import {
+  getAuth,
+  GoogleAuthProvider,
+  signInWithPopup,
+  signOut,
+  onAuthStateChanged,
+  setPersistence,
+  browserLocalPersistence
+} from "https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js";
+import {
+  getFirestore,
+  doc,
+  getDoc,
+  setDoc,
+  serverTimestamp
+} from "https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js";
+import { firebaseConfig, ALLOWED_EMAIL } from "./config.js";
+import { BLOCOS, ITENS, QUESTOES } from "./questions.js";
+
+const LETRAS = ["a", "b", "c", "d", "e"];
+const gate = document.getElementById("auth-gate");
+const appEl = document.getElementById("app");
+const loginBtn = document.getElementById("login-google");
+const authStatus = document.getElementById("auth-status");
+const authErro = document.getElementById("auth-erro");
+const syncStatus = document.getElementById("sync-status");
+
+let auth = null;
+let db = null;
+let usuario = null;
+let estado = {}; // codigo -> {s, c, ok, t}
+let montado = false;
+let timerSalvar = null;
+let ultimoHashSalvo = "";
+let salvando = false;
+let pendente = false;
+
+function configurado() {
+  return firebaseConfig.apiKey !== "COLE_AQUI"
+    && firebaseConfig.projectId !== "SEU-PROJETO"
+    && ALLOWED_EMAIL !== "seu-email@gmail.com";
+}
+
+function chaveCache() {
+  return usuario ? `ineditas-perfil4:${usuario.uid}` : "ineditas-perfil4:anon";
+}
+
+function lerCache() {
+  try {
+    return JSON.parse(localStorage.getItem(chaveCache()) || "{}");
+  } catch {
+    return {};
+  }
+}
+
+function gravarCache() {
+  try {
+    localStorage.setItem(chaveCache(), JSON.stringify(estado));
+  } catch {
+    // Cache local é só economia/conforto; o Firestore continua sendo a fonte.
+  }
+}
+
+function hashEstado() {
+  return JSON.stringify(estado);
+}
+
+function marcarSync(texto) {
+  if (syncStatus) syncStatus.textContent = texto;
+}
+
+// Economia de cota (Spark):
+// - nenhuma leitura em tempo real (sem listener em tempo real);
+// - 1 leitura do documento de progresso ao entrar;
+// - escrita agrupada com debounce, só se algo mudou;
+// - cache local para abrir rápido e não reler o banco à toa.
+function agendarSalvar() {
+  gravarCache();
+  if (!usuario || !db) return;
+  if (hashEstado() === ultimoHashSalvo) return;
+  marcarSync("Alterações aguardando salvamento…");
+  clearTimeout(timerSalvar);
+  timerSalvar = setTimeout(salvarAgora, 2500);
+}
+
+async function salvarAgora() {
+  if (!usuario || !db) return;
+  const hash = hashEstado();
+  if (hash === ultimoHashSalvo) return;
+  if (salvando) {
+    pendente = true;
+    return;
+  }
+  salvando = true;
+  marcarSync("Salvando progresso…");
+  try {
+    const ref = doc(db, "users", usuario.uid, "progress", "main");
+    await setDoc(ref, {
+      email: usuario.email,
+      answers: estado,
+      updatedAt: serverTimestamp()
+    }, { merge: true });
+    ultimoHashSalvo = hash;
+    marcarSync("Progresso salvo na sua conta.");
+  } catch (e) {
+    console.error(e);
+    marcarSync("Não consegui salvar agora; ficou guardado neste navegador.");
+  } finally {
+    salvando = false;
+    if (pendente) {
+      pendente = false;
+      agendarSalvar();
+    }
+  }
+}
+
+async function carregarProgresso() {
+  const cache = lerCache();
+  estado = cache && typeof cache === "object" ? cache : {};
+  try {
+    const ref = doc(db, "users", usuario.uid, "progress", "main");
+    const snap = await getDoc(ref); // única leitura por login
+    const remoto = snap.exists() ? (snap.data().answers || {}) : {};
+    // Mescla por questão usando o carimbo t: vence o mais recente.
+    const codigos = new Set([...Object.keys(remoto), ...Object.keys(estado)]);
+    const mesclado = {};
+    codigos.forEach((codigo) => {
+      const r = remoto[codigo];
+      const l = estado[codigo];
+      if (r && l) mesclado[codigo] = (l.t || 0) > (r.t || 0) ? l : r;
+      else mesclado[codigo] = r || l;
+    });
+    estado = mesclado;
+    ultimoHashSalvo = JSON.stringify(remoto);
+    gravarCache();
+    marcarSync("Progresso carregado da sua conta.");
+    if (hashEstado() !== ultimoHashSalvo) agendarSalvar();
+  } catch (e) {
+    console.error(e);
+    marcarSync("Usando o progresso guardado neste navegador.");
+  }
+}
+
+function md(texto) {
+  let t = String(texto || "")
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  t = t.replace(/`([^`]+)`/g, "<code>$1</code>");
+  t = t.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+  t = t.replace(/\*([^*]+)\*/g, "<em>$1</em>");
+  t = t.replace(/(https?:\/\/[^\s)]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
+  t = t.replace(/\n/g, "<br>");
+  return t;
+}
+
+function el(tag, classe, texto) {
+  const e = document.createElement(tag);
+  if (classe) e.className = classe;
+  if (texto != null) e.textContent = texto;
+  return e;
+}
+
+function estadoQuestao(q) {
+  return estado[q.codigo] || { s: -1, c: false, ok: false, t: 0 };
+}
+
+function definirEstado(q, patch) {
+  estado[q.codigo] = { ...estadoQuestao(q), ...patch, t: Date.now() };
+  agendarSalvar();
+}
+
+function montar() {
+  if (montado) {
+    QUESTOES.forEach(aplicarEstado);
+    atualizarPlacar();
+    return;
+  }
+  montado = true;
+  const nav = document.getElementById("nav-blocos");
+  const caixa = document.getElementById("questoes");
+  Object.keys(BLOCOS).forEach((n) => {
+    const qtd = QUESTOES.filter((q) => q.item.split(".")[0] === n).length;
+    const link = el("a", null, `Bloco ${n} · ${qtd}`);
+    link.href = `#bloco-${n}`;
+    nav.appendChild(link);
+  });
+
+  let blocoAtual = null;
+  ITENS.forEach((item) => {
+    const questoesItem = QUESTOES.filter((q) => q.item === item.num);
+    if (!questoesItem.length) return;
+    if (item.bloco !== blocoAtual) {
+      blocoAtual = item.bloco;
+      const divisor = el("div", "divisor-bloco");
+      divisor.id = `bloco-${item.bloco}`;
+      divisor.appendChild(el("h2", null, BLOCOS[item.bloco][0]));
+      divisor.appendChild(el("p", null, BLOCOS[item.bloco][1]));
+      const pills = el("div", "itens-bloco");
+      ITENS.filter((i) => i.bloco === item.bloco && QUESTOES.some((q) => q.item === i.num))
+        .forEach((i) => {
+          const a = el("a", null, i.num);
+          a.href = `#item-${i.num.replace(".", "-")}`;
+          pills.appendChild(a);
+        });
+      divisor.appendChild(pills);
+      caixa.appendChild(divisor);
+    }
+    const secao = el("section", "item");
+    secao.id = `item-${item.num.replace(".", "-")}`;
+    const h2 = el("h2");
+    h2.appendChild(el("span", "num", `${item.num} `));
+    h2.appendChild(document.createTextNode(item.titulo));
+    secao.appendChild(h2);
+    secao.appendChild(el("p", "edital",
+      questoesItem.length === 1 ? "1 questão inédita neste item." : `${questoesItem.length} questões inéditas neste item.`));
+    questoesItem.forEach((q) => secao.appendChild(montarQuestao(q)));
+    caixa.appendChild(secao);
+  });
+
+  document.getElementById("busca-codigo").addEventListener("submit", (ev) => {
+    ev.preventDefault();
+    const bruto = document.getElementById("campo-codigo").value.trim().toUpperCase().replace(/\s+/g, "");
+    const erro = document.getElementById("busca-erro");
+    const q = QUESTOES.find((x) => x.codigo === bruto);
+    if (!q) {
+      erro.textContent = bruto ? `Código ${bruto} não está na página.` : "Digite o código, por exemplo 7.5-D.";
+      return;
+    }
+    erro.textContent = "";
+    document.getElementById(q.ancora)?.scrollIntoView({ behavior: "smooth", block: "start" });
+    history.replaceState(null, "", `#${q.ancora}`);
+  });
+
+  document.getElementById("reiniciar-tudo").addEventListener("click", () => {
+    if (!confirm("Apagar todas as marcações e recomeçar?")) return;
+    estado = {};
+    QUESTOES.forEach(aplicarEstado);
+    atualizarPlacar();
+    agendarSalvar();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  QUESTOES.forEach(aplicarEstado);
+  atualizarPlacar();
+  if (location.hash) {
+    const alvo = document.getElementById(location.hash.slice(1));
+    if (alvo) setTimeout(() => alvo.scrollIntoView(), 80);
+  }
+}
+
+function montarQuestao(q) {
+  const art = el("article", "questao");
+  art.id = q.ancora;
+  const topo = el("div", "q-topo");
+  topo.appendChild(el("span", "codigo", `Questão inédita ${q.codigo}`));
+  topo.appendChild(el("span", "rotulo", "Muse · estilo FGV"));
+  art.appendChild(topo);
+  const enun = el("p", "enunciado");
+  enun.innerHTML = md(q.enunciado);
+  art.appendChild(enun);
+
+  const grupo = el("div", "alternativas");
+  grupo.setAttribute("role", "radiogroup");
+  const botoes = q.alternativas.map((texto, i) => {
+    const b = el("button", "alt");
+    b.type = "button";
+    b.setAttribute("role", "radio");
+    b.setAttribute("aria-checked", "false");
+    b.appendChild(el("span", "letra", LETRAS[i]));
+    const rot = el("span");
+    rot.innerHTML = md(texto);
+    b.appendChild(rot);
+    b.addEventListener("click", () => {
+      if (estadoQuestao(q).c) return;
+      definirEstado(q, { s: i });
+      aplicarEstado(q);
+    });
+    grupo.appendChild(b);
+    return b;
+  });
+  art.appendChild(grupo);
+
+  const acoes = el("div", "acoes");
+  const conferir = el("button", "conferir", "Conferir");
+  conferir.type = "button";
+  const dica = el("span", "dica");
+  const refazer = el("button", "refazer", "Tentar de novo");
+  refazer.type = "button";
+  refazer.hidden = true;
+  acoes.append(conferir, dica, refazer);
+  art.appendChild(acoes);
+  const resultado = el("div");
+  art.appendChild(resultado);
+
+  conferir.addEventListener("click", () => {
+    const st = estadoQuestao(q);
+    if (st.c || st.s < 0) return;
+    definirEstado(q, { c: true, ok: st.s === q.gabarito });
+    aplicarEstado(q);
+    atualizarPlacar();
+  });
+  refazer.addEventListener("click", () => {
+    delete estado[q.codigo];
+    agendarSalvar();
+    aplicarEstado(q);
+    atualizarPlacar();
+  });
+
+  art._partes = { botoes, conferir, dica, refazer, resultado };
+  return art;
+}
+
+function aplicarEstado(q) {
+  const art = document.getElementById(q.ancora);
+  if (!art?._partes) return;
+  const { botoes, conferir, dica, refazer, resultado } = art._partes;
+  const st = estadoQuestao(q);
+  botoes.forEach((b, j) => {
+    b.disabled = !!st.c;
+    b.classList.toggle("selecionada", !st.c && st.s === j);
+    b.classList.toggle("correta", !!st.c && j === q.gabarito);
+    b.classList.toggle("errada", !!st.c && j === st.s && j !== q.gabarito);
+    b.setAttribute("aria-checked", st.s === j ? "true" : "false");
+  });
+  conferir.disabled = !!st.c || st.s < 0;
+  conferir.textContent = st.c ? "Conferida" : "Conferir";
+  dica.textContent = st.c ? "" : (st.s >= 0
+    ? `Você marcou a letra ${LETRAS[st.s]}. Confira quando estiver seguro.`
+    : "Marque uma alternativa para conferir.");
+  refazer.hidden = !st.c;
+  resultado.innerHTML = "";
+  if (st.c) {
+    const res = el("div", `resultado ${st.ok ? "acertou" : "errou"}`);
+    res.setAttribute("role", "status");
+    res.appendChild(el("p", "veredito", st.ok
+      ? `Você acertou — gabarito: ${LETRAS[q.gabarito]}.`
+      : `Não foi dessa vez — você marcou ${LETRAS[st.s]}, gabarito: ${LETRAS[q.gabarito]}.`));
+    const com = el("p", "comentario");
+    com.appendChild(el("strong", null, "Gabarito comentado: "));
+    const texto = el("span");
+    texto.innerHTML = md(q.comentario);
+    com.appendChild(texto);
+    res.appendChild(com);
+    resultado.appendChild(res);
+  }
+}
+
+function atualizarPlacar() {
+  let conferidas = 0;
+  let acertos = 0;
+  QUESTOES.forEach((q) => {
+    const st = estadoQuestao(q);
+    if (st.c) {
+      conferidas++;
+      if (st.ok) acertos++;
+    }
+  });
+  const total = QUESTOES.length;
+  document.getElementById("placar").innerHTML =
+    `${conferidas} de ${total} conferidas <span>· ${acertos} ${acertos === 1 ? "acerto" : "acertos"}</span>`;
+  document.getElementById("trilho-preenchimento").style.width = `${(conferidas / total) * 100}%`;
+  const fim = document.getElementById("fechamento");
+  fim.className = conferidas === total ? "fechamento visivel" : "fechamento";
+  fim.innerHTML = conferidas === total
+    ? `<p class="nota">${acertos} de ${total}</p><p>As ${total} foram conferidas. Volte aos itens em que errou e tente de novo depois.</p>`
+    : "";
+}
+
+async function iniciar() {
+  if (!configurado()) {
+    authStatus.textContent = "Falta configurar o Firebase em config.js. Veja o README.";
+    loginBtn.disabled = true;
+    return;
+  }
+  const app = initializeApp(firebaseConfig);
+  auth = getAuth(app);
+  db = getFirestore(app);
+  await setPersistence(auth, browserLocalPersistence); // login automático nas próximas visitas
+
+  loginBtn.addEventListener("click", async () => {
+    authErro.textContent = "";
+    loginBtn.disabled = true;
+    try {
+      const provider = new GoogleAuthProvider();
+      provider.setCustomParameters({ prompt: "select_account" });
+      await signInWithPopup(auth, provider);
+    } catch (e) {
+      console.error(e);
+      authErro.textContent = "Não consegui entrar. Confira se o domínio do GitHub Pages foi autorizado no Firebase.";
+    } finally {
+      loginBtn.disabled = false;
+    }
+  });
+
+  document.getElementById("logout").addEventListener("click", async () => {
+    await salvarAgora();
+    await signOut(auth);
+  });
+
+  onAuthStateChanged(auth, async (user) => {
+    if (!user) {
+      usuario = null;
+      gate.hidden = false;
+      appEl.hidden = true;
+      authStatus.textContent = "Entre uma vez; depois o login fica automático neste navegador.";
+      return;
+    }
+    const email = (user.email || "").toLowerCase();
+    if (email !== ALLOWED_EMAIL.toLowerCase()) {
+      authErro.textContent = `A conta ${user.email} não está autorizada.`;
+      await signOut(auth);
+      return;
+    }
+    usuario = user;
+    document.getElementById("usuario-email").textContent = user.email;
+    await carregarProgresso();
+    gate.hidden = true;
+    appEl.hidden = false;
+    montar();
+  });
+}
+
+iniciar().catch((e) => {
+  console.error(e);
+  authStatus.textContent = "Erro ao iniciar. Confira config.js e o README.";
+});

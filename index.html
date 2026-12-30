@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:,">
+  <title>Questões inéditas Perfil 4</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <section id="auth-gate" class="auth-gate">
+    <div class="auth-card">
+      <p class="bloco">BACEN · Perfil 4 — Segurança Cibernética</p>
+      <h1>Questões inéditas</h1>
+      <p>Entre com a conta Google autorizada. Depois do primeiro login, a sessão fica salva neste navegador e entra automaticamente.</p>
+      <button id="login-google" class="google-btn" type="button">Entrar com Google</button>
+      <p id="auth-status" role="status">Verificando sessão…</p>
+      <p id="auth-erro" class="auth-erro" role="alert"></p>
+    </div>
+  </section>
+  <main id="app" hidden>
+    <header class="intro">
+      <p class="bloco">BACEN · Perfil 4 — Segurança Cibernética · Blocos 1 a 8</p>
+      <h1>Questões inéditas em estilo FGV</h1>
+      <p>São 234 questões. Marque uma alternativa, confira e só então veja o gabarito comentado. Suas marcações e seu progresso ficam salvos na sua conta.</p>
+      <div class="aviso"><strong>Não são questões de banca.</strong> São questões inéditas do Muse, escritas no estilo da FGV. O gabarito que vale na prova é o da FGV.</div>
+      <div class="usuario-barra">
+        <span><strong id="usuario-email"></strong><br><small id="sync-status" class="sync">Progresso carregado.</small></span>
+        <button id="logout" class="reiniciar" type="button">Sair</button>
+      </div>
+    </header>
+    <div class="barra">
+      <div class="progresso-linha">
+        <div class="placar" id="placar">0 de 234 conferidas <span>· 0 acertos</span></div>
+        <button type="button" class="reiniciar" id="reiniciar-tudo">Recomeçar tudo</button>
+      </div>
+      <div class="trilho" aria-hidden="true"><div id="trilho-preenchimento"></div></div>
+      <nav class="itens" aria-label="Blocos do edital" id="nav-blocos"></nav>
+      <form class="busca" id="busca-codigo">
+        <label for="campo-codigo">Código do PDF</label>
+        <input id="campo-codigo" type="text" autocomplete="off" placeholder="ex.: 7.5-D">
+        <button type="submit">Ir à questão</button>
+        <span class="busca-erro" id="busca-erro" role="status"></span>
+      </form>
+    </div>
+    <div id="questoes"></div>
+    <div class="fechamento" id="fechamento" role="status"></div>
+    <footer><span>234 inéditas dos blocos 1 a 8.</span><span>Feito pelo Muse IA.</span></footer>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

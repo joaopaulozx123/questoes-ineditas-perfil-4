@@ -1,0 +1,25 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Troque pelo único e-mail Google autorizado.
+    // Use exatamente o mesmo e-mail de config.js.
+    function autorizado() {
+      return request.auth != null
+        && request.auth.token.email_verified == true
+        && request.auth.token.email == "seu-email@gmail.com";
+    }
+
+    // Um único documento de progresso por usuário:
+    // users/{uid}/progress/main
+    match /users/{userId}/progress/main {
+      allow read, create, update, delete:
+        if autorizado() && request.auth.uid == userId;
+    }
+
+    // Todo o resto fica fechado.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
