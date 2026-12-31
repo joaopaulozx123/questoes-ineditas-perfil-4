@@ -73,5 +73,7 @@
     <footer><span>154 inéditas — Contabilidade 62, Supervisão 82, Direito Administrativo 10.</span><span>Feito pelo Muse IA.</span></footer>
   </main>
   <script type="module" src="./app.js"></script>
+<button id="voltar-topo" type="button" aria-label="Voltar ao topo" style="position:fixed;right:14px;bottom:14px;width:40px;height:40px;border-radius:50%;border:1px solid var(--linha,#ccc);background:var(--cartao,#fff);color:inherit;opacity:0;pointer-events:none;transition:opacity .2s;cursor:pointer;font-size:18px;z-index:50">↑</button>
+<script>addEventListener('scroll',()=>{const b=document.getElementById('voltar-topo');const m=scrollY>600;b.style.opacity=m?'0.85':'0';b.style.pointerEvents=m?'auto':'none'});document.getElementById('voltar-topo').addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));</script>
 </body>
 </html>
