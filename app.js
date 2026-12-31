@@ -416,7 +416,7 @@ function aplicarEstado(q) {
         var hoje = new Date();
         var dataBR = hoje.toLocaleDateString("pt-BR");
         var linhas = [];
-        linhas.push("Relatório das questões erradas — Questões inéditas Perfil 4 (BACEN, Segurança Cibernética)");
+        linhas.push("Relatório das questões erradas — Questões inéditas Perfil 1 (BACEN, Segurança Cibernética)");
         linhas.push("Gerado em " + dataBR);
         linhas.push("");
         linhas.push("Resumo geral: " + g.conferidas + " de " + g.total + " conferidas, " +
