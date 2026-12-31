@@ -176,6 +176,7 @@ function montar() {
     return;
   }
   montado = true;
+  montarTemaEstatisticas();
   const nav = document.getElementById("nav-blocos");
   const caixa = document.getElementById("questoes");
   Object.keys(BLOCOS).forEach((n) => {
@@ -345,6 +346,152 @@ function aplicarEstado(q) {
   }
 }
 
+      function textoPuro(texto) {
+        return String(texto || "")
+          .replace(/\*\*([^*]+)\*\*/g, "$1")
+          .replace(/\*([^*]+)\*/g, "$1")
+          .replace(/`([^`]+)`/g, "$1")
+          .trim();
+      }
+
+      function tituloItem(num) {
+        var item = ITENS.filter(function (i) { return i.num === num; })[0];
+        return item ? item.titulo : "";
+      }
+
+      function calcularEstatisticas() {
+        var geral = { total: QUESTOES.length, conferidas: 0, acertos: 0, erros: 0 };
+        var porBloco = {};
+        Object.keys(BLOCOS).forEach(function (n) {
+          porBloco[n] = { total: 0, conferidas: 0, acertos: 0, erros: 0 };
+        });
+        QUESTOES.forEach(function (q) {
+          var bloco = q.item.split(".")[0];
+          if (!porBloco[bloco]) porBloco[bloco] = { total: 0, conferidas: 0, acertos: 0, erros: 0 };
+          porBloco[bloco].total++;
+          const st = estadoQuestao(q);
+          if (st.c) {
+            geral.conferidas++; porBloco[bloco].conferidas++;
+            if (st.ok) { geral.acertos++; porBloco[bloco].acertos++; }
+            else { geral.erros++; porBloco[bloco].erros++; }
+          }
+        });
+        return { geral: geral, porBloco: porBloco };
+      }
+
+      function pct(acertos, conferidas) {
+        return conferidas ? Math.round((acertos / conferidas) * 100) + "%" : "—";
+      }
+
+      function atualizarEstatisticas() {
+        var stats = calcularEstatisticas();
+        var g = stats.geral;
+        var restantes = g.total - g.conferidas;
+        document.getElementById("estatisticas-geral").innerHTML =
+          "Conferidas: <strong>" + g.conferidas + " de " + g.total + "</strong> · " +
+          "<span class=\"ok\">" + g.acertos + (g.acertos === 1 ? " acerto" : " acertos") + "</span> · " +
+          "<span class=\"erro\">" + g.erros + (g.erros === 1 ? " erro" : " erros") + "</span> · " +
+          restantes + (restantes === 1 ? " restante" : " restantes") + " · " +
+          "aproveitamento nas conferidas: <strong>" + pct(g.acertos, g.conferidas) + "</strong>";
+        var html = "<table><thead><tr><th>Bloco</th><th>Conferidas</th><th>Acertos</th><th>Erros</th><th>% acerto</th></tr></thead><tbody>";
+        Object.keys(BLOCOS).forEach(function (n) {
+          var b = stats.porBloco[n];
+          html += "<tr><td>Bloco " + n + "</td><td>" + b.conferidas + "/" + b.total + "</td><td>" +
+            b.acertos + "</td><td>" + b.erros + "</td><td>" + pct(b.acertos, b.conferidas) + "</td></tr>";
+        });
+        html += "</tbody></table>";
+        document.getElementById("estatisticas-blocos").innerHTML = html;
+        var btn = document.getElementById("baixar-relatorio");
+        var aviso = document.getElementById("estatisticas-aviso");
+        btn.disabled = g.erros === 0;
+        aviso.textContent = g.erros === 0
+          ? "Nenhuma questão errada conferida ainda."
+          : "O relatório traz as " + g.erros + (g.erros === 1 ? " questão errada" : " questões erradas") +
+            " com enunciado, sua marcação, gabarito e comentário — para mandar ao Muse depois.";
+      }
+
+      function gerarRelatorioErradas() {
+        var stats = calcularEstatisticas();
+        var g = stats.geral;
+        var hoje = new Date();
+        var dataBR = hoje.toLocaleDateString("pt-BR");
+        var linhas = [];
+        linhas.push("Relatório das questões erradas — Questões inéditas Perfil 4 (BACEN, Segurança Cibernética)");
+        linhas.push("Gerado em " + dataBR);
+        linhas.push("");
+        linhas.push("Resumo geral: " + g.conferidas + " de " + g.total + " conferidas, " +
+          g.acertos + (g.acertos === 1 ? " acerto, " : " acertos, ") + g.erros + (g.erros === 1 ? " erro, " : " erros, ") + (g.total - g.conferidas) +
+          " restantes; aproveitamento nas conferidas: " + pct(g.acertos, g.conferidas) + ".");
+        linhas.push("");
+        linhas.push("Por bloco:");
+        Object.keys(BLOCOS).forEach(function (n) {
+          var b = stats.porBloco[n];
+          linhas.push("- Bloco " + n + ": " + b.conferidas + "/" + b.total + " conferidas, " +
+            b.acertos + (b.acertos === 1 ? " acerto, " : " acertos, ") + b.erros + (b.erros === 1 ? " erro, " : " erros, ") + pct(b.acertos, b.conferidas) + " de acerto.");
+        });
+        linhas.push("");
+        linhas.push("Questões erradas (" + g.erros + "):");
+        QUESTOES.forEach(function (q) {
+          var st = estadoQuestao(q);
+          if (!st.c || st.ok) return;
+          linhas.push("");
+          linhas.push("------------------------------------------------------------");
+          linhas.push("Questão " + q.codigo + " — item " + q.item + ": " + tituloItem(q.item));
+          linhas.push("");
+          linhas.push("Enunciado:");
+          linhas.push(textoPuro(q.enunciado));
+          linhas.push("");
+          linhas.push("Você marcou: " + LETRAS[st.s] + ") " + textoPuro(q.alternativas[st.s]));
+          linhas.push("Gabarito: " + LETRAS[q.gabarito] + ") " + textoPuro(q.alternativas[q.gabarito]));
+          linhas.push("");
+          linhas.push("Gabarito comentado:");
+          linhas.push(textoPuro(q.comentario));
+        });
+        linhas.push("");
+        linhas.push("------------------------------------------------------------");
+        linhas.push("Muse, analise minhas questões erradas acima: aponte os temas em que estou mais fraco,");
+        linhas.push("explique os assuntos que eu não dominei e sugira o que reforçar no material.");
+        return linhas.join("\n") + "\n";
+      }
+
+      function baixarRelatorio() {
+        var conteudo = gerarRelatorioErradas();
+        var hoje = new Date();
+        var iso = hoje.getFullYear() + "-" +
+          String(hoje.getMonth() + 1).padStart(2, "0") + "-" +
+          String(hoje.getDate()).padStart(2, "0");
+        var blob = new Blob([conteudo], { type: "text/plain;charset=utf-8" });
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement("a");
+        a.href = url;
+        a.download = "relatorio-erradas-ineditas-perfil4-" + iso + ".txt";
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+      }
+
+      function aplicarTema(tema, salvar) {
+        document.documentElement.dataset.tema = tema;
+        var btn = document.getElementById("alternar-tema");
+        if (btn) {
+          btn.textContent = tema === "escuro" ? "Modo claro" : "Modo escuro";
+          btn.setAttribute("aria-pressed", tema === "escuro" ? "true" : "false");
+          btn.setAttribute("aria-label", tema === "escuro" ? "Mudar para modo claro" : "Mudar para modo escuro");
+        }
+        if (salvar) {
+          try { localStorage.setItem("ineditas-perfil4-tema", tema); } catch (e) {}
+        }
+      }
+
+      function montarTemaEstatisticas() {
+        aplicarTema(document.documentElement.dataset.tema === "escuro" ? "escuro" : "claro", false);
+        document.getElementById("alternar-tema").addEventListener("click", function () {
+          aplicarTema(document.documentElement.dataset.tema === "escuro" ? "claro" : "escuro", true);
+        });
+        document.getElementById("baixar-relatorio").addEventListener("click", baixarRelatorio);
+      }
+
 function atualizarPlacar() {
   let conferidas = 0;
   let acertos = 0;
@@ -359,6 +506,7 @@ function atualizarPlacar() {
   document.getElementById("placar").innerHTML =
     `${conferidas} de ${total} conferidas <span>· ${acertos} ${acertos === 1 ? "acerto" : "acertos"}</span>`;
   document.getElementById("trilho-preenchimento").style.width = `${(conferidas / total) * 100}%`;
+  atualizarEstatisticas();
   const fim = document.getElementById("fechamento");
   fim.className = conferidas === total ? "fechamento visivel" : "fechamento";
   fim.innerHTML = conferidas === total
