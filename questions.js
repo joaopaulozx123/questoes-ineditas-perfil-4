@@ -224,16 +224,16 @@ export const QUESTOES = [
     "codigo": "COSIF-22",
     "item": "1.1",
     "ancora": "cosif-22",
-    "enunciado": "Contador procura no Cosif a função de uma rubrica contábil e os princípios de mensuração que a sustentam. Ele encontra, respectivamente,",
+    "enunciado": "Contador identifica divergência aparente entre um critério consolidado no Cosif e a resolução do CMN que o originou, e propõe aplicar só o Cosif, por ser o manual mais recente e completo. A conduta correta é",
     "alternativas": [
-      "função no Capítulo 2 - Elenco de Contas e princípios/critérios no Capítulo 1 - Normas Básicas.",
-      "ambos no Capítulo 3 - Modelos.",
-      "função no Capítulo 1 e princípios no Capítulo 2.",
-      "ambos apenas na regulamentação original, fora do Cosif.",
-      "função no Capítulo 4 e princípios no Capítulo 3."
+      "não tratar o Cosif como substituto da regulamentação vigente do CMN/BCB, que continua sendo a fonte normativa a observar.",
+      "aplicar o Cosif e desconsiderar a resolução, pois a consolidação revoga a norma original.",
+      "aplicar o critério que gerar maior patrimônio líquido, por ser mais favorável à instituição.",
+      "suspender a escrituração até o BCB republicar o manual sem a divergência.",
+      "aplicar a resolução apenas se ela for posterior à última atualização do Cosif."
     ],
     "gabarito": 0,
-    "comentario": "Cap.2 consolida rubricas e funções; cap.1 consolida princípios, critérios e procedimentos. Cap.3 é modelos; cap.4, documentos complementares recepcionados.\n\nReferência: Cosif cap.0 seção 2; cap.2 Elenco de Contas; cap.3 Documento nº 6\nTrecho exato da norma: “a) Capítulo 1 - Normas Básicas: consolida os princípios, os critérios e os procedimentos contábeis estabelecidos na regulamentação emanada do Conselho Monetário Nacional ou do Banco Central do Brasil; b) Capítulo 2 - Elenco de Contas: consolida as rubricas contábeis e suas respectivas funções”"
+    "comentario": "Correta a A: o Cosif consolida, não substitui, a regulamentação do CMN/BCB. B inverte a hierarquia; C troca norma por conveniência; D paralisa sem previsão; E condiciona a vigência da resolução à data do manual, o que não existe.\n\nReferência: Cosif cap. 0, seção 2, item 4\nTrecho exato da norma: “O conteúdo do Cosif não substitui a regulamentação vigente emanada do Conselho Monetário Nacional ou do Banco Central do Brasil.”"
   },
   {
     "codigo": "COSIF-23",
@@ -284,16 +284,16 @@ export const QUESTOES = [
     "codigo": "COSIF-18",
     "item": "1.2",
     "ancora": "cosif-18",
-    "enunciado": "No Cosif, os modelos de documentos que as instituições autorizadas devem elaborar estão no",
+    "enunciado": "Instituição autorizada elabora documento de publicação seguindo o modelo do Cosif e pretende acrescentar informações que melhorem a qualidade e a transparência das demonstrações, sem suprimir as exigidas. Essa inclusão é",
     "alternativas": [
-      "Capítulo 0 - Objetivo e Estrutura.",
-      "Capítulo 1 - Normas Básicas.",
-      "Capítulo 2 - Elenco de Contas.",
-      "Capítulo 3 - Modelos.",
-      "Capítulo 4 - Documentos Complementares."
+      "vedada, pois o modelo deve ser reproduzido sem qualquer acréscimo.",
+      "permitida apenas com autorização prévia e individual do Banco Central para cada documento.",
+      "permitida somente nas notas explicativas, nunca no corpo do documento de publicação.",
+      "permitida, pois o Cosif admite inclusão de informações que melhorem a qualidade e a transparência das demonstrações.",
+      "vedada quando a instituição também divulga demonstrações consolidadas."
     ],
     "gabarito": 3,
-    "comentario": "Estrutura: cap.1 Normas Básicas, cap.2 Elenco de Contas, cap.3 Modelos, cap.4 Documentos Complementares (padrões recepcionados de outras entidades).\n\nReferência: Cosif cap.0 seção 2; cap.1 seção 1 (escrituração); cap.3 Documentos\nTrecho exato da norma: “Capítulo 3 - Modelos: apresenta os modelos de documentos que devem ser elaborados pelas instituições autorizadas a funcionar pelo Banco Central do Brasil”"
+    "comentario": "Correta a D: o modelo é piso de divulgação, não teto — acréscimo que melhora qualidade e transparência é permitido. A erra ao tratar o modelo como formulário fechado; B inventa autorização individual; C restringe sem base; E cria vedação inexistente para consolidadas.\n\nReferência: Cosif, seção 14.1, item 13 (demonstrações de divulgação)\nTrecho exato da norma: “Fica permitida a inclusão de informações nos modelos de documentos de publicação que melhorem a qualidade e a transparência das demonstrações.”"
   },
   {
     "codigo": "COSIF-19",
@@ -1904,31 +1904,31 @@ export const QUESTOES = [
     "codigo": "PILAR3-05",
     "item": "2.6",
     "ancora": "pilar3-05",
-    "enunciado": "Uma instituição do S4, que não emite instrumentos elegíveis ao Capital Complementar ou ao Nível II do Patrimônio de Referência (PR) e não é autorizada a usar modelos internos de risco de mercado, pergunta quais tabelas do Relatório de Pilar 3 deve divulgar. A resposta correta é",
+    "enunciado": "Instituição do S4, que não emite instrumentos elegíveis ao Capital Complementar ou ao Nível II do PR, avalia o alcance do seu Relatório de Pilar 3. Nos termos da Resolução BCB nº 54/2020, ela deve divulgar",
     "alternativas": [
-      "todas as tabelas dos arts. 4º a 17-C, como o S1.",
-      "as tabelas KM1, OVA e OV1, de indicadores prudenciais e gerenciamento de riscos.",
-      "as tabelas OVA e LIQA, pois todo segmento divulga indicadores de liquidez.",
-      "apenas a tabela OVA, relativa aos indicadores prudenciais e ao gerenciamento de riscos.",
-      "nenhuma tabela, pois o S4 está dispensado do Relatório de Pilar 3."
+      "o mesmo conjunto completo exigido do S1, pois o relatório é padronizado para todos os segmentos.",
+      "apenas informações de liquidez, dispensadas as de gerenciamento de riscos.",
+      "nenhuma informação, pois o S4 está fora do escopo do Relatório de Pilar 3.",
+      "somente as informações relativas aos indicadores prudenciais e ao gerenciamento de riscos, em alcance reduzido frente aos demais segmentos.",
+      "as informações de capital apenas quando emitir instrumento de Nível II, e nada enquanto não emitir."
     ],
     "gabarito": 3,
-    "comentario": "Correta: D. Para o S4, o art. 21 exige a tabela OVA; CCA/CC1/CC2 e tabelas de modelos internos só nas condições que o enunciado afastou. A é a regra do S1. B é o conjunto inicial do S2/S3. C acrescenta a LIQA, exigida até o S3. E confunde S4 com S5.\n\nReferência: Resolução BCB nº 54/2020, art. 21\nTrecho exato da norma: “Art. 21. As instituições enquadradas no S4 devem divulgar a tabela OVA relativa aos indicadores prudenciais e ao gerenciamento de riscos.”"
+    "comentario": "Correta a D: o S4 divulga, mas em alcance reduzido — indicadores prudenciais e gerenciamento de riscos. A ignora a proporcionalidade por segmento; B troca o objeto; C exclui o S4 do escopo, o que a norma não faz; E condiciona toda a divulgação à emissão de instrumento.\n\nReferência: Resolução BCB nº 54/2020, art. 21\nTrecho exato da norma: “As instituições enquadradas no S4 devem divulgar a tabela OVA relativa aos indicadores prudenciais e ao gerenciamento de riscos.”"
   },
   {
     "codigo": "PILAR3-06",
     "item": "2.6",
     "ancora": "pilar3-06",
-    "enunciado": "Uma instituição do S3 passou a emitir instrumentos elegíveis ao Nível II do PR. Em razão disso, no Relatório de Pilar 3, ela deve divulgar adicionalmente as tabelas",
+    "enunciado": "Instituição do S3, que já divulga o conjunto básico do Relatório de Pilar 3, passa a emitir instrumentos elegíveis ao Nível II do PR. Em razão dessa emissão, ela passa a dever, adicionalmente, a divulgação de informações sobre",
     "alternativas": [
-      "LIQ1 e LIQ2, dos indicadores LCR e NSFR.",
-      "MRB, MR2, MR3 e MR4, de modelos internos de risco de mercado.",
-      "REMA, REM1, REM2 e REM3, de remuneração de administradores.",
-      "CMS1 e CMS2, de comparação entre abordagens padronizada e de modelos internos.",
-      "CCA, CC1 e CC2, de composição do capital."
+      "liquidez de curto e de longo prazo, ainda que já divulgue indicadores de liquidez.",
+      "modelos internos de risco de mercado, independentemente de autorização para usá-los.",
+      "remuneração de administradores, como contrapartida da captação subordinada.",
+      "comparação entre abordagem padronizada e modelos internos, mesmo sem usar modelos internos.",
+      "a composição do capital, por passar a ter instrumento elegível ao Capital Complementar ou ao Nível II do PR."
     ],
     "gabarito": 4,
-    "comentario": "Correta: E. O art. 20, parágrafo único, I, exige CCA, CC1 e CC2 do S3 quando emite instrumentos elegíveis ao Capital Complementar ou ao Nível II. A é divulgação do S1. B depende de autorização para modelos internos. C é conjunto do S2. D depende de modelos internos de crédito.\n\nReferência: Resolução BCB nº 54/2020, art. 20, parágrafo único, inciso I\nTrecho exato da norma: “I - CCA, CC1 e CC2, quando emitirem instrumentos elegíveis ao Capital Complementar ou ao Nível II do PR;”"
+    "comentario": "Correta a E: emitir instrumento elegível ao Complementar/Nível II atrai, para o S3, a divulgação adicional da composição do capital. A duplica liquidez já coberta; B e D dependem de autorização/uso de modelos internos, não da emissão; C não é o gatilho previsto.\n\nReferência: Resolução BCB nº 54/2020, art. 20, parágrafo único, inciso I\nTrecho exato da norma: “quando emitirem instrumentos elegíveis ao Capital Complementar ou ao Nível II do PR”"
   },
   {
     "codigo": "PILAR3-07",
