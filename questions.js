@@ -16,207 +16,107 @@ export const ITENS = [
   {
     "num": "1.1",
     "bloco": 1,
-    "titulo": "1.3 elenco e função das contas"
+    "titulo": "1.3 Elenco e função das contas"
   },
   {
     "num": "1.2",
     "bloco": 1,
-    "titulo": "1.4 documentos"
+    "titulo": "1.4 Documentos"
   },
   {
     "num": "1.3",
     "bloco": 1,
-    "titulo": "2.10 provisões e contingências"
+    "titulo": "2.10 Provisões, passivos, contingências passivas e contingências ativas"
   },
   {
     "num": "1.4",
     "bloco": 1,
-    "titulo": "2.12 obrigações sociais e trabalhistas"
+    "titulo": "2.12 Obrigações sociais e trabalhistas"
   },
   {
     "num": "1.5",
     "bloco": 1,
-    "titulo": "2.14 demonstrações financeiras e divulgação"
+    "titulo": "2.14 Demonstrações financeiras de divulgação"
   },
   {
     "num": "1.6",
     "bloco": 1,
-    "titulo": "2.15 remessa de informações"
+    "titulo": "2.15 Documentos contábeis de remessa"
   },
   {
     "num": "1.7",
     "bloco": 1,
-    "titulo": "2.18 auditoria cooperativa"
+    "titulo": "2.18 Auditoria cooperativa"
   },
   {
     "num": "1.8",
     "bloco": 1,
-    "titulo": "2.19 grupos de consórcio"
+    "titulo": "2.19 Grupos de consórcio"
   },
   {
     "num": "1.9",
     "bloco": 1,
-    "titulo": "2.2 instrumentos financeiros"
+    "titulo": "2.2 Instrumentos financeiros"
   },
   {
     "num": "1.10",
     "bloco": 1,
-    "titulo": "2.20 liquidação extrajudicial"
+    "titulo": "2.20 Empresas em liquidação extrajudicial"
   },
   {
     "num": "1.11",
     "bloco": 1,
-    "titulo": "3. CPCs recepcionados: CPC 41 — Resultado por Ação"
+    "titulo": "3. CPCs recepcionados — CPC 41 Resultado por Ação"
   },
   {
     "num": "2.1",
     "bloco": 2,
-    "titulo": "Câmbio — Lei nº 14.286/2021 e Resolução BCB nº 277/2022"
+    "titulo": "10. Câmbio"
   },
   {
     "num": "2.2",
     "bloco": 2,
-    "titulo": "Liquidez de Curto Prazo (LCR) — Resolução nº 4.401/2015"
+    "titulo": "2.1 Segmentação prudencial"
   },
   {
     "num": "2.3",
     "bloco": 2,
-    "titulo": "Liquidez de Longo Prazo (NSFR) — Resolução nº 4.616/2017"
+    "titulo": "2.11 Gerenciamento integrado de riscos"
   },
   {
     "num": "2.4",
     "bloco": 2,
-    "titulo": "Regulação prudencial — Patrimônio de Referência (Resolução CMN nº 4.955/2021)"
+    "titulo": "2.12 Apuração do indicador de Liquidez de Curto Prazo (LCR)"
   },
   {
     "num": "2.5",
     "bloco": 2,
-    "titulo": "Regulação prudencial — requerimentos mínimos de PR, Nível I, Capital Principal e ACP (Resolução CMN nº 4.958/2021)"
+    "titulo": "2.12 Apuração do indicador de Liquidez de Longo Prazo (NSFR)"
   },
   {
     "num": "2.6",
     "bloco": 2,
-    "titulo": "Relatório de Pilar 3 — Resolução BCB nº 54/2020"
+    "titulo": "2.13 Divulgação do relatório de Pilar 3"
   },
   {
     "num": "2.7",
     "bloco": 2,
-    "titulo": "Segmentação prudencial — Resolução nº 4.553/2017"
+    "titulo": "2.5 Apuração dos requerimentos mínimos de patrimônio de referência (PR), de nível I e de capital principal e sobre o adicional de capital principal (ACP)"
   },
   {
     "num": "2.8",
     "bloco": 2,
-    "titulo": "Supervisão do SFN e do SPB — estrutura de gerenciamento de capital (Resolução CMN nº 4.557/2017) — plano de capital e adequação"
+    "titulo": "2.8 Apuração do capital principal, patrimônio de referência (PR) nível I e nível II"
   },
   {
     "num": "2.9",
     "bloco": 2,
-    "titulo": "Supervisão do SFN e do SPB — estrutura de gerenciamento de riscos (Resolução CMN nº 4.557/2017) — Declaração de Apetite por Riscos (RAS)"
-  },
-  {
-    "num": "2.10",
-    "bloco": 2,
-    "titulo": "Supervisão do SFN e do SPB — estrutura de gerenciamento de riscos (Resolução CMN nº 4.557/2017) — escopo e conglomerado prudencial"
-  },
-  {
-    "num": "2.11",
-    "bloco": 2,
-    "titulo": "Supervisão do SFN e do SPB — estrutura de gerenciamento de riscos (Resolução CMN nº 4.557/2017) — governança: CRO e comitê de riscos"
-  },
-  {
-    "num": "2.12",
-    "bloco": 2,
-    "titulo": "Supervisão do SFN e do SPB — estrutura de gerenciamento de riscos (Resolução CMN nº 4.557/2017) — modelos de gerenciamento de riscos"
-  },
-  {
-    "num": "2.13",
-    "bloco": 2,
-    "titulo": "Supervisão do SFN e do SPB — estrutura de gerenciamento de riscos (Resolução CMN nº 4.557/2017) — programa de testes de estresse"
-  },
-  {
-    "num": "2.14",
-    "bloco": 2,
-    "titulo": "Supervisão do SFN e do SPB — estrutura de gerenciamento de riscos (Resolução CMN nº 4.557/2017) — risco operacional: análise de cenários e dispensa por segmento"
-  },
-  {
-    "num": "2.15",
-    "bloco": 2,
-    "titulo": "Supervisão do SFN e do SPB — estrutura de gerenciamento de riscos (Resolução CMN nº 4.557/2017) — risco operacional: base de dados de perdas"
-  },
-  {
-    "num": "2.16",
-    "bloco": 2,
-    "titulo": "Supervisão do SFN e do SPB — estrutura de gerenciamento de riscos (Resolução CMN nº 4.557/2017) — risco operacional: capacitação e relatórios"
-  },
-  {
-    "num": "2.17",
-    "bloco": 2,
-    "titulo": "Supervisão do SFN e do SPB — estrutura de gerenciamento de riscos (Resolução CMN nº 4.557/2017) — risco operacional: definição e risco legal"
-  },
-  {
-    "num": "2.18",
-    "bloco": 2,
-    "titulo": "Supervisão do SFN e do SPB — estrutura de gerenciamento de riscos (Resolução CMN nº 4.557/2017) — risco operacional: eventos"
-  },
-  {
-    "num": "2.19",
-    "bloco": 2,
-    "titulo": "Supervisão do SFN e do SPB — estrutura de gerenciamento de riscos (Resolução CMN nº 4.557/2017) — risco operacional: terceirização de TI"
-  },
-  {
-    "num": "2.20",
-    "bloco": 2,
-    "titulo": "Supervisão do SFN e do SPB — prevenção à lavagem de dinheiro e ao financiamento do terrorismo (Circular BCB nº 3.978/2020) — avaliação de efetividade, plano de ação e guarda"
-  },
-  {
-    "num": "2.21",
-    "bloco": 2,
-    "titulo": "Supervisão do SFN e do SPB — prevenção à lavagem de dinheiro e ao financiamento do terrorismo (Circular BCB nº 3.978/2020) — avaliação interna de risco"
-  },
-  {
-    "num": "2.22",
-    "bloco": 2,
-    "titulo": "Supervisão do SFN e do SPB — prevenção à lavagem de dinheiro e ao financiamento do terrorismo (Circular BCB nº 3.978/2020) — beneficiário final"
-  },
-  {
-    "num": "2.23",
-    "bloco": 2,
-    "titulo": "Supervisão do SFN e do SPB — prevenção à lavagem de dinheiro e ao financiamento do terrorismo (Circular BCB nº 3.978/2020) — comunicação ao Coaf de operações suspeitas e específicas"
-  },
-  {
-    "num": "2.24",
-    "bloco": 2,
-    "titulo": "Supervisão do SFN e do SPB — prevenção à lavagem de dinheiro e ao financiamento do terrorismo (Circular BCB nº 3.978/2020) — comunicação específica: câmbio em espécie e ativos virtuais"
-  },
-  {
-    "num": "2.25",
-    "bloco": 2,
-    "titulo": "Supervisão do SFN e do SPB — prevenção à lavagem de dinheiro e ao financiamento do terrorismo (Circular BCB nº 3.978/2020) — identificação, qualificação e início da relação de negócios"
-  },
-  {
-    "num": "2.26",
-    "bloco": 2,
-    "titulo": "Supervisão do SFN e do SPB — prevenção à lavagem de dinheiro e ao financiamento do terrorismo (Circular BCB nº 3.978/2020) — monitoramento, seleção e análise: prazos e terceirização"
-  },
-  {
-    "num": "2.27",
-    "bloco": 2,
-    "titulo": "Supervisão do SFN e do SPB — prevenção à lavagem de dinheiro e ao financiamento do terrorismo (Circular BCB nº 3.978/2020) — pessoa exposta politicamente (PEP)"
-  },
-  {
-    "num": "2.28",
-    "bloco": 2,
-    "titulo": "Supervisão do SFN e do SPB — prevenção à lavagem de dinheiro e ao financiamento do terrorismo (Circular BCB nº 3.978/2020) — política de PLD/FT"
-  },
-  {
-    "num": "2.29",
-    "bloco": 2,
-    "titulo": "Supervisão do SFN e do SPB — prevenção à lavagem de dinheiro e ao financiamento do terrorismo (Circular BCB nº 3.978/2020) — registro de operações em espécie"
+    "titulo": "7. Prevenção à lavagem de dinheiro e ao financiamento do terrorismo nas instituições supervisionadas (Lei nº 9.613/1998 e alterações)"
   },
   {
     "num": "3.1",
     "bloco": 3,
-    "titulo": "Processo administrativo sancionador — Lei nº 13.506/2017"
+    "titulo": "5. Processo administrativo sancionador"
   }
 ];
 export const QUESTOES = [
@@ -1331,8 +1231,278 @@ export const QUESTOES = [
     "comentario": "**Fracionamento para usar prerrogativa: vedado** (art. 22; no eFX, art. 49, § 1º). Ingresso/saída em espécie acima de US$ 10 mil: só instituição autorizada **com participação de banco autorizado**, e instituição de pagamento **não pode** (art. 12 e parágrafo único).\n\nReferência: Resolução BCB nº 277/2022, art. 22; art. 12 e parágrafo único\nTrecho exato da norma: “Art. 22. Não são admitidos fracionamentos de operações de câmbio para fins de utilização de prerrogativa concedida nos termos desta Resolução.”"
   },
   {
-    "codigo": "LCR-01",
+    "codigo": "SEG-01",
     "item": "2.2",
+    "ancora": "seg-01",
+    "enunciado": "Um banco comercial com porte de 6% do Produto Interno Bruto (PIB) possui ativos consolidados no exterior de US$ 12 bilhões. Seu enquadramento na segmentação prudencial é no",
+    "alternativas": [
+      "S2, pois seu porte é inferior a 10% e igual ou superior a 1% do PIB.",
+      "S3, pois o porte inferior a 10% do PIB exclui o enquadramento no S1.",
+      "S1, pois exerce atividade internacional relevante, independentemente do porte.",
+      "S2, pois a atividade internacional só é relevante para instituições com porte igual ou superior a 10% do PIB.",
+      "S1, apenas se também tiver porte igual ou superior a 10% do PIB."
+    ],
+    "gabarito": 2,
+    "comentario": "Correta: C. O S1 reúne bancos listados com porte ≥10% do PIB OU atividade internacional relevante, independentemente do porte; US$ 12 bilhões supera o limiar de US$ 10 bilhões. A e D ignoram o critério alternativo. B erra a faixa. E transforma o 'ou' em 'e'.\n\nReferência: Resolução nº 4.553/2017, art. 2º, § 1º, e art. 4º\nTrecho exato da norma: “II - exerçam atividade internacional relevante, independentemente do porte da instituição.”"
+  },
+  {
+    "codigo": "SEG-02",
+    "item": "2.2",
+    "ancora": "seg-02",
+    "enunciado": "Três instituições apresentam portes de 0,8%, 0,1% e 0,05% do PIB, sem atividade internacional relevante; a terceira é um banco múltiplo que não usa metodologia simplificada. Os enquadramentos respectivos são",
+    "alternativas": [
+      "S3, S3 e S5.",
+      "S2, S3 e S4.",
+      "S3, S4 e S5.",
+      "S3, S3 e S4.",
+      "S2, S4 e S4."
+    ],
+    "gabarito": 3,
+    "comentario": "Correta: D. S3: porte <1% e ≥0,1% do PIB — 0,8% e exatamente 0,1% estão no S3. S4: porte <0,1% — 0,05%. Não é S5 porque banco múltiplo está excluído do S5, que ainda exige metodologia facultativa simplificada do PRS5. A e C empurram para o S5. B e E sobem faixas indevidamente.\n\nReferência: Resolução nº 4.553/2017, art. 2º, §§ 3º a 5º\nTrecho exato da norma: “§ 3º O S3 é composto pelas instituições de porte inferior a 1% (um por cento) e igual ou superior a 0,1% (um décimo por cento) do PIB.”"
+  },
+  {
+    "codigo": "SEG-03",
+    "item": "2.2",
+    "ancora": "seg-03",
+    "enunciado": "Uma instituição não sujeita à apuração da Exposição Total precisa definir seu porte para fins de segmentação. Segundo a Resolução nº 4.553/2017, ela deve",
+    "alternativas": [
+      "utilizar o Patrimônio de Referência como numerador da razão com o PIB.",
+      "utilizar os ativos no exterior convertidos pela taxa de câmbio de venda do Banco Central.",
+      "estimar o porte com base nas informações do plano de negócio submetido ao Banco Central.",
+      "utilizar a média dos ativos das datas-base de 30 de junho e 31 de dezembro.",
+      "substituir a Exposição Total pelo Ativo Total apurado segundo os critérios do Cosif."
+    ],
+    "gabarito": 4,
+    "comentario": "Correta: E. Porte = Exposição Total ÷ PIB; quem não apura Exposição Total substitui pelo Ativo Total do Cosif. A troca o numerador pelo PR. B é o critério da atividade internacional. C é o enquadramento inicial de instituição nova. D inventa média entre datas-base.\n\nReferência: Resolução nº 4.553/2017, art. 3º, caput e § 2º\nTrecho exato da norma: “§ 2º A instituição não sujeita à apuração da Exposição Total deve substituir, para fins de definição do seu porte, o valor da Exposição Total pelo valor do Ativo Total apurado de acordo com os critérios estabelecidos no Cosif.”"
+  },
+  {
+    "codigo": "SEG-04",
+    "item": "2.2",
+    "ancora": "seg-04",
+    "enunciado": "Para verificar se a atividade internacional de um banco é relevante, a área de regulação apurou ativos no exterior de US$ 9,8 bilhões em base individual e US$ 10,4 bilhões em base consolidada. O critério correto considera",
+    "alternativas": [
+      "o total consolidado de ativos no exterior, igual ou superior a US$ 10 bilhões, logo a atividade é relevante.",
+      "o total individual, logo a atividade não é relevante por ficar abaixo de US$ 10 bilhões.",
+      "a média entre os totais individual e consolidado, logo a atividade é relevante por superar US$ 10 bilhões.",
+      "o total consolidado, mas apenas se o porte também for igual ou superior a 10% do PIB.",
+      "o total individual convertido pela taxa de câmbio de compra informada pelo Banco Central."
+    ],
+    "gabarito": 0,
+    "comentario": "Correta: A. B relevância é do total consolidado de ativos no exterior ≥ US$ 10 bilhões, apurado pelo Cosif e convertido pela taxa de câmbio de venda para balancete/balanço. B e E usam base individual (e E ainda troca venda por compra). C inventa média. D acrescenta exigência de porte que o critério dispensa.\n\nReferência: Resolução nº 4.553/2017, art. 4º e parágrafo único\nTrecho exato da norma: “Art. 4º Para fins do disposto nesta Resolução, a atividade internacional é considerada relevante nos casos em que o total consolidado de ativos no exterior da instituição seja igual ou superior a US$10.000.000.000,00 (dez bilhões de dólares dos Estados Unidos da América).”"
+  },
+  {
+    "codigo": "SEG-05",
+    "item": "2.2",
+    "ancora": "seg-05",
+    "enunciado": "Uma instituição do S1 passou a atender aos requisitos do S2, e outra, do S4, passou a atender aos requisitos do S3. Quanto aos prazos para alteração do enquadramento, é correto afirmar que",
+    "alternativas": [
+      "ambas mudam após três semestres consecutivos de atendimento aos requisitos do segmento de destino.",
+      "a proveniente do S1 muda para o S2 após cinco semestres consecutivos; a proveniente do S4 muda para o S3 após três semestres consecutivos.",
+      "ambas mudam após cinco semestres consecutivos, pois toda redução de segmento exige cinco semestres.",
+      "a proveniente do S1 muda imediatamente; a proveniente do S4, após cinco semestres consecutivos.",
+      "ambas mudam imediatamente, pois o enquadramento acompanha o porte de cada data-base."
+    ],
+    "gabarito": 1,
+    "comentario": "Correta: B. Subir de segmento (S4→S3) pede três semestres; descer vindo do S1 (S1→S2) pede cinco. A iguala em três, C iguala em cinco, D inverte e usa imediatidade que só vale para S5 e saída do S5 para o S4 na hipótese prevista. E ignora a carência.\n\nReferência: Resolução nº 4.553/2017, art. 6º, incisos II e III\nTrecho exato da norma: “b) por cinco semestres consecutivos, se proveniente do S1;”"
+  },
+  {
+    "codigo": "SEG-06",
+    "item": "2.2",
+    "ancora": "seg-06",
+    "enunciado": "O Banco Central avalia alterar o enquadramento de uma instituição antes de decorridos os prazos do art. 6º da Resolução nº 4.553/2017. Essa alteração antecipada, por avaliação discricionária, exige que se verifique",
+    "alternativas": [
+      "apenas a ausência de perspectiva de retorno aos requisitos do segmento de origem.",
+      "apenas a capacidade de atendimento da regulamentação prudencial do segmento de destino.",
+      "a ausência de perspectiva de retorno ao segmento de origem e a capacidade de atendimento da regulamentação do segmento de destino.",
+      "mudança de objeto social, fusão, cisão, incorporação ou alteração de controle.",
+      "a utilização de metodologia facultativa simplificada para apuração do PRS5."
+    ],
+    "gabarito": 2,
+    "comentario": "Correta: C. O art. 7º, I, exige as duas condições cumulativas. A e B isolam cada uma. D é hipótese distinta do inciso III. E é requisito do S5, não da antecipação discricionária.\n\nReferência: Resolução nº 4.553/2017, art. 7º, inciso I\nTrecho exato da norma: “I - antes de decorridos os prazos mencionados no art. 6º, desde que sua avaliação discricionária indique:”"
+  },
+  {
+    "codigo": "RISCO-01",
+    "item": "2.3",
+    "ancora": "risco-01",
+    "enunciado": "Um banco S2 sofreu três perdas no mesmo semestre: (i) indenizou clientes por cláusula contratual considerada inadequada; (ii) pagou sanção por descumprimento de dispositivo legal; (iii) registrou perda porque um tomador de crédito, com capacidade de pagamento deteriorada, não honrou o empréstimo. Para fins da definição de risco operacional da Resolução nº 4.557/2017, é correto afirmar que",
+    "alternativas": [
+      "apenas (i) é risco operacional, pois sanção por descumprimento legal é risco de conformidade, fora da definição do art. 32.",
+      "(i) e (ii) estão incluídos no risco operacional, que abrange o risco legal associado a contratos inadequados, sanções e indenizações a terceiros; (iii), como descrito, é risco de crédito.",
+      "as três perdas são risco operacional, porque toda perda quantificável registrada pela instituição deve constar da base de dados de risco operacional. A base de dados, por sua vez, deve conter provisões e despesas relacionadas a cada evento de perda e ser considerada no gerenciamento do risco operacional.",
+      "(i) e (iii) são risco operacional, mas (ii) não, porque sanção imposta por autoridade é evento externo e eventos externos não compõem a definição.",
+      "nenhuma é risco operacional, porque a definição exige falha de sistemas de tecnologia da informação."
+    ],
+    "gabarito": 1,
+    "comentario": "Risco operacional é a possibilidade de perdas por eventos externos ou falha/deficiência/inadequação de processos internos, pessoas ou sistemas. E a definição inclui expressamente o risco legal: contrato inadequado, sanção por descumprir a lei e indenização a terceiros. Já o calote do tomador, sem falha do banco, é risco de crédito. Pegadinha: a base de dados até registra perdas operacionais associadas a outros riscos, mas isso não transforma todo calote em risco operacional.\n\nReferência: Resolução CMN nº 4.557/2017, art. 32, caput e § 1º\nTrecho exato da norma: “A definição de que trata o caput inclui o risco legal associado à inadequação ou deficiência em contratos firmados pela instituição, às sanções em razão de descumprimento de dispositivos legais e às indenizações por danos a terceiros decorrentes das atividades desenvolvidas pela instituição.”"
+  },
+  {
+    "codigo": "RISCO-02",
+    "item": "2.3",
+    "ancora": "risco-02",
+    "enunciado": "Em uma instituição de pagamento, ocorreram: (i) falha na autenticação do usuário final em transação de pagamento; (ii) atraso na iniciação de transação de pagamento; (iii) queda do preço de um título da carteira de negociação por variação da taxa de juros de mercado, sem falha interna. Segundo a Resolução nº 4.557/2017, são eventos de risco operacional",
+    "alternativas": [
+      "apenas (i), porque atraso na iniciação é tratado somente como falha de liquidez.",
+      "apenas (ii) e (iii), porque autenticação do usuário é tema exclusivo de segurança cibernética, fora do risco operacional. A estrutura deve prever ainda segregação de funções nos ambientes de tecnologia da informação destinados ao desenvolvimento, teste e produção, além de revisão das medidas de segurança e de sigilo de dados após falhas e antes de alterações de infraestrutura ou procedimentos.",
+      "(i), (ii) e (iii), porque qualquer perda em atividade de pagamento ou em carteira é operacional.",
+      "apenas (i) e (ii); a perda por variação de preço de mercado, sem falha de processo, pessoa, sistema ou evento externo operacional, não se enquadra como evento de risco operacional.",
+      "nenhum deles, porque atividades de pagamento foram excluídas do gerenciamento de risco operacional."
+    ],
+    "gabarito": 3,
+    "comentario": "Para atividades de pagamento, a norma lista como falhas de risco operacional, entre outras, a falha na identificação/autenticação do usuário e as falhas na iniciação da transação — incluindo atraso, não execução e execução incorreta. Já perder porque o preço de mercado se moveu é risco de mercado, não falha operacional. O distrator mistura 'perda' com 'risco operacional': nem toda perda é operacional.\n\nReferência: Resolução CMN nº 4.557/2017, art. 32, § 2º e § 3º; art. 33, § 3º, VIII\nTrecho exato da norma: “falhas na identificação e autenticação do usuário final em transação de pagamento”"
+  },
+  {
+    "codigo": "RISCO-03",
+    "item": "2.3",
+    "ancora": "risco-03",
+    "enunciado": "Um banco terceirizou a infraestrutura de TI que sustenta seus canais de pagamento. O contrato prevê sigilo e nível de serviço, mas veda o acesso do Banco Central às dependências do contratado, sob o argumento de que o contratado não é instituição autorizada. À luz da Resolução nº 4.557/2017, essa cláusula",
+    "alternativas": [
+      "não atende à norma: na terceirização de TI, o contrato deve estipular acesso do Banco Central aos termos firmados, à documentação e informações dos serviços e às dependências do contratado, além do acesso da contratante aos dados.",
+      "é válida, porque o acesso do Banco Central alcança apenas instituições autorizadas, nunca prestadores terceirizados.",
+      "é válida apenas para serviços de TI não relacionados a pagamentos; para pagamentos, basta o acesso da contratante aos dados.",
+      "não atende à norma apenas porque falta cláusula de acesso da contratante; o acesso do Banco Central às dependências é facultativo. A estrutura deve ainda prever políticas de terceirização com critérios de decisão e condições contratuais mínimas para mitigar o risco operacional.",
+      "é válida se o conselho de administração aprovar a terceirização e a RAS registrar o apetite por risco operacional."
+    ],
+    "gabarito": 0,
+    "comentario": "Terceirizar não terceiriza a supervisão. O contrato de TI tem de garantir: o contratado cumpre os requisitos de segurança previstos; a contratante acessa dados e informações do serviço; e o Banco Central acessa termos, documentação/informações e até as dependências do contratado. Aprovação interna e RAS não dispensam essa cláusula.\n\nReferência: Resolução CMN nº 4.557/2017, art. 33, § 1º\nTrecho exato da norma: “o Banco Central do Brasil terá acesso a:”"
+  },
+  {
+    "codigo": "RISCO-04",
+    "item": "2.3",
+    "ancora": "risco-04",
+    "enunciado": "Uma instituição S1 identificou uma perda operacional relevante associada ao risco de crédito: um erro de processo na formalização de garantias gerou perda quantificável. A área de crédito já registrou o fato em sua base própria. A área de risco operacional sustentou que, por já constar de outra base e por estar associada ao crédito, a perda não deveria entrar na base de dados de risco operacional. Essa sustentação está",
+    "alternativas": [
+      "correta, porque a base de risco operacional só recebe perdas sem associação com outros riscos.",
+      "correta, porque o registro em uma única base evita duplicidade e atende ao gerenciamento integrado.",
+      "incorreta apenas quanto às provisões, que entram na base; despesas relacionadas ao evento ficam fora.",
+      "incorreta apenas se a perda superar o apetite por riscos da RAS; abaixo dele, o registro é facultativo. O processo deve coletar tempestivamente informações para a base, classificar e agregar perdas relevantes e efetuar análise de causa raiz de cada perda operacional relevante, com relatórios indicando procedimentos para correção de falhas identificadas.",
+      "incorreta: devem constar da base de risco operacional as perdas operacionais associadas ao risco de crédito, de mercado, social, ambiental e climático, independentemente de também constarem de outras bases."
+    ],
+    "gabarito": 4,
+    "comentario": "A norma manda registrar na base de risco operacional também as perdas operacionais associadas a crédito, mercado, risco social, ambiental e climático — mesmo que já estejam em outra base. A base contém valores de perdas, incluindo provisões e despesas do evento, e deve ser usada no gerenciamento. 'Já registrei em outro lugar' é justamente o argumento que a norma afasta.\n\nReferência: Resolução CMN nº 4.557/2017, art. 34, caput e § 2º\nTrecho exato da norma: “Devem constar da base de dados de risco operacional as perdas operacionais associadas ao risco de crédito, ao risco de mercado, ao risco social, ao risco ambiental e ao risco climático, independentemente de também constarem de outras bases de dados.”"
+  },
+  {
+    "codigo": "RISCO-05",
+    "item": "2.3",
+    "ancora": "risco-05",
+    "enunciado": "Duas instituições revisam suas obrigações quanto às análises de cenários de risco operacional, voltadas a estimar exposição a eventos raros e de alta severidade. A instituição Alfa é S3; a instituição Beta é S2. Segundo as dispensas específicas por segmento da Resolução nº 4.557/2017, é correto afirmar que",
+    "alternativas": [
+      "ambas estão dispensadas, porque análise de cenário de risco operacional só é exigida do S1.",
+      "nenhuma está dispensada, porque dispensa por segmento não alcança risco operacional.",
+      "Alfa (S3) está dispensada de realizar análises de cenários de risco operacional; Beta (S2) não recebeu essa dispensa — a dispensa do S2, no programa de testes de estresse, é a do teste de estresse reverso.",
+      "Beta (S2) está dispensada e Alfa (S3) não, pois a proporcionalidade beneficia primeiro os segmentos maiores. Os resultados das análises de cenários, quando realizadas, devem ser considerados na revisão da estrutura de gerenciamento de riscos e na alocação de capital.",
+      "ambas devem realizar a análise, mas o S3 pode substituir os resultados por relatórios de perdas relevantes."
+    ],
+    "gabarito": 2,
+    "comentario": "Não confunda os dois 'cenários': análise de cenários de risco operacional (eventos raros e severos) é dispensada para S3 e S4. Para o S2, a dispensa expressa é outra: não usar o teste de estresse reverso no programa de testes de estresse. Relatório de perdas relevantes é obrigação distinta e não substitui a análise de cenários de quem deve fazê-la.\n\nReferência: Resolução CMN nº 4.557/2017, art. 33, VI; art. 58; art. 59, IX\nTrecho exato da norma: “realizar análises de cenários de risco operacional conforme disposto no art. 33, inciso VI e § 2º”"
+  },
+  {
+    "codigo": "RISCO-06",
+    "item": "2.3",
+    "ancora": "risco-06",
+    "enunciado": "Após uma falha relevante de processo, um banco S2 reforçou o treinamento apenas dos empregados da unidade de risco operacional, argumentando que prestadores terceirizados relevantes recebem capacitação de suas próprias empresas e que os demais empregados não precisam conhecer o tema. Também decidiu omitir as perdas operacionais relevantes dos relatórios gerenciais, para não expor fragilidades. Segundo a Resolução nº 4.557/2017,",
+    "alternativas": [
+      "ambas as decisões são adequadas, porque capacitação e reporte são internos à unidade específica de riscos.",
+      "a capacitação restrita está correta, mas as perdas relevantes devem constar dos relatórios gerenciais.",
+      "a omissão nos relatórios é admitida se o comitê de riscos for informado verbalmente; a capacitação deve alcançar todos os empregados. Devem ser disseminados ao pessoal, em linguagem compatível com a área de atuação, o apetite por riscos da RAS, os procedimentos de reporte de não observância e as políticas, estratégias, processos e limites da estrutura de gerenciamento de riscos.",
+      "a instituição deve assegurar capacitação adequada sobre risco operacional de todos os empregados e dos prestadores terceirizados relevantes, e os relatórios gerenciais devem incluir informações sobre perdas operacionais relevantes.",
+      "a capacitação de terceirizados é exigida, mas a dos empregados só é exigida para quem assume risco de crédito ou de mercado."
+    ],
+    "gabarito": 3,
+    "comentario": "Risco operacional nasce no processo de todo mundo: a capacitação é de todos os empregados e dos terceirizados relevantes. E perda relevante não se esconde: ela entra nos relatórios gerenciais previstos no art. 7º, X. Informação verbal ao comitê não substitui o relatório.\n\nReferência: Resolução CMN nº 4.557/2017, art. 35; art. 36\nTrecho exato da norma: “A instituição deve se assegurar da adequada capacitação sobre risco operacional de todos os empregados e dos prestadores de serviços terceirizados relevantes.”"
+  },
+  {
+    "codigo": "RISCO-07",
+    "item": "2.3",
+    "ancora": "risco-07",
+    "enunciado": "Um conglomerado prudencial tem três instituições integrantes. Cada uma montou estrutura própria de gerenciamento de riscos e de capital, com RAS separadas e sem visão do conjunto, alegando autonomia societária. Segundo a Resolução nº 4.557/2017, para instituições S1 a S4 integrantes de um mesmo conglomerado prudencial,",
+    "alternativas": [
+      "cada estrutura de gerenciamento deve ser unificada para as instituições do mesmo conglomerado prudencial, e a estrutura unificada de riscos deve considerar os riscos do conglomerado e de cada instituição individualmente.",
+      "a autonomia societária prevalece: cada estrutura pode ser separada, desde que proporcional ao tamanho da instituição. A estrutura também deve ser compatível com o modelo de negócio, proporcional à exposição e adequada ao perfil de riscos e à importância sistêmica.",
+      "a unificação é exigida só para o gerenciamento de capital; riscos permanecem por instituição.",
+      "a unificação é facultada apenas a sistema cooperativo de crédito, nunca a conglomerado prudencial.",
+      "basta unificar a política de divulgação de informações; riscos e capital seguem separados."
+    ],
+    "gabarito": 0,
+    "comentario": "Conglomerado prudencial, estrutura unificada — tanto de riscos quanto de capital. E unificar não é apagar a instituição individual: a estrutura de riscos considera o conjunto e cada integrante, além das entidades controladas ou participadas. A faculdade de estrutura centralizada é a regra do sistema cooperativo, não a do conglomerado.\n\nReferência: Resolução CMN nº 4.557/2017, art. 2º, § 2º; art. 53; art. 54\nTrecho exato da norma: “Cada estrutura de gerenciamento de que trata o caput deve ser unificada para as instituições integrantes de um mesmo conglomerado prudencial”"
+  },
+  {
+    "codigo": "RISCO-08",
+    "item": "2.3",
+    "ancora": "risco-08",
+    "enunciado": "Ao elaborar a RAS, uma instituição documentou apenas um limite global de perda, sem discriminar tipos de risco, sem considerar sua capacidade de gerenciar riscos nem seus objetivos estratégicos, mas registrou as condições de competitividade. Segundo a Resolução nº 4.557/2017, a elaboração da RAS deve considerar",
+    "alternativas": [
+      "somente os níveis de risco que a instituição está disposta a assumir, pois os demais fatores são de planejamento estratégico, fora da RAS. As políticas de gerenciamento de riscos devem estabelecer limites e procedimentos para manter a exposição em conformidade com os níveis fixados na RAS, com rastreamento e reporte tempestivo de exceções.",
+      "os níveis de risco por tipo e, quando aplicável, por horizonte de tempo; a capacidade de gerenciar riscos de forma efetiva e prudente; os objetivos estratégicos; e as condições de competitividade e o ambiente regulatório.",
+      "apenas a capacidade de gerenciamento e o ambiente regulatório, porque apetite por risco é definido pelo regulador.",
+      "os objetivos estratégicos e a competitividade, sendo vedado discriminar por tipo de risco para preservar a visão integrada.",
+      "unicamente riscos cobertos pelo RWA, discriminados por horizonte de tempo."
+    ],
+    "gabarito": 1,
+    "comentario": "A RAS não é um número solto: ela documenta quanto risco a instituição aceita assumir, discriminado por tipo de risco e, quando aplicável, por horizonte, levando em conta capacidade de gerenciar, objetivos estratégicos, competitividade e ambiente regulatório. Visão integrada não significa misturar tudo num limite único sem discriminação.\n\nReferência: Resolução CMN nº 4.557/2017, art. 5º, § 1º\nTrecho exato da norma: “os níveis de riscos que a instituição está disposta a assumir, nos termos do art. 6º, caput, discriminados por tipo de risco e, quando aplicável, por diferentes horizontes de tempo”"
+  },
+  {
+    "codigo": "RISCO-09",
+    "item": "2.3",
+    "ancora": "risco-09",
+    "enunciado": "Uma instituição S1 montou seu programa de testes de estresse apenas com análise de sensibilidade, variando um parâmetro por vez. Argumentou que análise de cenários e teste reverso seriam redundantes. Segundo a Resolução nº 4.557/2017, o programa de testes de estresse deve utilizar, de forma adequada às necessidades do gerenciamento de riscos,",
+    "alternativas": [
+      "apenas análise de sensibilidade, porque ela isola o parâmetro relevante.",
+      "análise de sensibilidade e análise de cenários, sendo o teste reverso exigido somente quando o Banco Central o determinar caso a caso. O programa deve abranger os riscos relevantes, avaliar concentrações significativas e prever premissas e parâmetros adversos adequadamente severos.",
+      "análise de cenários e teste reverso, dispensada a análise de sensibilidade para o S1.",
+      "qualquer uma das metodologias, à escolha da instituição, desde que documentada.",
+      "análise de sensibilidade, análise de cenários e teste de estresse reverso — este último voltado a identificar eventos associados a níveis predefinidos de resultado, capital ou liquidez, inclusive a inviabilidade da instituição."
+    ],
+    "gabarito": 4,
+    "comentario": "São três metodologias com perguntas diferentes: sensibilidade mexe num parâmetro; cenários mexem em vários, de forma simultânea e coerente; o reverso parte do desfecho ruim — inclusive inviabilidade — e procura o evento que leva até ele. Para o S1 não há a dispensa do reverso que existe para S2, S3 e S4.\n\nReferência: Resolução CMN nº 4.557/2017, art. 11, III a V; art. 12, III; art. 58\nTrecho exato da norma: “utilizar, de forma adequada às necessidades do gerenciamento de riscos, as seguintes metodologias de teste de estresse: a) análise de sensibilidade; b) análise de cenários; c) teste de estresse reverso”"
+  },
+  {
+    "codigo": "RISCO-10",
+    "item": "2.3",
+    "ancora": "risco-10",
+    "enunciado": "Uma instituição elaborou plano de capital com horizonte de um ano, metas de capital e fontes principais, sem considerar a RAS nem a política de distribuição de resultados. Além disso, sua avaliação interna indicou necessidade de capital acima dos requerimentos mínimos regulamentares, mas ela decidiu manter apenas o mínimo. Segundo a Resolução nº 4.557/2017,",
+    "alternativas": [
+      "o plano está adequado se for consistente com o planejamento estratégico; e manter o mínimo regulamentar sempre basta.",
+      "o horizonte é de três anos, mas a RAS e a distribuição de resultados são fatores vedados no plano, por serem de outra estrutura.",
+      "o horizonte mínimo do plano de capital é de três anos, considerando, entre outros, ameaças e oportunidades, projeções, metas de crescimento, distribuição de resultados e termos da RAS; e, se a avaliação interna apontar necessidade acima do mínimo, a instituição deve manter capital compatível com suas avaliações internas.",
+      "o plano pode ter um ano para S1 e três anos para os demais segmentos; a avaliação interna acima do mínimo gera apenas recomendação. A estrutura de gerenciamento de capital deve prever ainda plano de contingência de capital regularmente atualizado, avaliação da adequação do capital e relatórios gerenciais tempestivos para diretoria, comitê de riscos e conselho de administração.",
+      "manter o mínimo basta, porque avaliação interna serve só para subsidiar o Banco Central."
+    ],
+    "gabarito": 2,
+    "comentario": "Plano de capital olha pelo menos três anos à frente e conversa com estratégia, projeções, crescimento, dividendos e RAS. E o mínimo regulamentar é piso, não teto: se a própria instituição conclui que precisa de mais capital, ela mantém capital compatível com essa avaliação.\n\nReferência: Resolução CMN nº 4.557/2017, art. 41; art. 42\nTrecho exato da norma: “O plano de capital, mencionado no art. 40, inciso IV, deve ser consistente com o planejamento estratégico da instituição, abranger o horizonte mínimo de três anos”"
+  },
+  {
+    "codigo": "RISCO-11",
+    "item": "2.3",
+    "ancora": "risco-11",
+    "enunciado": "Um banco nomeou como CRO o diretor da área comercial, que também preside o comitê de riscos e acumula a aprovação das operações que assume risco. A nomeação não passou pelo conselho de administração. Segundo a Resolução nº 4.557/2017, é correto afirmar que",
+    "alternativas": [
+      "o acúmulo é livre, porque o CRO pode desempenhar outras funções sem qualquer condição.",
+      "o CRO pode exercer outras funções desde que assegurada a inexistência de conflito de interesses; sua nomeação e destituição devem ser aprovadas pelo conselho de administração; e é condição para integrar o comitê de riscos não ser nem ter sido, nos últimos seis meses, o CRO.",
+      "o único problema é a falta de aprovação do conselho; presidir o comitê de riscos sendo CRO é expressamente permitido. O comitê de riscos deve ter no mínimo três integrantes, supervisionar o CRO e avaliar os níveis de apetite por riscos fixados na RAS.",
+      "o CRO não pode exercer nenhuma outra função, nem mesmo a avaliação da adequação de capital.",
+      "basta designar o nome do CRO perante o Banco Central para regularizar nomeação e acúmulos."
+    ],
+    "gabarito": 1,
+    "comentario": "O CRO pode acumular função, mas sem conflito de interesses — inclusive pode avaliar adequação de capital. Quem nomeia e destitui é o conselho de administração, e o nome é designado perante o Banco Central. E o comitê de riscos supervisiona o CRO; por isso quem é ou foi CRO nos últimos seis meses não pode integrá-lo.\n\nReferência: Resolução CMN nº 4.557/2017, art. 44, §§ 2º, 6º e 7º; art. 45, I, III e § 4º\nTrecho exato da norma: “Desde que assegurada a inexistência de conflito de interesses, admite-se que o CRO desempenhe outras funções na instituição”"
+  },
+  {
+    "codigo": "RISCO-12",
+    "item": "2.3",
+    "ancora": "risco-12",
+    "enunciado": "Uma instituição S1 utiliza modelo relevante de mensuração de risco. A avaliação periódica do modelo — premissas, metodologias, desempenho e backtesting — foi feita pela própria unidade que desenvolveu o modelo, que também assume riscos. Segundo a Resolução nº 4.557/2017, essa avaliação",
+    "alternativas": [
+      "é adequada, porque quem desenvolveu conhece melhor as premissas do modelo.",
+      "é adequada se houver comparação entre perdas estimadas e observadas, ainda que feita pelo desenvolvedor. Os modelos relevantes devem ser avaliados quanto à adequação e robustez das premissas e metodologias e quanto ao seu desempenho.",
+      "é vedada apenas para unidade que assume riscos; o desenvolvedor pode avaliar o próprio modelo.",
+      "não pode ser realizada por unidade responsável pelo desenvolvimento do modelo nem por unidade que assume riscos; a dispensa dessa restrição existe para S3 e S4, não para S1.",
+      "dispensa avaliação de desempenho quando as premissas forem robustas."
+    ],
+    "gabarito": 3,
+    "comentario": "Quem faz não se autoavalia: a avaliação periódica do modelo não pode ficar com quem o desenvolveu nem com quem assume o risco. A norma dispensa dessa restrição S3 e S4 — proporcionalidade —, mas não o S1 do caso. Backtesting é parte da avaliação, não salvo-conduto para fazê-la em casa.\n\nReferência: Resolução CMN nº 4.557/2017, art. 9º e parágrafo único; art. 59, II; art. 60, III\nTrecho exato da norma: “A avaliação dos modelos de que trata o caput não pode ser realizada por unidade responsável pelo seu desenvolvimento nem por unidade que assume riscos.”"
+  },
+  {
+    "codigo": "LCR-01",
+    "item": "2.4",
     "ancora": "lcr-01",
     "enunciado": "Um banco do Segmento 1 (S1) apurou estoque de Ativos de Alta Liquidez (HQLA) de R$ 120 bilhões e saídas líquidas de caixa previstas de R$ 100 bilhões para os próximos 30 dias. Considerando a definição do indicador Liquidez de Curto Prazo (LCR), o valor apurado é",
     "alternativas": [
@@ -1347,7 +1517,7 @@ export const QUESTOES = [
   },
   {
     "codigo": "LCR-02",
-    "item": "2.2",
+    "item": "2.4",
     "ancora": "lcr-02",
     "enunciado": "Em 2026, um banco comercial com ativo total de R$ 180 bilhões, enquadrado no Segmento 2 (S2), sustenta que deve apurar o LCR porque supera o patamar de R$ 100 bilhões de ativo total. À luz da redação vigente do art. 3º da Resolução nº 4.401/2015, essa sustentação está",
     "alternativas": [
@@ -1362,7 +1532,7 @@ export const QUESTOES = [
   },
   {
     "codigo": "LCR-03",
-    "item": "2.2",
+    "item": "2.4",
     "ancora": "lcr-03",
     "enunciado": "Em período de ausência de estresse financeiro, um banco S1 apresentou LCR de 0,95 em determinado dia de 2026, alegando que o limite mínimo ainda estava em fase de implantação gradual. Sobre o limite aplicável, é correto afirmar que",
     "alternativas": [
@@ -1377,7 +1547,7 @@ export const QUESTOES = [
   },
   {
     "codigo": "LCR-04",
-    "item": "2.2",
+    "item": "2.4",
     "ancora": "lcr-04",
     "enunciado": "Um banco S1 integra conglomerado prudencial com outras instituições financeiras. Para fins de cálculo e observância do LCR, a Resolução nº 4.401/2015 determina que o indicador seja apurado",
     "alternativas": [
@@ -1392,7 +1562,7 @@ export const QUESTOES = [
   },
   {
     "codigo": "LCR-05",
-    "item": "2.2",
+    "item": "2.4",
     "ancora": "lcr-05",
     "enunciado": "Durante episódio de estresse de mercado, o LCR de um banco S1 caiu para 0,92 por alguns dias, com utilização efetiva de seus ativos líquidos. Segundo a Resolução nº 4.401/2015, essa situação",
     "alternativas": [
@@ -1407,7 +1577,7 @@ export const QUESTOES = [
   },
   {
     "codigo": "LCR-06",
-    "item": "2.2",
+    "item": "2.4",
     "ancora": "lcr-06",
     "enunciado": "Ao informar o Banco Central sobre LCR abaixo do limite mínimo em período específico, um banco S1 apresentou apenas os motivos da queda. Para completar a comunicação exigida pela Resolução nº 4.401/2015, ainda deve apresentar, entre outros elementos,",
     "alternativas": [
@@ -1422,7 +1592,7 @@ export const QUESTOES = [
   },
   {
     "codigo": "LCR-07",
-    "item": "2.2",
+    "item": "2.4",
     "ancora": "lcr-07",
     "enunciado": "Enquanto o LCR de um banco S1 permanecer abaixo do limite mínimo, a Resolução nº 4.401/2015 exige o encaminhamento ao Banco Central de relatório detalhado de acompanhamento da execução do plano de recuperação de liquidez com periodicidade",
     "alternativas": [
@@ -1437,7 +1607,7 @@ export const QUESTOES = [
   },
   {
     "codigo": "LCR-08",
-    "item": "2.2",
+    "item": "2.4",
     "ancora": "lcr-08",
     "enunciado": "Constatado o descumprimento do limite mínimo do LCR, o Banco Central avalia medidas a determinar ao banco S1. Nos termos da Resolução nº 4.401/2015, NÃO se inclui entre essas medidas",
     "alternativas": [
@@ -1452,7 +1622,7 @@ export const QUESTOES = [
   },
   {
     "codigo": "NSFR-01",
-    "item": "2.3",
+    "item": "2.5",
     "ancora": "nsfr-01",
     "enunciado": "Um banco S1 apurou Recursos Estáveis Disponíveis (ASF) de R$ 90 bilhões e Recursos Estáveis Requeridos (RSF) de R$ 100 bilhões. O indicador Liquidez de Longo Prazo (NSFR) e sua situação frente ao limite são, respectivamente,",
     "alternativas": [
@@ -1467,7 +1637,7 @@ export const QUESTOES = [
   },
   {
     "codigo": "NSFR-02",
-    "item": "2.3",
+    "item": "2.5",
     "ancora": "nsfr-02",
     "enunciado": "Uma instituição enquadrada no S2, com forte captação de longo prazo, pergunta se deve apurar o NSFR nos termos da Resolução nº 4.616/2017. A resposta correta é que a apuração do NSFR é exigida",
     "alternativas": [
@@ -1482,7 +1652,7 @@ export const QUESTOES = [
   },
   {
     "codigo": "NSFR-03",
-    "item": "2.3",
+    "item": "2.5",
     "ancora": "nsfr-03",
     "enunciado": "Um banco S1 manteve NSFR de 1,05 durante todo o ano, mas caiu para 0,98 em um único dia, recompondo-se no dia seguinte. Considerando a forma de cumprimento do limite mínimo do NSFR, é correto afirmar que",
     "alternativas": [
@@ -1497,7 +1667,7 @@ export const QUESTOES = [
   },
   {
     "codigo": "NSFR-04",
-    "item": "2.3",
+    "item": "2.5",
     "ancora": "nsfr-04",
     "enunciado": "Duas instituições do mesmo conglomerado prudencial, ambas do S1, divergem sobre a base de apuração do NSFR. Segundo a Resolução nº 4.616/2017, a apuração deve ocorrer",
     "alternativas": [
@@ -1512,7 +1682,7 @@ export const QUESTOES = [
   },
   {
     "codigo": "NSFR-05",
-    "item": "2.3",
+    "item": "2.5",
     "ancora": "nsfr-05",
     "enunciado": "Ao constatar NSFR de 0,97, a diretoria de um banco S1 decidiu aguardar o fechamento do trimestre para comunicar o Banco Central e só então preparar um plano. Essa conduta está",
     "alternativas": [
@@ -1527,7 +1697,7 @@ export const QUESTOES = [
   },
   {
     "codigo": "NSFR-06",
-    "item": "2.3",
+    "item": "2.5",
     "ancora": "nsfr-06",
     "enunciado": "Sobre a Resolução nº 4.616/2017, que trata do NSFR, e seus efeitos sobre a Resolução nº 4.401/2015, do LCR, é correto afirmar que ela",
     "alternativas": [
@@ -1539,306 +1709,6 @@ export const QUESTOES = [
     ],
     "gabarito": 3,
     "comentario": "Correta: D. Vigência em 1º/10/2018; nova redação do art. 3º da 4.401 (critério S1) e revogação do art. 4º. A usa a vigência da própria 4.401 e exagera a revogação. B usa a data do degrau final do LCR. C inverte: quem estabelece a metodologia é o BCB (art. 5º). E confunde indicadores complementares com substituição.\n\nReferência: Resolução nº 4.616/2017, arts. 5º a 8º\nTrecho exato da norma: “Art. 8º Ficam revogados o caput e o parágrafo único do art. 4º da Resolução nº 4.401, de 27 de fevereiro de 2015.”"
-  },
-  {
-    "codigo": "PR4955-01",
-    "item": "2.4",
-    "ancora": "pr4955-01",
-    "enunciado": "Um banco apura Capital Principal de R$ 50 bilhões, Capital Complementar de R$ 10 bilhões e Nível II de R$ 15 bilhões. Na estrutura da Resolução CMN nº 4.955/2021, o Nível I e o Patrimônio de Referência (PR) correspondem, respectivamente, a",
-    "alternativas": [
-      "R$ 65 bilhões e R$ 75 bilhões.",
-      "R$ 60 bilhões e R$ 75 bilhões.",
-      "R$ 50 bilhões e R$ 60 bilhões.",
-      "R$ 60 bilhões e R$ 65 bilhões.",
-      "R$ 75 bilhões e R$ 60 bilhões."
-    ],
-    "gabarito": 1,
-    "comentario": "O PR é a soma do Nível I com o Nível II. O Nível I, por sua vez, é Capital Principal + Capital Complementar: 50 + 10 = 60; PR = 60 + 15 = 75. O erro comum é somar o Nível II direto ao Capital Principal, pulando o Capital Complementar.\n\nReferência: Resolução CMN nº 4.955/2021, art. 2º, caput e § 1º\nTrecho exato da norma: “Art. 2º O PR consiste no somatório do Nível I e do Nível II. § 1º O Nível I consiste no somatório do Capital Principal e do Capital Complementar.”"
-  },
-  {
-    "codigo": "PR4955-02",
-    "item": "2.4",
-    "ancora": "pr4955-02",
-    "enunciado": "A metodologia de cálculo do PR da Resolução CMN nº 4.955/2021 NÃO se aplica a",
-    "alternativas": [
-      "banco múltiplo integrante de conglomerado prudencial.",
-      "cooperativa de crédito filiada a cooperativa central.",
-      "administradora de consórcio, instituição de pagamento e sociedade corretora de câmbio.",
-      "instituição enquadrada no Segmento 1 (S1).",
-      "instituição que emite instrumento elegível ao Nível II."
-    ],
-    "gabarito": 2,
-    "comentario": "A 4.955 exclui as optantes pelo PRS5 e as administradoras de consórcio, instituições de pagamento, corretoras/distribuidoras de títulos e valores mobiliários e corretoras de câmbio, que seguem norma específica do BCB. Não confunda com a 4.958, que exclui as instituições do S5.\n\nReferência: Resolução CMN nº 4.955/2021, art. 1º, parágrafo único\nTrecho exato da norma: “II - às administradoras de consórcio, às instituições de pagamento, às sociedades corretoras de títulos e valores mobiliários, às sociedades distribuidoras de títulos e valores mobiliários e às sociedades corretoras de câmbio, que seguirão as normas editadas pelo Banco Central do Brasil no exercício de suas atribuições legais.”"
-  },
-  {
-    "codigo": "PR4955-03",
-    "item": "2.4",
-    "ancora": "pr4955-03",
-    "enunciado": "Na apuração do Capital Principal, integra a soma prevista na Resolução CMN nº 4.955/2021 o capital social constituído por",
-    "alternativas": [
-      "ações resgatáveis com dividendos cumulativos.",
-      "recursos captados e ainda não integralizados.",
-      "ações cuja compra foi financiada pela própria instituição emissora.",
-      "ações não resgatáveis e sem mecanismos de cumulatividade de dividendos.",
-      "ações para as quais se criou, na emissão, expectativa de recompra."
-    ],
-    "gabarito": 3,
-    "comentario": "Capital Principal é o capital de melhor qualidade: entra o capital social em quotas, quotas-partes ou ações não resgatáveis e sem cumulatividade de dividendos. Recursos não integralizados, ações com expectativa de resgate/recompra e ações com compra financiada pela emissora são expressamente excluídos.\n\nReferência: Resolução CMN nº 4.955/2021, art. 4º, I, 'a', e § 3º\nTrecho exato da norma: “a) ao capital social constituído por quotas, quotas-partes, ou por ações não resgatáveis e sem mecanismos de cumulatividade de dividendos;”"
-  },
-  {
-    "codigo": "PR4955-04",
-    "item": "2.4",
-    "ancora": "pr4955-04",
-    "enunciado": "Um banco adquiriu outra instituição pagando ágio por expectativa de rentabilidade futura e mantém ativos intangíveis relevantes no balanço. Para apurar o Capital Principal, esses valores",
-    "alternativas": [
-      "somam ao Capital Principal, por representarem valor econômico da instituição.",
-      "são deduzidos apenas do Nível II.",
-      "são ajustes prudenciais deduzidos do Capital Principal.",
-      "são deduzidos somente se superarem 10% do Capital Principal.",
-      "integram o Capital Complementar."
-    ],
-    "gabarito": 2,
-    "comentario": "Ágio por expectativa de rentabilidade futura (líquido de passivos fiscais diferidos associados) e ativos intangíveis são ajustes prudenciais: deduzem do Capital Principal, porque em crise podem não valer nada para absorver perdas. O limite de 10% existe para outros itens (investimentos e créditos tributários de diferenças temporárias), não para ágio e intangível.\n\nReferência: Resolução CMN nº 4.955/2021, art. 4º, II, 'g', e art. 5º, I e II\nTrecho exato da norma: “g) aos ajustes prudenciais enumerados no art. 5º.”"
-  },
-  {
-    "codigo": "PR4955-05",
-    "item": "2.4",
-    "ancora": "pr4955-05",
-    "enunciado": "Comparando os instrumentos elegíveis ao Capital Complementar com os elegíveis ao Nível II, é correto afirmar que",
-    "alternativas": [
-      "ambos devem ter caráter de perpetuidade.",
-      "o Capital Complementar exige perpetuidade; o Nível II admite vencimento, com intervalo mínimo de 5 anos entre emissão e vencimento.",
-      "o Nível II exige perpetuidade; o Capital Complementar admite vencimento mínimo de 5 anos.",
-      "ambos admitem vencimento mínimo de 5 anos, sem amortização antes desse prazo.",
-      "o Capital Complementar admite vencimento mínimo de 5 anos e o Nível II, de 10 anos."
-    ],
-    "gabarito": 1,
-    "comentario": "Capital Complementar é perpétuo (não tem vencimento). Nível II é dívida subordinada com prazo: mínimo de 5 anos entre emissão e vencimento, sem amortizações antes disso. Trocar os dois é a pegadinha clássica.\n\nReferência: Resolução CMN nº 4.955/2021, art. 15, III, e art. 20, III\nTrecho exato da norma: “III - ter caráter de perpetuidade;”"
-  },
-  {
-    "codigo": "PR4955-06",
-    "item": "2.4",
-    "ancora": "pr4955-06",
-    "enunciado": "Um banco divulgou que seu Capital Principal caiu para 5,0% do montante RWA. Quanto aos instrumentos de Capital Complementar por ele emitidos, a Resolução CMN nº 4.955/2021 prevê",
-    "alternativas": [
-      "nenhuma consequência, pois o gatilho é de 4,5% do RWA.",
-      "conversão automática em instrumentos de Nível II.",
-      "apenas suspensão da remuneração, sem extinção ou conversão.",
-      "extinção somente se decretada intervenção pelo BCB.",
-      "extinção permanente, ou conversão em ações elegíveis ao Capital Principal, pois o gatilho do Capital Complementar é Capital Principal inferior a 5,125% do RWA."
-    ],
-    "gabarito": 4,
-    "comentario": "O gatilho do Capital Complementar é 5,125%: abaixo disso, extingue ou converte em ações de Capital Principal. O percentual de 4,5% é o gatilho do Nível II — verdadeiro, mas para o outro nível. Com 5,0%, o Complementar já é atingido; o Nível II, ainda não.\n\nReferência: Resolução CMN nº 4.955/2021, art. 15, XV, 'a'\nTrecho exato da norma: “a) divulgação pela instituição emitente, na forma estabelecida pelo Banco Central do Brasil, de que seu Capital Principal está em patamar inferior a 5,125% (cinco inteiros e cento e vinte e cinco milésimos por cento) do montante RWA”"
-  },
-  {
-    "codigo": "PR4955-07",
-    "item": "2.4",
-    "ancora": "pr4955-07",
-    "enunciado": "No mesmo cenário, com Capital Principal de 5,0% do RWA, os instrumentos de Nível II do banco",
-    "alternativas": [
-      "também são extintos, pois o gatilho é único para todo o PR.",
-      "são convertidos em Capital Complementar.",
-      "não são atingidos pelo gatilho de extinção/conversão, que para o Nível II é Capital Principal inferior a 4,5% do RWA.",
-      "devem ser resgatados antecipadamente por iniciativa dos detentores.",
-      "perdem a subordinação e passam a concorrer com os demais passivos."
-    ],
-    "gabarito": 2,
-    "comentario": "Cada nível tem seu gatilho: Complementar, 5,125%; Nível II, 4,5%. A 5,0%, só o Complementar absorve perdas. E instrumento de Nível II só é resgatável por iniciativa do emissor, nunca do detentor.\n\nReferência: Resolução CMN nº 4.955/2021, art. 20, VI e X, 'a'\nTrecho exato da norma: “de que seu Capital Principal está em patamar inferior a 4,5% (quatro inteiros e cinco décimos”"
-  },
-  {
-    "codigo": "PR4955-08",
-    "item": "2.4",
-    "ancora": "pr4955-08",
-    "enunciado": "Um instrumento de dívida subordinada emitido com vencimento em 4 anos, com amortizações semestrais a partir do segundo ano, pretende compor o Nível II. Segundo a Resolução CMN nº 4.955/2021, ele",
-    "alternativas": [
-      "pode compor o Nível II, pois basta ser subordinado.",
-      "pode compor o Capital Complementar, por ter prazo definido.",
-      "pode compor o Nível II com redutor de 100% nos 12 meses finais.",
-      "não pode compor o Nível II: exige-se intervalo mínimo de 5 anos entre emissão e vencimento, sem amortizações antes desse intervalo.",
-      "não pode compor o PR apenas por prever amortizações."
-    ],
-    "gabarito": 3,
-    "comentario": "Nível II exige vencimento mínimo de 5 anos e nenhuma amortização antes disso. Prazo de 4 anos já reprova o instrumento, independentemente da subordinação. E Capital Complementar exige perpetuidade, então prazo definido também não serve para ele.\n\nReferência: Resolução CMN nº 4.955/2021, art. 20, III, e art. 15, III\nTrecho exato da norma: “III - prever intervalo mínimo de 5 (cinco) anos entre a data de emissão e a data de vencimento, não podendo prever o pagamento de amortizações antes de decorrido esse intervalo;”"
-  },
-  {
-    "codigo": "PR4955-09",
-    "item": "2.4",
-    "ancora": "pr4955-09",
-    "enunciado": "Um instrumento autorizado a compor o Nível II tem saldo de R$ 100 milhões e faltam 30 meses para o seu vencimento. Aplicado o redutor da Resolução CMN nº 4.955/2021, o valor reconhecido no Nível II é de",
-    "alternativas": [
-      "R$ 100 milhões, pois o redutor só incide nos 12 meses finais.",
-      "R$ 80 milhões.",
-      "R$ 60 milhões.",
-      "zero, pois faltam menos de 5 anos para o vencimento.",
-      "R$ 40 milhões."
-    ],
-    "gabarito": 4,
-    "comentario": "O redutor cresce conforme o vencimento se aproxima: 20% (60º ao 49º mês), 40% (48º ao 37º), 60% (36º ao 25º), 80% (24º ao 13º) e 100% nos 12 meses finais. Faltando 30 meses, redutor de 60%: reconhece 40% de 100 = R$ 40 milhões.\n\nReferência: Resolução CMN nº 4.955/2021, art. 29, III\nTrecho exato da norma: “III - de 60% (sessenta por cento), do 36º (trigésimo sexto) mês ao 25º (vigésimo quinto) mês anterior ao do respectivo vencimento;”"
-  },
-  {
-    "codigo": "PR4955-10",
-    "item": "2.4",
-    "ancora": "pr4955-10",
-    "enunciado": "Para que instrumento de dívida componha o Capital Complementar ou o Nível II, a Resolução CMN nº 4.955/2021 exige, entre outros requisitos,",
-    "alternativas": [
-      "autorização do BCB e valor nominal unitário mínimo de R$ 300 mil na emissão.",
-      "autorização da CVM e valor nominal unitário mínimo de R$ 100 mil.",
-      "apenas registro em sistema de liquidação, dispensada autorização do BCB.",
-      "valor nominal unitário mínimo de R$ 300 mil, dispensado registro.",
-      "autorização do BCB apenas para instrumentos emitidos no exterior."
-    ],
-    "gabarito": 0,
-    "comentario": "Instrumento de capital ou dívida só compõe Capital Principal, Complementar ou Nível II com autorização do BCB, valor nominal unitário mínimo de R$ 300 mil (ou equivalente em moeda estrangeira) e registro em sistema autorizado pelo BCB ou pela CVM, abrangendo o Núcleo de Subordinação.\n\nReferência: Resolução CMN nº 4.955/2021, art. 25, caput e § 2º, II e III\nTrecho exato da norma: “II - possuir, no momento de sua emissão, valor nominal unitário mínimo de R$300.000,00 (trezentos mil reais) ou equivalente em moeda estrangeira;”"
-  },
-  {
-    "codigo": "PR4955-11",
-    "item": "2.4",
-    "ancora": "pr4955-11",
-    "enunciado": "Dois bancos combinam: cada um investe em instrumento elegível ao PR emitido pelo outro, em contrapartida à captação recíproca, usando uma empresa intermediária para disfarçar a operação. Segundo a Resolução CMN nº 4.955/2021,",
-    "alternativas": [
-      "a interposição da intermediária afasta a dedução.",
-      "deduz-se apenas o valor que exceder 10% do Capital Principal.",
-      "a operação é permitida se autorizada pela assembleia de acionistas.",
-      "deduz-se somente do Nível II.",
-      "as aquisições recíprocas são deduzidas integralmente, e a interposição de contraparte intermediária não afasta a dedução."
-    ],
-    "gabarito": 4,
-    "comentario": "Aquisição recíproca que aumenta artificialmente Capital Principal, Nível I ou PR é deduzida integralmente, na parcela a que o instrumento é elegível. Interpor intermediário não salva a operação — a norma diz isso expressamente.\n\nReferência: Resolução CMN nº 4.955/2021, art. 9º, caput e §§ 2º e 4º\nTrecho exato da norma: “Art. 9º Devem ser deduzidas integralmente as aquisições recíprocas de instrumentos”"
-  },
-  {
-    "codigo": "PR4955-12",
-    "item": "2.4",
-    "ancora": "pr4955-12",
-    "enunciado": "Na dedução de investimentos em outras instituições, considera-se significativa a participação quando a instituição detém, do capital social da investida,",
-    "alternativas": [
-      "mais de 5%.",
-      "mais de 10%.",
-      "mais de 20%.",
-      "pelo menos 50%.",
-      "qualquer participação, sem limite."
-    ],
-    "gabarito": 1,
-    "comentario": "Significativa é participação superior a 10% do capital social da entidade assemelhada, seguradora etc., ou da instituição autorizada fora do conglomerado. É esse corte que define se valem as dispensas de dedução de 10%/15% do Capital Principal.\n\nReferência: Resolução CMN nº 4.955/2021, art. 8º, § 5º\nTrecho exato da norma: “deve ser considerada significativa a participação em entidade a seguir mencionada quando a instituição detiver mais de 10% (dez por cento) do capital social de:”"
-  },
-  {
-    "codigo": "PR4958-01",
-    "item": "2.5",
-    "ancora": "pr4958-01",
-    "enunciado": "Um banco tem montante RWA de R$ 100 bilhões. Pelos requerimentos mínimos da Resolução CMN nº 4.958/2021, ele deve manter, permanentemente, PR, Nível I e Capital Principal de, no mínimo, respectivamente,",
-    "alternativas": [
-      "R$ 8 bilhões, R$ 6 bilhões e R$ 4,5 bilhões.",
-      "R$ 6 bilhões, R$ 8 bilhões e R$ 4,5 bilhões.",
-      "R$ 8 bilhões, R$ 4,5 bilhões e R$ 6 bilhões.",
-      "R$ 10,5 bilhões, R$ 8,5 bilhões e R$ 7 bilhões.",
-      "R$ 8 bilhões, R$ 6 bilhões e R$ 5,125 bilhões."
-    ],
-    "gabarito": 0,
-    "comentario": "PR mínimo = 8% do RWA; Nível I = 6%; Capital Principal = 4,5%. Sobre 100 bilhões: 8, 6 e 4,5. Os valores 10,5/8,5/7 já embutem o ACP de conservação de 2,5% — que é adicional, não requerimento mínimo. E 5,125% é gatilho do Capital Complementar, não mínimo de Capital Principal.\n\nReferência: Resolução CMN nº 4.958/2021, arts. 2º, 4º, 5º e 6º\nTrecho exato da norma: “Art. 4º O requerimento mínimo de PR corresponde à aplicação do fator \"F\", com valor de 8% (oito por cento), ao montante RWA.”"
-  },
-  {
-    "codigo": "PR4958-02",
-    "item": "2.5",
-    "ancora": "pr4958-02",
-    "enunciado": "Uma cooperativa singular de crédito, não filiada a cooperativa central e que não optou pela apuração simplificada (RWAS5), tem RWA de R$ 10 bilhões. Seus requerimentos mínimos de PR, Nível I e Capital Principal são, respectivamente,",
-    "alternativas": [
-      "8%, 6% e 4,5% do RWA, como os demais.",
-      "12%, 10% e 8,5% do RWA.",
-      "10,5%, 8,5% e 7% do RWA.",
-      "12%, 6% e 4,5% do RWA.",
-      "8%, 10% e 12% do RWA."
-    ],
-    "gabarito": 1,
-    "comentario": "Para essa cooperativa, os três percentuais são acrescidos de 4 pontos percentuais: PR 12%, Nível I 10%, Capital Principal 8,5%. Não é o ACP de conservação (2,5%) nem acréscimo só no PR: são +4 p.p. nos três requerimentos.\n\nReferência: Resolução CMN nº 4.958/2021, art. 7º\nTrecho exato da norma: “os requerimentos mínimos de PR, de Nível I e de Capital Principal mencionados nos arts. 4º, 5º e 6º desta Resolução, ficam acrescidos de quatro pontos percentuais.”"
-  },
-  {
-    "codigo": "PR4958-03",
-    "item": "2.5",
-    "ancora": "pr4958-03",
-    "enunciado": "O Adicional de Capital Principal (ACP) é a soma de três parcelas: conservação, contracíclico e importância sistêmica. Quanto a quem se sujeita a cada parcela, é correto afirmar que",
-    "alternativas": [
-      "todas as instituições se sujeitam às três parcelas.",
-      "nenhuma parcela alcança instituições de conglomerado prudencial.",
-      "o sistêmico alcança apenas cooperativas de crédito.",
-      "conservação alcança apenas o S1; contracíclico e sistêmico, todas.",
-      "conservação e contracíclico alcançam as instituições da resolução; o sistêmico, apenas as do Segmento 1 (S1)."
-    ],
-    "gabarito": 4,
-    "comentario": "ACPConservação e ACPContracíclico valem para as instituições abrangidas pela 4.958. O ACPSistêmico é só para o S1, os bancos de maior importância sistêmica. Em conglomerado prudencial, o ACP é apurado de forma consolidada.\n\nReferência: Resolução CMN nº 4.958/2021, art. 8º, caput e §§ 1º a 3º\nTrecho exato da norma: “§ 2º Sujeitam-se ao cumprimento da parcela ACPSistêmico as instituições enquadradas no Segmento 1 (S1), nos termos da Resolução nº 4.553, de 2017.”"
-  },
-  {
-    "codigo": "PR4958-04",
-    "item": "2.5",
-    "ancora": "pr4958-04",
-    "enunciado": "Sobre os percentuais das parcelas do ACP, assinale a alternativa correta.",
-    "alternativas": [
-      "Conservação: 2,5% do RWA desde 1º/4/2022; contracíclico: máximo de 2,5% do RWA, e sua elevação só vigora após 12 meses; sistêmico: máximo de 2% do RWA.",
-      "Conservação: 2% do RWA, sem previsão de aumento.",
-      "Contracíclico: máximo de 2% do RWA, com vigência imediata da elevação.",
-      "Sistêmico: máximo de 2,5% do RWA.",
-      "Conservação: 4% do RWA para cooperativas singulares não filiadas."
-    ],
-    "gabarito": 0,
-    "comentario": "Conservação foi 2% até 31/3/2022 e passou a 2,5% desde 1º/4/2022. Contracíclico: teto de 2,5%, e aumento só vale 12 meses depois (tempo para o banco se ajustar). Sistêmico: teto de 2%. Os 4 p.p. das cooperativas são acréscimo aos requerimentos mínimos, não parcela do ACP.\n\nReferência: Resolução CMN nº 4.958/2021, art. 8º, §§ 4º, 6º, 7º e 9º\nTrecho exato da norma: “II - 2,5% (dois inteiros e cinco décimos por cento), a partir de 1º de abril de 2022.”"
-  },
-  {
-    "codigo": "PR4958-05",
-    "item": "2.5",
-    "ancora": "pr4958-05",
-    "enunciado": "Verificada insuficiência no cumprimento do ACP, a Resolução CMN nº 4.958/2021 impõe restrições, entre outras,",
-    "alternativas": [
-      "ao pagamento de dividendos e juros sobre o capital próprio e à recompra de ações próprias em qualquer montante.",
-      "à captação de depósitos a prazo.",
-      "à concessão de crédito rural.",
-      "ao pagamento de salários dos empregados.",
-      "à abertura de novas agências."
-    ],
-    "gabarito": 0,
-    "comentario": "A insuficiência de ACP restringe distribuição de resultado: remuneração variável de diretores/administradores, dividendos e JCP, sobras e resgate de quotas-partes em cooperativas, recompra de ações próprias em qualquer montante e redução de capital social. A ideia é reter capital dentro do banco, não travar a operação.\n\nReferência: Resolução CMN nº 4.958/2021, art. 9º, I a V\nTrecho exato da norma: “IV - à recompra de ações próprias em qualquer montante; e”"
-  },
-  {
-    "codigo": "PR4958-06",
-    "item": "2.5",
-    "ancora": "pr4958-06",
-    "enunciado": "O valor considerado para verificação da suficiência do ACP de um banco equivale a 60% do ACP fixado. A restrição ao pagamento de dividendos corresponde a",
-    "alternativas": [
-      "100% do montante a ser pago.",
-      "80% do montante a ser pago.",
-      "60% do montante a ser pago.",
-      "40% do montante a ser pago.",
-      "nenhuma restrição, pois a insuficiência é inferior a 50%."
-    ],
-    "gabarito": 2,
-    "comentario": "As faixas são: menos de 25% do ACP → restrição de 100%; de 25% a menos de 50% → 80%; de 50% a menos de 75% → 60%; de 75% a menos de 100% → 40%. Com 60% de suficiência, retêm-se 60% dos dividendos. Quanto menor o colchão, maior a retenção.\n\nReferência: Resolução CMN nº 4.958/2021, art. 9º, § 4º, III\nTrecho exato da norma: “III - 60% (sessenta por cento), no caso de o valor considerado para verificação da suficiência do ACP ser maior ou igual a 50% (cinquenta por cento) e inferior a 75% (setenta e cinco por cento) do fixado nos termos do art. 8º; e”"
-  },
-  {
-    "codigo": "PR4958-07",
-    "item": "2.5",
-    "ancora": "pr4958-07",
-    "enunciado": "Na apuração do montante RWA, a parcela RWASP, relativa aos riscos associados a serviços de pagamento, aplica-se apenas a instituições enquadradas",
-    "alternativas": [
-      "no Segmento 1 (S1).",
-      "em conglomerado prudencial liderado por instituição de pagamento.",
-      "no Segmento 5 (S5).",
-      "nos Segmentos 2, 3 ou 4 (S2, S3 ou S4).",
-      "que utilizam abordagens IRB de risco de crédito."
-    ],
-    "gabarito": 3,
-    "comentario": "O RWASP só entra no RWA de instituições S2, S3 e S4. Não é parcela do S1, apesar de o S1 ser o segmento mais exigido em outras regras (como o ACP sistêmico). IRB é abordagem de risco de crédito (RWACIRB), outra parcela.\n\nReferência: Resolução CMN nº 4.958/2021, art. 3º, VI, e § 3º\nTrecho exato da norma: “§ 3º A parcela RWASP aplica-se apenas à instituição enquadrada no Segmento 2 (S2) ou no Segmento 3 (S3) ou no Segmento 4 (S4), nos termos da Resolução nº 4.553, de 2017.”"
-  },
-  {
-    "codigo": "PR4958-08",
-    "item": "2.5",
-    "ancora": "pr4958-08",
-    "enunciado": "Além dos requerimentos mínimos e do ACP, a Resolução CMN nº 4.958/2021 determina que a instituição mantenha PR suficiente para cobertura",
-    "alternativas": [
-      "do risco de liquidez de curto prazo (LCR).",
-      "do adicional contracíclico de outros países.",
-      "do risco operacional apurado por modelo interno.",
-      "do risco de variação das taxas de juros dos instrumentos da carteira bancária (IRRBB).",
-      "das exposições em ouro e moeda estrangeira (RWACAM)."
-    ],
-    "gabarito": 3,
-    "comentario": "É o IRRBB: risco de juros da carteira bancária (banking book), que não está dentro do RWA de mercado e exige PR adicional suficiente, na forma da Resolução nº 4.557/2017. LCR é indicador de liquidez, não cobertura por PR; RWACAM já é componente do RWA de mercado.\n\nReferência: Resolução CMN nº 4.958/2021, art. 12\nTrecho exato da norma: “devem manter também PR suficiente para a cobertura do risco de variação das taxas de juros para os instrumentos classificados na carteira bancária (IRRBB)”"
   },
   {
     "codigo": "PILAR3-01",
@@ -1961,293 +1831,323 @@ export const QUESTOES = [
     "comentario": "Correta: B. Inconsistência exige retificação imediata e explicitada (art. 24), e o relatório fica disponível por cinco anos (art. 23, § 2º). A adia a retificação. C admite correção silenciosa. D dispensa a explicitação e encurta o prazo. E inventa autorização prévia.\n\nReferência: Resolução BCB nº 54/2020, art. 23, § 2º, e art. 24\nTrecho exato da norma: “Art. 24. O Relatório de Pilar 3 deverá ser imediatamente retificado no caso de serem identificadas inconsistências nas respectivas informações.”"
   },
   {
-    "codigo": "SEG-01",
+    "codigo": "PR4955-01",
     "item": "2.7",
-    "ancora": "seg-01",
-    "enunciado": "Um banco comercial com porte de 6% do Produto Interno Bruto (PIB) possui ativos consolidados no exterior de US$ 12 bilhões. Seu enquadramento na segmentação prudencial é no",
+    "ancora": "pr4955-01",
+    "enunciado": "Um banco apura Capital Principal de R$ 50 bilhões, Capital Complementar de R$ 10 bilhões e Nível II de R$ 15 bilhões. Na estrutura da Resolução CMN nº 4.955/2021, o Nível I e o Patrimônio de Referência (PR) correspondem, respectivamente, a",
     "alternativas": [
-      "S2, pois seu porte é inferior a 10% e igual ou superior a 1% do PIB.",
-      "S3, pois o porte inferior a 10% do PIB exclui o enquadramento no S1.",
-      "S1, pois exerce atividade internacional relevante, independentemente do porte.",
-      "S2, pois a atividade internacional só é relevante para instituições com porte igual ou superior a 10% do PIB.",
-      "S1, apenas se também tiver porte igual ou superior a 10% do PIB."
-    ],
-    "gabarito": 2,
-    "comentario": "Correta: C. O S1 reúne bancos listados com porte ≥10% do PIB OU atividade internacional relevante, independentemente do porte; US$ 12 bilhões supera o limiar de US$ 10 bilhões. A e D ignoram o critério alternativo. B erra a faixa. E transforma o 'ou' em 'e'.\n\nReferência: Resolução nº 4.553/2017, art. 2º, § 1º, e art. 4º\nTrecho exato da norma: “II - exerçam atividade internacional relevante, independentemente do porte da instituição.”"
-  },
-  {
-    "codigo": "SEG-02",
-    "item": "2.7",
-    "ancora": "seg-02",
-    "enunciado": "Três instituições apresentam portes de 0,8%, 0,1% e 0,05% do PIB, sem atividade internacional relevante; a terceira é um banco múltiplo que não usa metodologia simplificada. Os enquadramentos respectivos são",
-    "alternativas": [
-      "S3, S3 e S5.",
-      "S2, S3 e S4.",
-      "S3, S4 e S5.",
-      "S3, S3 e S4.",
-      "S2, S4 e S4."
-    ],
-    "gabarito": 3,
-    "comentario": "Correta: D. S3: porte <1% e ≥0,1% do PIB — 0,8% e exatamente 0,1% estão no S3. S4: porte <0,1% — 0,05%. Não é S5 porque banco múltiplo está excluído do S5, que ainda exige metodologia facultativa simplificada do PRS5. A e C empurram para o S5. B e E sobem faixas indevidamente.\n\nReferência: Resolução nº 4.553/2017, art. 2º, §§ 3º a 5º\nTrecho exato da norma: “§ 3º O S3 é composto pelas instituições de porte inferior a 1% (um por cento) e igual ou superior a 0,1% (um décimo por cento) do PIB.”"
-  },
-  {
-    "codigo": "SEG-03",
-    "item": "2.7",
-    "ancora": "seg-03",
-    "enunciado": "Uma instituição não sujeita à apuração da Exposição Total precisa definir seu porte para fins de segmentação. Segundo a Resolução nº 4.553/2017, ela deve",
-    "alternativas": [
-      "utilizar o Patrimônio de Referência como numerador da razão com o PIB.",
-      "utilizar os ativos no exterior convertidos pela taxa de câmbio de venda do Banco Central.",
-      "estimar o porte com base nas informações do plano de negócio submetido ao Banco Central.",
-      "utilizar a média dos ativos das datas-base de 30 de junho e 31 de dezembro.",
-      "substituir a Exposição Total pelo Ativo Total apurado segundo os critérios do Cosif."
-    ],
-    "gabarito": 4,
-    "comentario": "Correta: E. Porte = Exposição Total ÷ PIB; quem não apura Exposição Total substitui pelo Ativo Total do Cosif. A troca o numerador pelo PR. B é o critério da atividade internacional. C é o enquadramento inicial de instituição nova. D inventa média entre datas-base.\n\nReferência: Resolução nº 4.553/2017, art. 3º, caput e § 2º\nTrecho exato da norma: “§ 2º A instituição não sujeita à apuração da Exposição Total deve substituir, para fins de definição do seu porte, o valor da Exposição Total pelo valor do Ativo Total apurado de acordo com os critérios estabelecidos no Cosif.”"
-  },
-  {
-    "codigo": "SEG-04",
-    "item": "2.7",
-    "ancora": "seg-04",
-    "enunciado": "Para verificar se a atividade internacional de um banco é relevante, a área de regulação apurou ativos no exterior de US$ 9,8 bilhões em base individual e US$ 10,4 bilhões em base consolidada. O critério correto considera",
-    "alternativas": [
-      "o total consolidado de ativos no exterior, igual ou superior a US$ 10 bilhões, logo a atividade é relevante.",
-      "o total individual, logo a atividade não é relevante por ficar abaixo de US$ 10 bilhões.",
-      "a média entre os totais individual e consolidado, logo a atividade é relevante por superar US$ 10 bilhões.",
-      "o total consolidado, mas apenas se o porte também for igual ou superior a 10% do PIB.",
-      "o total individual convertido pela taxa de câmbio de compra informada pelo Banco Central."
-    ],
-    "gabarito": 0,
-    "comentario": "Correta: A. B relevância é do total consolidado de ativos no exterior ≥ US$ 10 bilhões, apurado pelo Cosif e convertido pela taxa de câmbio de venda para balancete/balanço. B e E usam base individual (e E ainda troca venda por compra). C inventa média. D acrescenta exigência de porte que o critério dispensa.\n\nReferência: Resolução nº 4.553/2017, art. 4º e parágrafo único\nTrecho exato da norma: “Art. 4º Para fins do disposto nesta Resolução, a atividade internacional é considerada relevante nos casos em que o total consolidado de ativos no exterior da instituição seja igual ou superior a US$10.000.000.000,00 (dez bilhões de dólares dos Estados Unidos da América).”"
-  },
-  {
-    "codigo": "SEG-05",
-    "item": "2.7",
-    "ancora": "seg-05",
-    "enunciado": "Uma instituição do S1 passou a atender aos requisitos do S2, e outra, do S4, passou a atender aos requisitos do S3. Quanto aos prazos para alteração do enquadramento, é correto afirmar que",
-    "alternativas": [
-      "ambas mudam após três semestres consecutivos de atendimento aos requisitos do segmento de destino.",
-      "a proveniente do S1 muda para o S2 após cinco semestres consecutivos; a proveniente do S4 muda para o S3 após três semestres consecutivos.",
-      "ambas mudam após cinco semestres consecutivos, pois toda redução de segmento exige cinco semestres.",
-      "a proveniente do S1 muda imediatamente; a proveniente do S4, após cinco semestres consecutivos.",
-      "ambas mudam imediatamente, pois o enquadramento acompanha o porte de cada data-base."
+      "R$ 65 bilhões e R$ 75 bilhões.",
+      "R$ 60 bilhões e R$ 75 bilhões.",
+      "R$ 50 bilhões e R$ 60 bilhões.",
+      "R$ 60 bilhões e R$ 65 bilhões.",
+      "R$ 75 bilhões e R$ 60 bilhões."
     ],
     "gabarito": 1,
-    "comentario": "Correta: B. Subir de segmento (S4→S3) pede três semestres; descer vindo do S1 (S1→S2) pede cinco. A iguala em três, C iguala em cinco, D inverte e usa imediatidade que só vale para S5 e saída do S5 para o S4 na hipótese prevista. E ignora a carência.\n\nReferência: Resolução nº 4.553/2017, art. 6º, incisos II e III\nTrecho exato da norma: “b) por cinco semestres consecutivos, se proveniente do S1;”"
+    "comentario": "O PR é a soma do Nível I com o Nível II. O Nível I, por sua vez, é Capital Principal + Capital Complementar: 50 + 10 = 60; PR = 60 + 15 = 75. O erro comum é somar o Nível II direto ao Capital Principal, pulando o Capital Complementar.\n\nReferência: Resolução CMN nº 4.955/2021, art. 2º, caput e § 1º\nTrecho exato da norma: “Art. 2º O PR consiste no somatório do Nível I e do Nível II. § 1º O Nível I consiste no somatório do Capital Principal e do Capital Complementar.”"
   },
   {
-    "codigo": "SEG-06",
+    "codigo": "PR4955-02",
     "item": "2.7",
-    "ancora": "seg-06",
-    "enunciado": "O Banco Central avalia alterar o enquadramento de uma instituição antes de decorridos os prazos do art. 6º da Resolução nº 4.553/2017. Essa alteração antecipada, por avaliação discricionária, exige que se verifique",
+    "ancora": "pr4955-02",
+    "enunciado": "A metodologia de cálculo do PR da Resolução CMN nº 4.955/2021 NÃO se aplica a",
     "alternativas": [
-      "apenas a ausência de perspectiva de retorno aos requisitos do segmento de origem.",
-      "apenas a capacidade de atendimento da regulamentação prudencial do segmento de destino.",
-      "a ausência de perspectiva de retorno ao segmento de origem e a capacidade de atendimento da regulamentação do segmento de destino.",
-      "mudança de objeto social, fusão, cisão, incorporação ou alteração de controle.",
-      "a utilização de metodologia facultativa simplificada para apuração do PRS5."
+      "banco múltiplo integrante de conglomerado prudencial.",
+      "cooperativa de crédito filiada a cooperativa central.",
+      "administradora de consórcio, instituição de pagamento e sociedade corretora de câmbio.",
+      "instituição enquadrada no Segmento 1 (S1).",
+      "instituição que emite instrumento elegível ao Nível II."
     ],
     "gabarito": 2,
-    "comentario": "Correta: C. O art. 7º, I, exige as duas condições cumulativas. A e B isolam cada uma. D é hipótese distinta do inciso III. E é requisito do S5, não da antecipação discricionária.\n\nReferência: Resolução nº 4.553/2017, art. 7º, inciso I\nTrecho exato da norma: “I - antes de decorridos os prazos mencionados no art. 6º, desde que sua avaliação discricionária indique:”"
+    "comentario": "A 4.955 exclui as optantes pelo PRS5 e as administradoras de consórcio, instituições de pagamento, corretoras/distribuidoras de títulos e valores mobiliários e corretoras de câmbio, que seguem norma específica do BCB. Não confunda com a 4.958, que exclui as instituições do S5.\n\nReferência: Resolução CMN nº 4.955/2021, art. 1º, parágrafo único\nTrecho exato da norma: “II - às administradoras de consórcio, às instituições de pagamento, às sociedades corretoras de títulos e valores mobiliários, às sociedades distribuidoras de títulos e valores mobiliários e às sociedades corretoras de câmbio, que seguirão as normas editadas pelo Banco Central do Brasil no exercício de suas atribuições legais.”"
   },
   {
-    "codigo": "RISCO-10",
+    "codigo": "PR4955-03",
+    "item": "2.7",
+    "ancora": "pr4955-03",
+    "enunciado": "Na apuração do Capital Principal, integra a soma prevista na Resolução CMN nº 4.955/2021 o capital social constituído por",
+    "alternativas": [
+      "ações resgatáveis com dividendos cumulativos.",
+      "recursos captados e ainda não integralizados.",
+      "ações cuja compra foi financiada pela própria instituição emissora.",
+      "ações não resgatáveis e sem mecanismos de cumulatividade de dividendos.",
+      "ações para as quais se criou, na emissão, expectativa de recompra."
+    ],
+    "gabarito": 3,
+    "comentario": "Capital Principal é o capital de melhor qualidade: entra o capital social em quotas, quotas-partes ou ações não resgatáveis e sem cumulatividade de dividendos. Recursos não integralizados, ações com expectativa de resgate/recompra e ações com compra financiada pela emissora são expressamente excluídos.\n\nReferência: Resolução CMN nº 4.955/2021, art. 4º, I, 'a', e § 3º\nTrecho exato da norma: “a) ao capital social constituído por quotas, quotas-partes, ou por ações não resgatáveis e sem mecanismos de cumulatividade de dividendos;”"
+  },
+  {
+    "codigo": "PR4955-04",
+    "item": "2.7",
+    "ancora": "pr4955-04",
+    "enunciado": "Um banco adquiriu outra instituição pagando ágio por expectativa de rentabilidade futura e mantém ativos intangíveis relevantes no balanço. Para apurar o Capital Principal, esses valores",
+    "alternativas": [
+      "somam ao Capital Principal, por representarem valor econômico da instituição.",
+      "são deduzidos apenas do Nível II.",
+      "são ajustes prudenciais deduzidos do Capital Principal.",
+      "são deduzidos somente se superarem 10% do Capital Principal.",
+      "integram o Capital Complementar."
+    ],
+    "gabarito": 2,
+    "comentario": "Ágio por expectativa de rentabilidade futura (líquido de passivos fiscais diferidos associados) e ativos intangíveis são ajustes prudenciais: deduzem do Capital Principal, porque em crise podem não valer nada para absorver perdas. O limite de 10% existe para outros itens (investimentos e créditos tributários de diferenças temporárias), não para ágio e intangível.\n\nReferência: Resolução CMN nº 4.955/2021, art. 4º, II, 'g', e art. 5º, I e II\nTrecho exato da norma: “g) aos ajustes prudenciais enumerados no art. 5º.”"
+  },
+  {
+    "codigo": "PR4955-05",
+    "item": "2.7",
+    "ancora": "pr4955-05",
+    "enunciado": "Comparando os instrumentos elegíveis ao Capital Complementar com os elegíveis ao Nível II, é correto afirmar que",
+    "alternativas": [
+      "ambos devem ter caráter de perpetuidade.",
+      "o Capital Complementar exige perpetuidade; o Nível II admite vencimento, com intervalo mínimo de 5 anos entre emissão e vencimento.",
+      "o Nível II exige perpetuidade; o Capital Complementar admite vencimento mínimo de 5 anos.",
+      "ambos admitem vencimento mínimo de 5 anos, sem amortização antes desse prazo.",
+      "o Capital Complementar admite vencimento mínimo de 5 anos e o Nível II, de 10 anos."
+    ],
+    "gabarito": 1,
+    "comentario": "Capital Complementar é perpétuo (não tem vencimento). Nível II é dívida subordinada com prazo: mínimo de 5 anos entre emissão e vencimento, sem amortizações antes disso. Trocar os dois é a pegadinha clássica.\n\nReferência: Resolução CMN nº 4.955/2021, art. 15, III, e art. 20, III\nTrecho exato da norma: “III - ter caráter de perpetuidade;”"
+  },
+  {
+    "codigo": "PR4955-06",
+    "item": "2.7",
+    "ancora": "pr4955-06",
+    "enunciado": "Um banco divulgou que seu Capital Principal caiu para 5,0% do montante RWA. Quanto aos instrumentos de Capital Complementar por ele emitidos, a Resolução CMN nº 4.955/2021 prevê",
+    "alternativas": [
+      "nenhuma consequência, pois o gatilho é de 4,5% do RWA.",
+      "conversão automática em instrumentos de Nível II.",
+      "apenas suspensão da remuneração, sem extinção ou conversão.",
+      "extinção somente se decretada intervenção pelo BCB.",
+      "extinção permanente, ou conversão em ações elegíveis ao Capital Principal, pois o gatilho do Capital Complementar é Capital Principal inferior a 5,125% do RWA."
+    ],
+    "gabarito": 4,
+    "comentario": "O gatilho do Capital Complementar é 5,125%: abaixo disso, extingue ou converte em ações de Capital Principal. O percentual de 4,5% é o gatilho do Nível II — verdadeiro, mas para o outro nível. Com 5,0%, o Complementar já é atingido; o Nível II, ainda não.\n\nReferência: Resolução CMN nº 4.955/2021, art. 15, XV, 'a'\nTrecho exato da norma: “a) divulgação pela instituição emitente, na forma estabelecida pelo Banco Central do Brasil, de que seu Capital Principal está em patamar inferior a 5,125% (cinco inteiros e cento e vinte e cinco milésimos por cento) do montante RWA”"
+  },
+  {
+    "codigo": "PR4955-07",
+    "item": "2.7",
+    "ancora": "pr4955-07",
+    "enunciado": "No mesmo cenário, com Capital Principal de 5,0% do RWA, os instrumentos de Nível II do banco",
+    "alternativas": [
+      "também são extintos, pois o gatilho é único para todo o PR.",
+      "são convertidos em Capital Complementar.",
+      "não são atingidos pelo gatilho de extinção/conversão, que para o Nível II é Capital Principal inferior a 4,5% do RWA.",
+      "devem ser resgatados antecipadamente por iniciativa dos detentores.",
+      "perdem a subordinação e passam a concorrer com os demais passivos."
+    ],
+    "gabarito": 2,
+    "comentario": "Cada nível tem seu gatilho: Complementar, 5,125%; Nível II, 4,5%. A 5,0%, só o Complementar absorve perdas. E instrumento de Nível II só é resgatável por iniciativa do emissor, nunca do detentor.\n\nReferência: Resolução CMN nº 4.955/2021, art. 20, VI e X, 'a'\nTrecho exato da norma: “de que seu Capital Principal está em patamar inferior a 4,5% (quatro inteiros e cinco décimos”"
+  },
+  {
+    "codigo": "PR4955-08",
+    "item": "2.7",
+    "ancora": "pr4955-08",
+    "enunciado": "Um instrumento de dívida subordinada emitido com vencimento em 4 anos, com amortizações semestrais a partir do segundo ano, pretende compor o Nível II. Segundo a Resolução CMN nº 4.955/2021, ele",
+    "alternativas": [
+      "pode compor o Nível II, pois basta ser subordinado.",
+      "pode compor o Capital Complementar, por ter prazo definido.",
+      "pode compor o Nível II com redutor de 100% nos 12 meses finais.",
+      "não pode compor o Nível II: exige-se intervalo mínimo de 5 anos entre emissão e vencimento, sem amortizações antes desse intervalo.",
+      "não pode compor o PR apenas por prever amortizações."
+    ],
+    "gabarito": 3,
+    "comentario": "Nível II exige vencimento mínimo de 5 anos e nenhuma amortização antes disso. Prazo de 4 anos já reprova o instrumento, independentemente da subordinação. E Capital Complementar exige perpetuidade, então prazo definido também não serve para ele.\n\nReferência: Resolução CMN nº 4.955/2021, art. 20, III, e art. 15, III\nTrecho exato da norma: “III - prever intervalo mínimo de 5 (cinco) anos entre a data de emissão e a data de vencimento, não podendo prever o pagamento de amortizações antes de decorrido esse intervalo;”"
+  },
+  {
+    "codigo": "PR4955-09",
+    "item": "2.7",
+    "ancora": "pr4955-09",
+    "enunciado": "Um instrumento autorizado a compor o Nível II tem saldo de R$ 100 milhões e faltam 30 meses para o seu vencimento. Aplicado o redutor da Resolução CMN nº 4.955/2021, o valor reconhecido no Nível II é de",
+    "alternativas": [
+      "R$ 100 milhões, pois o redutor só incide nos 12 meses finais.",
+      "R$ 80 milhões.",
+      "R$ 60 milhões.",
+      "zero, pois faltam menos de 5 anos para o vencimento.",
+      "R$ 40 milhões."
+    ],
+    "gabarito": 4,
+    "comentario": "O redutor cresce conforme o vencimento se aproxima: 20% (60º ao 49º mês), 40% (48º ao 37º), 60% (36º ao 25º), 80% (24º ao 13º) e 100% nos 12 meses finais. Faltando 30 meses, redutor de 60%: reconhece 40% de 100 = R$ 40 milhões.\n\nReferência: Resolução CMN nº 4.955/2021, art. 29, III\nTrecho exato da norma: “III - de 60% (sessenta por cento), do 36º (trigésimo sexto) mês ao 25º (vigésimo quinto) mês anterior ao do respectivo vencimento;”"
+  },
+  {
+    "codigo": "PR4955-10",
+    "item": "2.7",
+    "ancora": "pr4955-10",
+    "enunciado": "Para que instrumento de dívida componha o Capital Complementar ou o Nível II, a Resolução CMN nº 4.955/2021 exige, entre outros requisitos,",
+    "alternativas": [
+      "autorização do BCB e valor nominal unitário mínimo de R$ 300 mil na emissão.",
+      "autorização da CVM e valor nominal unitário mínimo de R$ 100 mil.",
+      "apenas registro em sistema de liquidação, dispensada autorização do BCB.",
+      "valor nominal unitário mínimo de R$ 300 mil, dispensado registro.",
+      "autorização do BCB apenas para instrumentos emitidos no exterior."
+    ],
+    "gabarito": 0,
+    "comentario": "Instrumento de capital ou dívida só compõe Capital Principal, Complementar ou Nível II com autorização do BCB, valor nominal unitário mínimo de R$ 300 mil (ou equivalente em moeda estrangeira) e registro em sistema autorizado pelo BCB ou pela CVM, abrangendo o Núcleo de Subordinação.\n\nReferência: Resolução CMN nº 4.955/2021, art. 25, caput e § 2º, II e III\nTrecho exato da norma: “II - possuir, no momento de sua emissão, valor nominal unitário mínimo de R$300.000,00 (trezentos mil reais) ou equivalente em moeda estrangeira;”"
+  },
+  {
+    "codigo": "PR4955-11",
+    "item": "2.7",
+    "ancora": "pr4955-11",
+    "enunciado": "Dois bancos combinam: cada um investe em instrumento elegível ao PR emitido pelo outro, em contrapartida à captação recíproca, usando uma empresa intermediária para disfarçar a operação. Segundo a Resolução CMN nº 4.955/2021,",
+    "alternativas": [
+      "a interposição da intermediária afasta a dedução.",
+      "deduz-se apenas o valor que exceder 10% do Capital Principal.",
+      "a operação é permitida se autorizada pela assembleia de acionistas.",
+      "deduz-se somente do Nível II.",
+      "as aquisições recíprocas são deduzidas integralmente, e a interposição de contraparte intermediária não afasta a dedução."
+    ],
+    "gabarito": 4,
+    "comentario": "Aquisição recíproca que aumenta artificialmente Capital Principal, Nível I ou PR é deduzida integralmente, na parcela a que o instrumento é elegível. Interpor intermediário não salva a operação — a norma diz isso expressamente.\n\nReferência: Resolução CMN nº 4.955/2021, art. 9º, caput e §§ 2º e 4º\nTrecho exato da norma: “Art. 9º Devem ser deduzidas integralmente as aquisições recíprocas de instrumentos”"
+  },
+  {
+    "codigo": "PR4955-12",
+    "item": "2.7",
+    "ancora": "pr4955-12",
+    "enunciado": "Na dedução de investimentos em outras instituições, considera-se significativa a participação quando a instituição detém, do capital social da investida,",
+    "alternativas": [
+      "mais de 5%.",
+      "mais de 10%.",
+      "mais de 20%.",
+      "pelo menos 50%.",
+      "qualquer participação, sem limite."
+    ],
+    "gabarito": 1,
+    "comentario": "Significativa é participação superior a 10% do capital social da entidade assemelhada, seguradora etc., ou da instituição autorizada fora do conglomerado. É esse corte que define se valem as dispensas de dedução de 10%/15% do Capital Principal.\n\nReferência: Resolução CMN nº 4.955/2021, art. 8º, § 5º\nTrecho exato da norma: “deve ser considerada significativa a participação em entidade a seguir mencionada quando a instituição detiver mais de 10% (dez por cento) do capital social de:”"
+  },
+  {
+    "codigo": "PR4958-01",
     "item": "2.8",
-    "ancora": "risco-10",
-    "enunciado": "Uma instituição elaborou plano de capital com horizonte de um ano, metas de capital e fontes principais, sem considerar a RAS nem a política de distribuição de resultados. Além disso, sua avaliação interna indicou necessidade de capital acima dos requerimentos mínimos regulamentares, mas ela decidiu manter apenas o mínimo. Segundo a Resolução nº 4.557/2017,",
+    "ancora": "pr4958-01",
+    "enunciado": "Um banco tem montante RWA de R$ 100 bilhões. Pelos requerimentos mínimos da Resolução CMN nº 4.958/2021, ele deve manter, permanentemente, PR, Nível I e Capital Principal de, no mínimo, respectivamente,",
     "alternativas": [
-      "o plano está adequado se for consistente com o planejamento estratégico; e manter o mínimo regulamentar sempre basta.",
-      "o horizonte é de três anos, mas a RAS e a distribuição de resultados são fatores vedados no plano, por serem de outra estrutura.",
-      "o horizonte mínimo do plano de capital é de três anos, considerando, entre outros, ameaças e oportunidades, projeções, metas de crescimento, distribuição de resultados e termos da RAS; e, se a avaliação interna apontar necessidade acima do mínimo, a instituição deve manter capital compatível com suas avaliações internas.",
-      "o plano pode ter um ano para S1 e três anos para os demais segmentos; a avaliação interna acima do mínimo gera apenas recomendação. A estrutura de gerenciamento de capital deve prever ainda plano de contingência de capital regularmente atualizado, avaliação da adequação do capital e relatórios gerenciais tempestivos para diretoria, comitê de riscos e conselho de administração.",
-      "manter o mínimo basta, porque avaliação interna serve só para subsidiar o Banco Central."
+      "R$ 8 bilhões, R$ 6 bilhões e R$ 4,5 bilhões.",
+      "R$ 6 bilhões, R$ 8 bilhões e R$ 4,5 bilhões.",
+      "R$ 8 bilhões, R$ 4,5 bilhões e R$ 6 bilhões.",
+      "R$ 10,5 bilhões, R$ 8,5 bilhões e R$ 7 bilhões.",
+      "R$ 8 bilhões, R$ 6 bilhões e R$ 5,125 bilhões."
     ],
-    "gabarito": 2,
-    "comentario": "Plano de capital olha pelo menos três anos à frente e conversa com estratégia, projeções, crescimento, dividendos e RAS. E o mínimo regulamentar é piso, não teto: se a própria instituição conclui que precisa de mais capital, ela mantém capital compatível com essa avaliação.\n\nReferência: Resolução CMN nº 4.557/2017, art. 41; art. 42\nTrecho exato da norma: “O plano de capital, mencionado no art. 40, inciso IV, deve ser consistente com o planejamento estratégico da instituição, abranger o horizonte mínimo de três anos”"
+    "gabarito": 0,
+    "comentario": "PR mínimo = 8% do RWA; Nível I = 6%; Capital Principal = 4,5%. Sobre 100 bilhões: 8, 6 e 4,5. Os valores 10,5/8,5/7 já embutem o ACP de conservação de 2,5% — que é adicional, não requerimento mínimo. E 5,125% é gatilho do Capital Complementar, não mínimo de Capital Principal.\n\nReferência: Resolução CMN nº 4.958/2021, arts. 2º, 4º, 5º e 6º\nTrecho exato da norma: “Art. 4º O requerimento mínimo de PR corresponde à aplicação do fator \"F\", com valor de 8% (oito por cento), ao montante RWA.”"
   },
   {
-    "codigo": "RISCO-08",
+    "codigo": "PR4958-02",
+    "item": "2.8",
+    "ancora": "pr4958-02",
+    "enunciado": "Uma cooperativa singular de crédito, não filiada a cooperativa central e que não optou pela apuração simplificada (RWAS5), tem RWA de R$ 10 bilhões. Seus requerimentos mínimos de PR, Nível I e Capital Principal são, respectivamente,",
+    "alternativas": [
+      "8%, 6% e 4,5% do RWA, como os demais.",
+      "12%, 10% e 8,5% do RWA.",
+      "10,5%, 8,5% e 7% do RWA.",
+      "12%, 6% e 4,5% do RWA.",
+      "8%, 10% e 12% do RWA."
+    ],
+    "gabarito": 1,
+    "comentario": "Para essa cooperativa, os três percentuais são acrescidos de 4 pontos percentuais: PR 12%, Nível I 10%, Capital Principal 8,5%. Não é o ACP de conservação (2,5%) nem acréscimo só no PR: são +4 p.p. nos três requerimentos.\n\nReferência: Resolução CMN nº 4.958/2021, art. 7º\nTrecho exato da norma: “os requerimentos mínimos de PR, de Nível I e de Capital Principal mencionados nos arts. 4º, 5º e 6º desta Resolução, ficam acrescidos de quatro pontos percentuais.”"
+  },
+  {
+    "codigo": "PR4958-03",
+    "item": "2.8",
+    "ancora": "pr4958-03",
+    "enunciado": "O Adicional de Capital Principal (ACP) é a soma de três parcelas: conservação, contracíclico e importância sistêmica. Quanto a quem se sujeita a cada parcela, é correto afirmar que",
+    "alternativas": [
+      "todas as instituições se sujeitam às três parcelas.",
+      "nenhuma parcela alcança instituições de conglomerado prudencial.",
+      "o sistêmico alcança apenas cooperativas de crédito.",
+      "conservação alcança apenas o S1; contracíclico e sistêmico, todas.",
+      "conservação e contracíclico alcançam as instituições da resolução; o sistêmico, apenas as do Segmento 1 (S1)."
+    ],
+    "gabarito": 4,
+    "comentario": "ACPConservação e ACPContracíclico valem para as instituições abrangidas pela 4.958. O ACPSistêmico é só para o S1, os bancos de maior importância sistêmica. Em conglomerado prudencial, o ACP é apurado de forma consolidada.\n\nReferência: Resolução CMN nº 4.958/2021, art. 8º, caput e §§ 1º a 3º\nTrecho exato da norma: “§ 2º Sujeitam-se ao cumprimento da parcela ACPSistêmico as instituições enquadradas no Segmento 1 (S1), nos termos da Resolução nº 4.553, de 2017.”"
+  },
+  {
+    "codigo": "PR4958-04",
+    "item": "2.8",
+    "ancora": "pr4958-04",
+    "enunciado": "Sobre os percentuais das parcelas do ACP, assinale a alternativa correta.",
+    "alternativas": [
+      "Conservação: 2,5% do RWA desde 1º/4/2022; contracíclico: máximo de 2,5% do RWA, e sua elevação só vigora após 12 meses; sistêmico: máximo de 2% do RWA.",
+      "Conservação: 2% do RWA, sem previsão de aumento.",
+      "Contracíclico: máximo de 2% do RWA, com vigência imediata da elevação.",
+      "Sistêmico: máximo de 2,5% do RWA.",
+      "Conservação: 4% do RWA para cooperativas singulares não filiadas."
+    ],
+    "gabarito": 0,
+    "comentario": "Conservação foi 2% até 31/3/2022 e passou a 2,5% desde 1º/4/2022. Contracíclico: teto de 2,5%, e aumento só vale 12 meses depois (tempo para o banco se ajustar). Sistêmico: teto de 2%. Os 4 p.p. das cooperativas são acréscimo aos requerimentos mínimos, não parcela do ACP.\n\nReferência: Resolução CMN nº 4.958/2021, art. 8º, §§ 4º, 6º, 7º e 9º\nTrecho exato da norma: “II - 2,5% (dois inteiros e cinco décimos por cento), a partir de 1º de abril de 2022.”"
+  },
+  {
+    "codigo": "PR4958-05",
+    "item": "2.8",
+    "ancora": "pr4958-05",
+    "enunciado": "Verificada insuficiência no cumprimento do ACP, a Resolução CMN nº 4.958/2021 impõe restrições, entre outras,",
+    "alternativas": [
+      "ao pagamento de dividendos e juros sobre o capital próprio e à recompra de ações próprias em qualquer montante.",
+      "à captação de depósitos a prazo.",
+      "à concessão de crédito rural.",
+      "ao pagamento de salários dos empregados.",
+      "à abertura de novas agências."
+    ],
+    "gabarito": 0,
+    "comentario": "A insuficiência de ACP restringe distribuição de resultado: remuneração variável de diretores/administradores, dividendos e JCP, sobras e resgate de quotas-partes em cooperativas, recompra de ações próprias em qualquer montante e redução de capital social. A ideia é reter capital dentro do banco, não travar a operação.\n\nReferência: Resolução CMN nº 4.958/2021, art. 9º, I a V\nTrecho exato da norma: “IV - à recompra de ações próprias em qualquer montante; e”"
+  },
+  {
+    "codigo": "PR4958-06",
+    "item": "2.8",
+    "ancora": "pr4958-06",
+    "enunciado": "O valor considerado para verificação da suficiência do ACP de um banco equivale a 60% do ACP fixado. A restrição ao pagamento de dividendos corresponde a",
+    "alternativas": [
+      "100% do montante a ser pago.",
+      "80% do montante a ser pago.",
+      "60% do montante a ser pago.",
+      "40% do montante a ser pago.",
+      "nenhuma restrição, pois a insuficiência é inferior a 50%."
+    ],
+    "gabarito": 2,
+    "comentario": "As faixas são: menos de 25% do ACP → restrição de 100%; de 25% a menos de 50% → 80%; de 50% a menos de 75% → 60%; de 75% a menos de 100% → 40%. Com 60% de suficiência, retêm-se 60% dos dividendos. Quanto menor o colchão, maior a retenção.\n\nReferência: Resolução CMN nº 4.958/2021, art. 9º, § 4º, III\nTrecho exato da norma: “III - 60% (sessenta por cento), no caso de o valor considerado para verificação da suficiência do ACP ser maior ou igual a 50% (cinquenta por cento) e inferior a 75% (setenta e cinco por cento) do fixado nos termos do art. 8º; e”"
+  },
+  {
+    "codigo": "PR4958-07",
+    "item": "2.8",
+    "ancora": "pr4958-07",
+    "enunciado": "Na apuração do montante RWA, a parcela RWASP, relativa aos riscos associados a serviços de pagamento, aplica-se apenas a instituições enquadradas",
+    "alternativas": [
+      "no Segmento 1 (S1).",
+      "em conglomerado prudencial liderado por instituição de pagamento.",
+      "no Segmento 5 (S5).",
+      "nos Segmentos 2, 3 ou 4 (S2, S3 ou S4).",
+      "que utilizam abordagens IRB de risco de crédito."
+    ],
+    "gabarito": 3,
+    "comentario": "O RWASP só entra no RWA de instituições S2, S3 e S4. Não é parcela do S1, apesar de o S1 ser o segmento mais exigido em outras regras (como o ACP sistêmico). IRB é abordagem de risco de crédito (RWACIRB), outra parcela.\n\nReferência: Resolução CMN nº 4.958/2021, art. 3º, VI, e § 3º\nTrecho exato da norma: “§ 3º A parcela RWASP aplica-se apenas à instituição enquadrada no Segmento 2 (S2) ou no Segmento 3 (S3) ou no Segmento 4 (S4), nos termos da Resolução nº 4.553, de 2017.”"
+  },
+  {
+    "codigo": "PR4958-08",
+    "item": "2.8",
+    "ancora": "pr4958-08",
+    "enunciado": "Além dos requerimentos mínimos e do ACP, a Resolução CMN nº 4.958/2021 determina que a instituição mantenha PR suficiente para cobertura",
+    "alternativas": [
+      "do risco de liquidez de curto prazo (LCR).",
+      "do adicional contracíclico de outros países.",
+      "do risco operacional apurado por modelo interno.",
+      "do risco de variação das taxas de juros dos instrumentos da carteira bancária (IRRBB).",
+      "das exposições em ouro e moeda estrangeira (RWACAM)."
+    ],
+    "gabarito": 3,
+    "comentario": "É o IRRBB: risco de juros da carteira bancária (banking book), que não está dentro do RWA de mercado e exige PR adicional suficiente, na forma da Resolução nº 4.557/2017. LCR é indicador de liquidez, não cobertura por PR; RWACAM já é componente do RWA de mercado.\n\nReferência: Resolução CMN nº 4.958/2021, art. 12\nTrecho exato da norma: “devem manter também PR suficiente para a cobertura do risco de variação das taxas de juros para os instrumentos classificados na carteira bancária (IRRBB)”"
+  },
+  {
+    "codigo": "PLD-01",
     "item": "2.9",
-    "ancora": "risco-08",
-    "enunciado": "Ao elaborar a RAS, uma instituição documentou apenas um limite global de perda, sem discriminar tipos de risco, sem considerar sua capacidade de gerenciar riscos nem seus objetivos estratégicos, mas registrou as condições de competitividade. Segundo a Resolução nº 4.557/2017, a elaboração da RAS deve considerar",
+    "ancora": "pld-01",
+    "enunciado": "Um conglomerado prudencial adotou política única de prevenção à lavagem de dinheiro e ao financiamento do terrorismo. Uma instituição integrante, sem política própria, não formalizou a opção em reunião do conselho de administração nem da diretoria, e também não indicou diretor responsável perante o Banco Central, alegando que a política única dispensa ambas as providências. Segundo a Circular nº 3.978/2020,",
     "alternativas": [
-      "somente os níveis de risco que a instituição está disposta a assumir, pois os demais fatores são de planejamento estratégico, fora da RAS. As políticas de gerenciamento de riscos devem estabelecer limites e procedimentos para manter a exposição em conformidade com os níveis fixados na RAS, com rastreamento e reporte tempestivo de exceções.",
-      "os níveis de risco por tipo e, quando aplicável, por horizonte de tempo; a capacidade de gerenciar riscos de forma efetiva e prudente; os objetivos estratégicos; e as condições de competitividade e o ambiente regulatório.",
-      "apenas a capacidade de gerenciamento e o ambiente regulatório, porque apetite por risco é definido pelo regulador.",
-      "os objetivos estratégicos e a competitividade, sendo vedado discriminar por tipo de risco para preservar a visão integrada.",
-      "unicamente riscos cobertos pelo RWA, discriminados por horizonte de tempo."
-    ],
-    "gabarito": 1,
-    "comentario": "A RAS não é um número solto: ela documenta quanto risco a instituição aceita assumir, discriminado por tipo de risco e, quando aplicável, por horizonte, levando em conta capacidade de gerenciar, objetivos estratégicos, competitividade e ambiente regulatório. Visão integrada não significa misturar tudo num limite único sem discriminação.\n\nReferência: Resolução CMN nº 4.557/2017, art. 5º, § 1º\nTrecho exato da norma: “os níveis de riscos que a instituição está disposta a assumir, nos termos do art. 6º, caput, discriminados por tipo de risco e, quando aplicável, por diferentes horizontes de tempo”"
-  },
-  {
-    "codigo": "RISCO-07",
-    "item": "2.10",
-    "ancora": "risco-07",
-    "enunciado": "Um conglomerado prudencial tem três instituições integrantes. Cada uma montou estrutura própria de gerenciamento de riscos e de capital, com RAS separadas e sem visão do conjunto, alegando autonomia societária. Segundo a Resolução nº 4.557/2017, para instituições S1 a S4 integrantes de um mesmo conglomerado prudencial,",
-    "alternativas": [
-      "cada estrutura de gerenciamento deve ser unificada para as instituições do mesmo conglomerado prudencial, e a estrutura unificada de riscos deve considerar os riscos do conglomerado e de cada instituição individualmente.",
-      "a autonomia societária prevalece: cada estrutura pode ser separada, desde que proporcional ao tamanho da instituição. A estrutura também deve ser compatível com o modelo de negócio, proporcional à exposição e adequada ao perfil de riscos e à importância sistêmica.",
-      "a unificação é exigida só para o gerenciamento de capital; riscos permanecem por instituição.",
-      "a unificação é facultada apenas a sistema cooperativo de crédito, nunca a conglomerado prudencial.",
-      "basta unificar a política de divulgação de informações; riscos e capital seguem separados."
+      "a política única é admitida, mas quem não constitui política própria deve formalizar a opção em reunião do conselho de administração ou, se inexistente, da diretoria; e a responsabilidade do diretor indicado deve ser observada em cada instituição, mesmo com política única.",
+      "a alegação está correta: política única dispensa formalização e diretor responsável por instituição. A política deve contemplar diretrizes de papéis e responsabilidades, avaliação prévia de novos produtos e tecnologias, cultura organizacional de prevenção, seleção e capacitação de funcionários e comprometimento da alta administração.",
+      "a política única é vedada; cada instituição deve ter política própria aprovada pelo conselho.",
+      "a formalização é exigida, mas o diretor responsável passa a ser único para todo o conglomerado.",
+      "o diretor responsável é exigido por instituição, mas a formalização da opção é facultativa."
     ],
     "gabarito": 0,
-    "comentario": "Conglomerado prudencial, estrutura unificada — tanto de riscos quanto de capital. E unificar não é apagar a instituição individual: a estrutura de riscos considera o conjunto e cada integrante, além das entidades controladas ou participadas. A faculdade de estrutura centralizada é a regra do sistema cooperativo, não a do conglomerado.\n\nReferência: Resolução CMN nº 4.557/2017, art. 2º, § 2º; art. 53; art. 54\nTrecho exato da norma: “Cada estrutura de gerenciamento de que trata o caput deve ser unificada para as instituições integrantes de um mesmo conglomerado prudencial”"
-  },
-  {
-    "codigo": "RISCO-11",
-    "item": "2.11",
-    "ancora": "risco-11",
-    "enunciado": "Um banco nomeou como CRO o diretor da área comercial, que também preside o comitê de riscos e acumula a aprovação das operações que assume risco. A nomeação não passou pelo conselho de administração. Segundo a Resolução nº 4.557/2017, é correto afirmar que",
-    "alternativas": [
-      "o acúmulo é livre, porque o CRO pode desempenhar outras funções sem qualquer condição.",
-      "o CRO pode exercer outras funções desde que assegurada a inexistência de conflito de interesses; sua nomeação e destituição devem ser aprovadas pelo conselho de administração; e é condição para integrar o comitê de riscos não ser nem ter sido, nos últimos seis meses, o CRO.",
-      "o único problema é a falta de aprovação do conselho; presidir o comitê de riscos sendo CRO é expressamente permitido. O comitê de riscos deve ter no mínimo três integrantes, supervisionar o CRO e avaliar os níveis de apetite por riscos fixados na RAS.",
-      "o CRO não pode exercer nenhuma outra função, nem mesmo a avaliação da adequação de capital.",
-      "basta designar o nome do CRO perante o Banco Central para regularizar nomeação e acúmulos."
-    ],
-    "gabarito": 1,
-    "comentario": "O CRO pode acumular função, mas sem conflito de interesses — inclusive pode avaliar adequação de capital. Quem nomeia e destitui é o conselho de administração, e o nome é designado perante o Banco Central. E o comitê de riscos supervisiona o CRO; por isso quem é ou foi CRO nos últimos seis meses não pode integrá-lo.\n\nReferência: Resolução CMN nº 4.557/2017, art. 44, §§ 2º, 6º e 7º; art. 45, I, III e § 4º\nTrecho exato da norma: “Desde que assegurada a inexistência de conflito de interesses, admite-se que o CRO desempenhe outras funções na instituição”"
-  },
-  {
-    "codigo": "RISCO-12",
-    "item": "2.12",
-    "ancora": "risco-12",
-    "enunciado": "Uma instituição S1 utiliza modelo relevante de mensuração de risco. A avaliação periódica do modelo — premissas, metodologias, desempenho e backtesting — foi feita pela própria unidade que desenvolveu o modelo, que também assume riscos. Segundo a Resolução nº 4.557/2017, essa avaliação",
-    "alternativas": [
-      "é adequada, porque quem desenvolveu conhece melhor as premissas do modelo.",
-      "é adequada se houver comparação entre perdas estimadas e observadas, ainda que feita pelo desenvolvedor. Os modelos relevantes devem ser avaliados quanto à adequação e robustez das premissas e metodologias e quanto ao seu desempenho.",
-      "é vedada apenas para unidade que assume riscos; o desenvolvedor pode avaliar o próprio modelo.",
-      "não pode ser realizada por unidade responsável pelo desenvolvimento do modelo nem por unidade que assume riscos; a dispensa dessa restrição existe para S3 e S4, não para S1.",
-      "dispensa avaliação de desempenho quando as premissas forem robustas."
-    ],
-    "gabarito": 3,
-    "comentario": "Quem faz não se autoavalia: a avaliação periódica do modelo não pode ficar com quem o desenvolveu nem com quem assume o risco. A norma dispensa dessa restrição S3 e S4 — proporcionalidade —, mas não o S1 do caso. Backtesting é parte da avaliação, não salvo-conduto para fazê-la em casa.\n\nReferência: Resolução CMN nº 4.557/2017, art. 9º e parágrafo único; art. 59, II; art. 60, III\nTrecho exato da norma: “A avaliação dos modelos de que trata o caput não pode ser realizada por unidade responsável pelo seu desenvolvimento nem por unidade que assume riscos.”"
-  },
-  {
-    "codigo": "RISCO-09",
-    "item": "2.13",
-    "ancora": "risco-09",
-    "enunciado": "Uma instituição S1 montou seu programa de testes de estresse apenas com análise de sensibilidade, variando um parâmetro por vez. Argumentou que análise de cenários e teste reverso seriam redundantes. Segundo a Resolução nº 4.557/2017, o programa de testes de estresse deve utilizar, de forma adequada às necessidades do gerenciamento de riscos,",
-    "alternativas": [
-      "apenas análise de sensibilidade, porque ela isola o parâmetro relevante.",
-      "análise de sensibilidade e análise de cenários, sendo o teste reverso exigido somente quando o Banco Central o determinar caso a caso. O programa deve abranger os riscos relevantes, avaliar concentrações significativas e prever premissas e parâmetros adversos adequadamente severos.",
-      "análise de cenários e teste reverso, dispensada a análise de sensibilidade para o S1.",
-      "qualquer uma das metodologias, à escolha da instituição, desde que documentada.",
-      "análise de sensibilidade, análise de cenários e teste de estresse reverso — este último voltado a identificar eventos associados a níveis predefinidos de resultado, capital ou liquidez, inclusive a inviabilidade da instituição."
-    ],
-    "gabarito": 4,
-    "comentario": "São três metodologias com perguntas diferentes: sensibilidade mexe num parâmetro; cenários mexem em vários, de forma simultânea e coerente; o reverso parte do desfecho ruim — inclusive inviabilidade — e procura o evento que leva até ele. Para o S1 não há a dispensa do reverso que existe para S2, S3 e S4.\n\nReferência: Resolução CMN nº 4.557/2017, art. 11, III a V; art. 12, III; art. 58\nTrecho exato da norma: “utilizar, de forma adequada às necessidades do gerenciamento de riscos, as seguintes metodologias de teste de estresse: a) análise de sensibilidade; b) análise de cenários; c) teste de estresse reverso”"
-  },
-  {
-    "codigo": "RISCO-05",
-    "item": "2.14",
-    "ancora": "risco-05",
-    "enunciado": "Duas instituições revisam suas obrigações quanto às análises de cenários de risco operacional, voltadas a estimar exposição a eventos raros e de alta severidade. A instituição Alfa é S3; a instituição Beta é S2. Segundo as dispensas específicas por segmento da Resolução nº 4.557/2017, é correto afirmar que",
-    "alternativas": [
-      "ambas estão dispensadas, porque análise de cenário de risco operacional só é exigida do S1.",
-      "nenhuma está dispensada, porque dispensa por segmento não alcança risco operacional.",
-      "Alfa (S3) está dispensada de realizar análises de cenários de risco operacional; Beta (S2) não recebeu essa dispensa — a dispensa do S2, no programa de testes de estresse, é a do teste de estresse reverso.",
-      "Beta (S2) está dispensada e Alfa (S3) não, pois a proporcionalidade beneficia primeiro os segmentos maiores. Os resultados das análises de cenários, quando realizadas, devem ser considerados na revisão da estrutura de gerenciamento de riscos e na alocação de capital.",
-      "ambas devem realizar a análise, mas o S3 pode substituir os resultados por relatórios de perdas relevantes."
-    ],
-    "gabarito": 2,
-    "comentario": "Não confunda os dois 'cenários': análise de cenários de risco operacional (eventos raros e severos) é dispensada para S3 e S4. Para o S2, a dispensa expressa é outra: não usar o teste de estresse reverso no programa de testes de estresse. Relatório de perdas relevantes é obrigação distinta e não substitui a análise de cenários de quem deve fazê-la.\n\nReferência: Resolução CMN nº 4.557/2017, art. 33, VI; art. 58; art. 59, IX\nTrecho exato da norma: “realizar análises de cenários de risco operacional conforme disposto no art. 33, inciso VI e § 2º”"
-  },
-  {
-    "codigo": "RISCO-04",
-    "item": "2.15",
-    "ancora": "risco-04",
-    "enunciado": "Uma instituição S1 identificou uma perda operacional relevante associada ao risco de crédito: um erro de processo na formalização de garantias gerou perda quantificável. A área de crédito já registrou o fato em sua base própria. A área de risco operacional sustentou que, por já constar de outra base e por estar associada ao crédito, a perda não deveria entrar na base de dados de risco operacional. Essa sustentação está",
-    "alternativas": [
-      "correta, porque a base de risco operacional só recebe perdas sem associação com outros riscos.",
-      "correta, porque o registro em uma única base evita duplicidade e atende ao gerenciamento integrado.",
-      "incorreta apenas quanto às provisões, que entram na base; despesas relacionadas ao evento ficam fora.",
-      "incorreta apenas se a perda superar o apetite por riscos da RAS; abaixo dele, o registro é facultativo. O processo deve coletar tempestivamente informações para a base, classificar e agregar perdas relevantes e efetuar análise de causa raiz de cada perda operacional relevante, com relatórios indicando procedimentos para correção de falhas identificadas.",
-      "incorreta: devem constar da base de risco operacional as perdas operacionais associadas ao risco de crédito, de mercado, social, ambiental e climático, independentemente de também constarem de outras bases."
-    ],
-    "gabarito": 4,
-    "comentario": "A norma manda registrar na base de risco operacional também as perdas operacionais associadas a crédito, mercado, risco social, ambiental e climático — mesmo que já estejam em outra base. A base contém valores de perdas, incluindo provisões e despesas do evento, e deve ser usada no gerenciamento. 'Já registrei em outro lugar' é justamente o argumento que a norma afasta.\n\nReferência: Resolução CMN nº 4.557/2017, art. 34, caput e § 2º\nTrecho exato da norma: “Devem constar da base de dados de risco operacional as perdas operacionais associadas ao risco de crédito, ao risco de mercado, ao risco social, ao risco ambiental e ao risco climático, independentemente de também constarem de outras bases de dados.”"
-  },
-  {
-    "codigo": "RISCO-06",
-    "item": "2.16",
-    "ancora": "risco-06",
-    "enunciado": "Após uma falha relevante de processo, um banco S2 reforçou o treinamento apenas dos empregados da unidade de risco operacional, argumentando que prestadores terceirizados relevantes recebem capacitação de suas próprias empresas e que os demais empregados não precisam conhecer o tema. Também decidiu omitir as perdas operacionais relevantes dos relatórios gerenciais, para não expor fragilidades. Segundo a Resolução nº 4.557/2017,",
-    "alternativas": [
-      "ambas as decisões são adequadas, porque capacitação e reporte são internos à unidade específica de riscos.",
-      "a capacitação restrita está correta, mas as perdas relevantes devem constar dos relatórios gerenciais.",
-      "a omissão nos relatórios é admitida se o comitê de riscos for informado verbalmente; a capacitação deve alcançar todos os empregados. Devem ser disseminados ao pessoal, em linguagem compatível com a área de atuação, o apetite por riscos da RAS, os procedimentos de reporte de não observância e as políticas, estratégias, processos e limites da estrutura de gerenciamento de riscos.",
-      "a instituição deve assegurar capacitação adequada sobre risco operacional de todos os empregados e dos prestadores terceirizados relevantes, e os relatórios gerenciais devem incluir informações sobre perdas operacionais relevantes.",
-      "a capacitação de terceirizados é exigida, mas a dos empregados só é exigida para quem assume risco de crédito ou de mercado."
-    ],
-    "gabarito": 3,
-    "comentario": "Risco operacional nasce no processo de todo mundo: a capacitação é de todos os empregados e dos terceirizados relevantes. E perda relevante não se esconde: ela entra nos relatórios gerenciais previstos no art. 7º, X. Informação verbal ao comitê não substitui o relatório.\n\nReferência: Resolução CMN nº 4.557/2017, art. 35; art. 36\nTrecho exato da norma: “A instituição deve se assegurar da adequada capacitação sobre risco operacional de todos os empregados e dos prestadores de serviços terceirizados relevantes.”"
-  },
-  {
-    "codigo": "RISCO-01",
-    "item": "2.17",
-    "ancora": "risco-01",
-    "enunciado": "Um banco S2 sofreu três perdas no mesmo semestre: (i) indenizou clientes por cláusula contratual considerada inadequada; (ii) pagou sanção por descumprimento de dispositivo legal; (iii) registrou perda porque um tomador de crédito, com capacidade de pagamento deteriorada, não honrou o empréstimo. Para fins da definição de risco operacional da Resolução nº 4.557/2017, é correto afirmar que",
-    "alternativas": [
-      "apenas (i) é risco operacional, pois sanção por descumprimento legal é risco de conformidade, fora da definição do art. 32.",
-      "(i) e (ii) estão incluídos no risco operacional, que abrange o risco legal associado a contratos inadequados, sanções e indenizações a terceiros; (iii), como descrito, é risco de crédito.",
-      "as três perdas são risco operacional, porque toda perda quantificável registrada pela instituição deve constar da base de dados de risco operacional. A base de dados, por sua vez, deve conter provisões e despesas relacionadas a cada evento de perda e ser considerada no gerenciamento do risco operacional.",
-      "(i) e (iii) são risco operacional, mas (ii) não, porque sanção imposta por autoridade é evento externo e eventos externos não compõem a definição.",
-      "nenhuma é risco operacional, porque a definição exige falha de sistemas de tecnologia da informação."
-    ],
-    "gabarito": 1,
-    "comentario": "Risco operacional é a possibilidade de perdas por eventos externos ou falha/deficiência/inadequação de processos internos, pessoas ou sistemas. E a definição inclui expressamente o risco legal: contrato inadequado, sanção por descumprir a lei e indenização a terceiros. Já o calote do tomador, sem falha do banco, é risco de crédito. Pegadinha: a base de dados até registra perdas operacionais associadas a outros riscos, mas isso não transforma todo calote em risco operacional.\n\nReferência: Resolução CMN nº 4.557/2017, art. 32, caput e § 1º\nTrecho exato da norma: “A definição de que trata o caput inclui o risco legal associado à inadequação ou deficiência em contratos firmados pela instituição, às sanções em razão de descumprimento de dispositivos legais e às indenizações por danos a terceiros decorrentes das atividades desenvolvidas pela instituição.”"
-  },
-  {
-    "codigo": "RISCO-02",
-    "item": "2.18",
-    "ancora": "risco-02",
-    "enunciado": "Em uma instituição de pagamento, ocorreram: (i) falha na autenticação do usuário final em transação de pagamento; (ii) atraso na iniciação de transação de pagamento; (iii) queda do preço de um título da carteira de negociação por variação da taxa de juros de mercado, sem falha interna. Segundo a Resolução nº 4.557/2017, são eventos de risco operacional",
-    "alternativas": [
-      "apenas (i), porque atraso na iniciação é tratado somente como falha de liquidez.",
-      "apenas (ii) e (iii), porque autenticação do usuário é tema exclusivo de segurança cibernética, fora do risco operacional. A estrutura deve prever ainda segregação de funções nos ambientes de tecnologia da informação destinados ao desenvolvimento, teste e produção, além de revisão das medidas de segurança e de sigilo de dados após falhas e antes de alterações de infraestrutura ou procedimentos.",
-      "(i), (ii) e (iii), porque qualquer perda em atividade de pagamento ou em carteira é operacional.",
-      "apenas (i) e (ii); a perda por variação de preço de mercado, sem falha de processo, pessoa, sistema ou evento externo operacional, não se enquadra como evento de risco operacional.",
-      "nenhum deles, porque atividades de pagamento foram excluídas do gerenciamento de risco operacional."
-    ],
-    "gabarito": 3,
-    "comentario": "Para atividades de pagamento, a norma lista como falhas de risco operacional, entre outras, a falha na identificação/autenticação do usuário e as falhas na iniciação da transação — incluindo atraso, não execução e execução incorreta. Já perder porque o preço de mercado se moveu é risco de mercado, não falha operacional. O distrator mistura 'perda' com 'risco operacional': nem toda perda é operacional.\n\nReferência: Resolução CMN nº 4.557/2017, art. 32, § 2º e § 3º; art. 33, § 3º, VIII\nTrecho exato da norma: “falhas na identificação e autenticação do usuário final em transação de pagamento”"
-  },
-  {
-    "codigo": "RISCO-03",
-    "item": "2.19",
-    "ancora": "risco-03",
-    "enunciado": "Um banco terceirizou a infraestrutura de TI que sustenta seus canais de pagamento. O contrato prevê sigilo e nível de serviço, mas veda o acesso do Banco Central às dependências do contratado, sob o argumento de que o contratado não é instituição autorizada. À luz da Resolução nº 4.557/2017, essa cláusula",
-    "alternativas": [
-      "não atende à norma: na terceirização de TI, o contrato deve estipular acesso do Banco Central aos termos firmados, à documentação e informações dos serviços e às dependências do contratado, além do acesso da contratante aos dados.",
-      "é válida, porque o acesso do Banco Central alcança apenas instituições autorizadas, nunca prestadores terceirizados.",
-      "é válida apenas para serviços de TI não relacionados a pagamentos; para pagamentos, basta o acesso da contratante aos dados.",
-      "não atende à norma apenas porque falta cláusula de acesso da contratante; o acesso do Banco Central às dependências é facultativo. A estrutura deve ainda prever políticas de terceirização com critérios de decisão e condições contratuais mínimas para mitigar o risco operacional.",
-      "é válida se o conselho de administração aprovar a terceirização e a RAS registrar o apetite por risco operacional."
-    ],
-    "gabarito": 0,
-    "comentario": "Terceirizar não terceiriza a supervisão. O contrato de TI tem de garantir: o contratado cumpre os requisitos de segurança previstos; a contratante acessa dados e informações do serviço; e o Banco Central acessa termos, documentação/informações e até as dependências do contratado. Aprovação interna e RAS não dispensam essa cláusula.\n\nReferência: Resolução CMN nº 4.557/2017, art. 33, § 1º\nTrecho exato da norma: “o Banco Central do Brasil terá acesso a:”"
-  },
-  {
-    "codigo": "PLD-10",
-    "item": "2.20",
-    "ancora": "pld-10",
-    "enunciado": "Uma instituição elaborou o relatório de avaliação de efetividade com data-base de 31 de dezembro, encaminhou-o para ciência em maio do ano seguinte e arquivou dossiês de análise de operações suspeitas por cinco anos, alegando ser o prazo geral de guarda. Segundo a Circular nº 3.978/2020,",
-    "alternativas": [
-      "o relatório pode ser encaminhado até 30 de junho, e o dossiê é guardado por cinco anos, como os demais documentos.",
-      "a data-base é 31 de dezembro, sem prazo de encaminhamento; o dossiê é guardado por dez anos contados do fim do relacionamento. O relatório deve descrever metodologia, testes aplicados, qualificação dos avaliadores e deficiências identificadas na avaliação de efetividade.",
-      "o plano de ação é encaminhado até 31 de março, junto com o relatório de efetividade, e o dossiê por cinco anos.",
-      "o relatório é anual, com data-base de 31 de dezembro, e deve ser encaminhado para ciência até 31 de março do ano seguinte ao comitê de auditoria, quando houver, e ao conselho de administração ou, se inexistente, à diretoria; o plano de ação e seu relatório de acompanhamento vão para ciência e avaliação até 30 de junho; e o dossiê de análise deve ser conservado por no mínimo dez anos.",
-      "a avaliação de efetividade é bienal, como a revisão da avaliação interna de risco, e o dossiê por dez anos."
-    ],
-    "gabarito": 3,
-    "comentario": "Não troque os prazos: efetividade é anual, data-base 31/12, ciência até 31/3; plano de ação e acompanhamento, até 30/6. Bienal é a revisão da avaliação interna de risco. E dossiê de análise fica no mínimo dez anos — os cinco anos valem para outros documentos listados no art. 66.\n\nReferência: Circular BCB nº 3.978/2020, art. 62, § 2º; art. 65, § 2º; art. 66, § 2º; art. 67, IV\nTrecho exato da norma: “elaborado anualmente, com data-base de 31 de dezembro; e II - encaminhado, para ciência, até 31 de março do ano seguinte ao da data-base”"
+    "comentario": "Política única por conglomerado ou sistema cooperativo é admitida — mas não é informal: a instituição sem política própria formaliza a opção em reunião do conselho ou da diretoria. E diretor responsável é por instituição, mesmo quando há centralização de política, avaliação, monitoramento, análise ou comunicação.\n\nReferência: Circular BCB nº 3.978/2020, art. 4º e parágrafo único; art. 9º, § 2º\nTrecho exato da norma: “Admite-se a adoção de política de prevenção à lavagem de dinheiro e ao financiamento do terrorismo única por conglomerado prudencial e por sistema cooperativo de crédito.”"
   },
   {
     "codigo": "PLD-02",
-    "item": "2.21",
+    "item": "2.9",
     "ancora": "pld-02",
     "enunciado": "Uma instituição fez avaliação interna de risco de PLD/FT considerando apenas o perfil dos clientes. O documento foi aprovado pelo diretor responsável, mas não foi encaminhado para ciência de nenhum colegiado e está há três anos sem revisão, sem alteração significativa de perfis no período. Segundo a Circular nº 3.978/2020, a avaliação interna de risco deve",
     "alternativas": [
@@ -2261,8 +2161,23 @@ export const QUESTOES = [
     "comentario": "Avaliação interna de risco olha quatro frentes: cliente, instituição (modelo e geografia), operações/produtos/serviços e pessoas que trabalham com ela. Ela é documentada, aprovada pelo diretor responsável, vai para ciência dos comitês, quando houver, e do conselho ou diretoria, e é revisada a cada dois anos — e também quando o perfil de risco muda de forma significativa.\n\nReferência: Circular BCB nº 3.978/2020, art. 10, § 1º; art. 12\nTrecho exato da norma: “a avaliação interna deve considerar, no mínimo, os perfis de risco: I - dos clientes; II - da instituição, incluindo o modelo de negócio e a área geográfica de atuação; III - das operações, transações, produtos e serviços”"
   },
   {
+    "codigo": "PLD-03",
+    "item": "2.9",
+    "ancora": "pld-03",
+    "enunciado": "Uma instituição identificou um novo cliente, mas a qualificação ficou incompleta por insuficiência de informações. Ela iniciou a relação de negócios e, passados 45 dias, ainda não concluiu a qualificação, embora o monitoramento estivesse funcionando. Segundo a Circular nº 3.978/2020,",
+    "alternativas": [
+      "o início é sempre vedado até concluir identificação e qualificação, sem qualquer exceção.",
+      "o início é admitido por até 30 dias em caso de insuficiência de informações de qualificação, desde que não haja prejuízo ao monitoramento e à seleção; aos 45 dias, a situação não mais se enquadra nessa admissão.",
+      "o prazo admitido é de 45 dias, o mesmo do monitoramento e da análise de operações suspeitas.",
+      "o início é admitido por tempo indeterminado se o cliente for classificado em categoria de menor risco. Os procedimentos destinados a conhecer clientes devem ser formalizados em manual específico aprovado pela diretoria e mantido atualizado, compatíveis com o perfil de risco do cliente, com a política e com a avaliação interna de risco.",
+      "a vedação alcança só a identificação; qualificação incompleta nunca impede o início da relação."
+    ],
+    "gabarito": 1,
+    "comentario": "Regra: não começa relação sem identificação e qualificação concluídas. Exceção estreita: insuficiência de informação de qualificação permite começar por no máximo 30 dias, sem prejudicar monitoramento e seleção. Não confunda com os 45 dias do monitoramento/seleção e da análise — são prazos de etapas diferentes.\n\nReferência: Circular BCB nº 3.978/2020, art. 23 e parágrafo único\nTrecho exato da norma: “Admite-se, por um período máximo de trinta dias, o início da relação de negócios em caso de insuficiência de informações relativas à qualificação do cliente, desde que não haja prejuízo aos procedimentos de monitoramento e seleção de que trata o art. 39.”"
+  },
+  {
     "codigo": "PLD-04",
-    "item": "2.22",
+    "item": "2.9",
     "ancora": "pld-04",
     "enunciado": "Na qualificação de cliente pessoa jurídica, uma instituição fixou em 40% o valor mínimo de referência de participação societária para identificar o beneficiário final, justificando que assim reduz custo operacional. Também deixou de considerar representante que exerce comando de fato sobre a empresa, por ele não deter participação. Segundo a Circular nº 3.978/2020,",
     "alternativas": [
@@ -2276,8 +2191,53 @@ export const QUESTOES = [
     "comentario": "Beneficiário final é a pessoa natural no fim da cadeia societária. O corte de participação é definido com base no risco, justificado no manual, e não pode passar de 25% — direta mais indireta. E quem manda de fato, mesmo sem cota, também é beneficiário final.\n\nReferência: Circular BCB nº 3.978/2020, art. 24, caput e § 2º; art. 25\nTrecho exato da norma: “O valor mínimo de referência de participação societária de que trata o caput deve ser estabelecido com base no risco e não pode ser superior a 25% (vinte e cinco por cento), considerada, em qualquer caso, a participação direta e a indireta.”"
   },
   {
+    "codigo": "PLD-05",
+    "item": "2.9",
+    "ancora": "pld-05",
+    "enunciado": "Um cliente deixou de exercer mandato eletivo federal há quatro anos. A instituição retirou sua qualificação como pessoa exposta politicamente imediatamente ao fim do mandato e, ao avaliar o interesse em manter o relacionamento com um familiar de PEP, a decisão foi tomada pelo próprio responsável pela autorização do relacionamento. Segundo a Circular nº 3.978/2020,",
+    "alternativas": [
+      "a retirada imediata está correta, porque a condição de PEP cessa com o cargo; e a avaliação pode ser do responsável pela autorização. Para clientes residentes no exterior, devem ser adotadas pelo menos duas providências entre declaração expressa do cliente, informações públicas disponíveis e consulta a bases de dados sobre pessoas expostas politicamente.",
+      "o prazo posterior é de dois anos, o mesmo da revisão da avaliação interna de risco.",
+      "o prazo de cinco anos vale só para PEP estrangeiro; para brasileiro, cessa com o cargo.",
+      "a condição de PEP se aplica pelos cinco anos seguintes à data em que a pessoa deixou de se enquadrar nas categorias previstas; e a avaliação do interesse em iniciar ou manter relacionamento com PEP, representante, familiar ou estreito colaborador deve ser feita por detentor de cargo ou função de nível hierárquico superior ao do responsável pela autorização.",
+      "a avaliação por nível superior é exigida apenas para o próprio PEP, não para familiar ou estreito colaborador."
+    ],
+    "gabarito": 3,
+    "comentario": "PEP não 'desliga' ao sair do cargo: a condição continua por cinco anos depois. E decidir manter relacionamento com PEP — ou representante, familiar e estreito colaborador — é decisão de quem está acima de quem autorizou o relacionamento. Os dois anos são da revisão da avaliação interna, outra etapa.\n\nReferência: Circular BCB nº 3.978/2020, art. 19, § 2º, III, e § 3º; art. 27, § 5º\nTrecho exato da norma: “A condição de pessoa exposta politicamente deve ser aplicada pelos cinco anos seguintes à data em que a pessoa deixou de se enquadrar nas categorias previstas nos §§ 1º, 2º, e 3º.”"
+  },
+  {
+    "codigo": "PLD-06",
+    "item": "2.9",
+    "ancora": "pld-06",
+    "enunciado": "Um cliente fez depósito em espécie de R$ 60.000,00 e recusou informar a origem dos recursos. A instituição registrou proprietário e portador, mas, diante da recusa, não registrou a recusa nem usou o fato no monitoramento, alegando que sem origem declarada nada havia a registrar. Segundo a Circular nº 3.978/2020, no depósito ou aporte em espécie igual ou superior a R$ 50.000,00,",
+    "alternativas": [
+      "a instituição deve recusar o depósito se o cliente não informar a origem.",
+      "devem ser registrados proprietário, portador e origem dos recursos; se houver recusa em prestar a informação da origem, a instituição registra o fato e usa essa informação nos procedimentos de monitoramento, seleção e análise.",
+      "basta registrar proprietário e portador; origem é informação facultativa acima de R$ 50.000,00. O registro deve conter ainda tipo, valor, data, identificação do titular e do beneficiário e canal utilizado na operação.",
+      "a origem só é registrada em saque em espécie, não em depósito.",
+      "a recusa deve ser comunicada ao cliente como operação suspeita antes do registro."
+    ],
+    "gabarito": 1,
+    "comentario": "Depósito/aporte em espécie de R$ 50 mil ou mais: registro reforçado com proprietário, portador e origem. Se o cliente recusa informar a origem, a recusa não some — ela é registrada e alimenta monitoramento, seleção e análise. A norma não manda recusar o depósito por isso, nem avisar o cliente.\n\nReferência: Circular BCB nº 3.978/2020, art. 34 e parágrafo único\nTrecho exato da norma: “Na hipótese de recusa do cliente ou do portador dos recursos em prestar a informação referida no inciso III do caput, a instituição deve registrar o fato e utilizar essa informação nos procedimentos de monitoramento, seleção e análise”"
+  },
+  {
+    "codigo": "PLD-07",
+    "item": "2.9",
+    "ancora": "pld-07",
+    "enunciado": "Uma instituição selecionou operação suspeita 50 dias após sua ocorrência e concluiu a análise 50 dias após a seleção. Para ganhar escala, contratou terceiro para realizar a análise, mantendo internamente apenas serviços auxiliares. Segundo a Circular nº 3.978/2020,",
+    "alternativas": [
+      "os prazos estão corretos, porque monitoramento e análise têm, somados, 90 dias contados da operação; e a análise pode ser terceirizada. Os sistemas de monitoramento e seleção devem conter informações detalhadas das operações e da identificação e qualificação dos envolvidos, com documentação dos parâmetros, variáveis, regras e cenários utilizados.",
+      "o prazo de 45 dias vale só para a análise; monitoramento e seleção não têm prazo máximo.",
+      "o monitoramento e a seleção devem ocorrer em até 45 dias da operação ou situação, e a análise em até 45 dias da seleção; é vedada a contratação de terceiros para realizar a análise e sua realização no exterior, sem prejuízo de serviços auxiliares à análise.",
+      "a análise pode ser terceirizada se formalizada em dossiê, vedada apenas sua realização no exterior.",
+      "os prazos são de 30 dias para cada etapa, como no início de relação com qualificação incompleta."
+    ],
+    "gabarito": 2,
+    "comentario": "São dois relógios de 45 dias: um da ocorrência até monitoramento/seleção, outro da seleção até o fim da análise. E análise de operação suspeita é indelegável: não contrata terceiro para analisar nem analisa no exterior — serviço auxiliar, esse sim, pode. A análise é formalizada em dossiê, comunique ou não ao Coaf.\n\nReferência: Circular BCB nº 3.978/2020, art. 39, parágrafo único; art. 43, §§ 1º e 2º; art. 44\nTrecho exato da norma: “O período para a execução dos procedimentos de monitoramento e de seleção das operações e situações suspeitas não pode exceder o prazo de quarenta e cinco dias, contados a partir da data de ocorrência da operação ou da situação.”"
+  },
+  {
     "codigo": "PLD-08",
-    "item": "2.23",
+    "item": "2.9",
     "ancora": "pld-08",
     "enunciado": "Após análise em dossiê, uma instituição decidiu comunicar ao Coaf uma operação suspeita de R$ 8.000,00 e, no mesmo dia, realizou saque em espécie de R$ 55.000,00 para outro cliente, sem indícios de lavagem. Ela entendeu que só deveria comunicar o saque, por superar R$ 50.000,00, e que poderia avisar os envolvidos. Segundo a Circular nº 3.978/2020,",
     "alternativas": [
@@ -2292,7 +2252,7 @@ export const QUESTOES = [
   },
   {
     "codigo": "PLD-09",
-    "item": "2.24",
+    "item": "2.9",
     "ancora": "pld-09",
     "enunciado": "Em 2026, uma instituição realizou: (i) operação de câmbio com recebimento de moeda estrangeira em espécie equivalente a US$ 12.000,00; (ii) transferência de ativos virtuais para carteira autocustodiada equivalente a US$ 12.000,00; (iii) transferência de ativos virtuais entre contas mantidas na própria instituição, equivalente a US$ 12.000,00, sem carteira autocustodiada. Segundo o art. 49 da Circular nº 3.978/2020, na redação vigente, são objeto de comunicação específica ao Coaf",
     "alternativas": [
@@ -2306,79 +2266,19 @@ export const QUESTOES = [
     "comentario": "A comunicação específica ganhou dois incisos em dólares: câmbio com moeda estrangeira em espécie a partir de US$ 10 mil e transferência de ativo virtual para ou de carteira autocustodiada a partir do equivalente a US$ 10 mil. Transferência interna, sem autocustódia, não é esse inciso — pode até ser analisada como suspeita, mas não é comunicação específica automática.\n\nReferência: Circular BCB nº 3.978/2020, art. 49, IV e V (incluídos pela Resolução BCB nº 591, de 30/9/2026)\nTrecho exato da norma: “as operações de câmbio com entrega ou recebimento de moeda estrangeira em espécie de valor igual ou superior a US$10.000,00 (dez mil dólares dos Estados Unidos) ou o seu equivalente em outras moedas”"
   },
   {
-    "codigo": "PLD-03",
-    "item": "2.25",
-    "ancora": "pld-03",
-    "enunciado": "Uma instituição identificou um novo cliente, mas a qualificação ficou incompleta por insuficiência de informações. Ela iniciou a relação de negócios e, passados 45 dias, ainda não concluiu a qualificação, embora o monitoramento estivesse funcionando. Segundo a Circular nº 3.978/2020,",
+    "codigo": "PLD-10",
+    "item": "2.9",
+    "ancora": "pld-10",
+    "enunciado": "Uma instituição elaborou o relatório de avaliação de efetividade com data-base de 31 de dezembro, encaminhou-o para ciência em maio do ano seguinte e arquivou dossiês de análise de operações suspeitas por cinco anos, alegando ser o prazo geral de guarda. Segundo a Circular nº 3.978/2020,",
     "alternativas": [
-      "o início é sempre vedado até concluir identificação e qualificação, sem qualquer exceção.",
-      "o início é admitido por até 30 dias em caso de insuficiência de informações de qualificação, desde que não haja prejuízo ao monitoramento e à seleção; aos 45 dias, a situação não mais se enquadra nessa admissão.",
-      "o prazo admitido é de 45 dias, o mesmo do monitoramento e da análise de operações suspeitas.",
-      "o início é admitido por tempo indeterminado se o cliente for classificado em categoria de menor risco. Os procedimentos destinados a conhecer clientes devem ser formalizados em manual específico aprovado pela diretoria e mantido atualizado, compatíveis com o perfil de risco do cliente, com a política e com a avaliação interna de risco.",
-      "a vedação alcança só a identificação; qualificação incompleta nunca impede o início da relação."
-    ],
-    "gabarito": 1,
-    "comentario": "Regra: não começa relação sem identificação e qualificação concluídas. Exceção estreita: insuficiência de informação de qualificação permite começar por no máximo 30 dias, sem prejudicar monitoramento e seleção. Não confunda com os 45 dias do monitoramento/seleção e da análise — são prazos de etapas diferentes.\n\nReferência: Circular BCB nº 3.978/2020, art. 23 e parágrafo único\nTrecho exato da norma: “Admite-se, por um período máximo de trinta dias, o início da relação de negócios em caso de insuficiência de informações relativas à qualificação do cliente, desde que não haja prejuízo aos procedimentos de monitoramento e seleção de que trata o art. 39.”"
-  },
-  {
-    "codigo": "PLD-07",
-    "item": "2.26",
-    "ancora": "pld-07",
-    "enunciado": "Uma instituição selecionou operação suspeita 50 dias após sua ocorrência e concluiu a análise 50 dias após a seleção. Para ganhar escala, contratou terceiro para realizar a análise, mantendo internamente apenas serviços auxiliares. Segundo a Circular nº 3.978/2020,",
-    "alternativas": [
-      "os prazos estão corretos, porque monitoramento e análise têm, somados, 90 dias contados da operação; e a análise pode ser terceirizada. Os sistemas de monitoramento e seleção devem conter informações detalhadas das operações e da identificação e qualificação dos envolvidos, com documentação dos parâmetros, variáveis, regras e cenários utilizados.",
-      "o prazo de 45 dias vale só para a análise; monitoramento e seleção não têm prazo máximo.",
-      "o monitoramento e a seleção devem ocorrer em até 45 dias da operação ou situação, e a análise em até 45 dias da seleção; é vedada a contratação de terceiros para realizar a análise e sua realização no exterior, sem prejuízo de serviços auxiliares à análise.",
-      "a análise pode ser terceirizada se formalizada em dossiê, vedada apenas sua realização no exterior.",
-      "os prazos são de 30 dias para cada etapa, como no início de relação com qualificação incompleta."
-    ],
-    "gabarito": 2,
-    "comentario": "São dois relógios de 45 dias: um da ocorrência até monitoramento/seleção, outro da seleção até o fim da análise. E análise de operação suspeita é indelegável: não contrata terceiro para analisar nem analisa no exterior — serviço auxiliar, esse sim, pode. A análise é formalizada em dossiê, comunique ou não ao Coaf.\n\nReferência: Circular BCB nº 3.978/2020, art. 39, parágrafo único; art. 43, §§ 1º e 2º; art. 44\nTrecho exato da norma: “O período para a execução dos procedimentos de monitoramento e de seleção das operações e situações suspeitas não pode exceder o prazo de quarenta e cinco dias, contados a partir da data de ocorrência da operação ou da situação.”"
-  },
-  {
-    "codigo": "PLD-05",
-    "item": "2.27",
-    "ancora": "pld-05",
-    "enunciado": "Um cliente deixou de exercer mandato eletivo federal há quatro anos. A instituição retirou sua qualificação como pessoa exposta politicamente imediatamente ao fim do mandato e, ao avaliar o interesse em manter o relacionamento com um familiar de PEP, a decisão foi tomada pelo próprio responsável pela autorização do relacionamento. Segundo a Circular nº 3.978/2020,",
-    "alternativas": [
-      "a retirada imediata está correta, porque a condição de PEP cessa com o cargo; e a avaliação pode ser do responsável pela autorização. Para clientes residentes no exterior, devem ser adotadas pelo menos duas providências entre declaração expressa do cliente, informações públicas disponíveis e consulta a bases de dados sobre pessoas expostas politicamente.",
-      "o prazo posterior é de dois anos, o mesmo da revisão da avaliação interna de risco.",
-      "o prazo de cinco anos vale só para PEP estrangeiro; para brasileiro, cessa com o cargo.",
-      "a condição de PEP se aplica pelos cinco anos seguintes à data em que a pessoa deixou de se enquadrar nas categorias previstas; e a avaliação do interesse em iniciar ou manter relacionamento com PEP, representante, familiar ou estreito colaborador deve ser feita por detentor de cargo ou função de nível hierárquico superior ao do responsável pela autorização.",
-      "a avaliação por nível superior é exigida apenas para o próprio PEP, não para familiar ou estreito colaborador."
+      "o relatório pode ser encaminhado até 30 de junho, e o dossiê é guardado por cinco anos, como os demais documentos.",
+      "a data-base é 31 de dezembro, sem prazo de encaminhamento; o dossiê é guardado por dez anos contados do fim do relacionamento. O relatório deve descrever metodologia, testes aplicados, qualificação dos avaliadores e deficiências identificadas na avaliação de efetividade.",
+      "o plano de ação é encaminhado até 31 de março, junto com o relatório de efetividade, e o dossiê por cinco anos.",
+      "o relatório é anual, com data-base de 31 de dezembro, e deve ser encaminhado para ciência até 31 de março do ano seguinte ao comitê de auditoria, quando houver, e ao conselho de administração ou, se inexistente, à diretoria; o plano de ação e seu relatório de acompanhamento vão para ciência e avaliação até 30 de junho; e o dossiê de análise deve ser conservado por no mínimo dez anos.",
+      "a avaliação de efetividade é bienal, como a revisão da avaliação interna de risco, e o dossiê por dez anos."
     ],
     "gabarito": 3,
-    "comentario": "PEP não 'desliga' ao sair do cargo: a condição continua por cinco anos depois. E decidir manter relacionamento com PEP — ou representante, familiar e estreito colaborador — é decisão de quem está acima de quem autorizou o relacionamento. Os dois anos são da revisão da avaliação interna, outra etapa.\n\nReferência: Circular BCB nº 3.978/2020, art. 19, § 2º, III, e § 3º; art. 27, § 5º\nTrecho exato da norma: “A condição de pessoa exposta politicamente deve ser aplicada pelos cinco anos seguintes à data em que a pessoa deixou de se enquadrar nas categorias previstas nos §§ 1º, 2º, e 3º.”"
-  },
-  {
-    "codigo": "PLD-01",
-    "item": "2.28",
-    "ancora": "pld-01",
-    "enunciado": "Um conglomerado prudencial adotou política única de prevenção à lavagem de dinheiro e ao financiamento do terrorismo. Uma instituição integrante, sem política própria, não formalizou a opção em reunião do conselho de administração nem da diretoria, e também não indicou diretor responsável perante o Banco Central, alegando que a política única dispensa ambas as providências. Segundo a Circular nº 3.978/2020,",
-    "alternativas": [
-      "a política única é admitida, mas quem não constitui política própria deve formalizar a opção em reunião do conselho de administração ou, se inexistente, da diretoria; e a responsabilidade do diretor indicado deve ser observada em cada instituição, mesmo com política única.",
-      "a alegação está correta: política única dispensa formalização e diretor responsável por instituição. A política deve contemplar diretrizes de papéis e responsabilidades, avaliação prévia de novos produtos e tecnologias, cultura organizacional de prevenção, seleção e capacitação de funcionários e comprometimento da alta administração.",
-      "a política única é vedada; cada instituição deve ter política própria aprovada pelo conselho.",
-      "a formalização é exigida, mas o diretor responsável passa a ser único para todo o conglomerado.",
-      "o diretor responsável é exigido por instituição, mas a formalização da opção é facultativa."
-    ],
-    "gabarito": 0,
-    "comentario": "Política única por conglomerado ou sistema cooperativo é admitida — mas não é informal: a instituição sem política própria formaliza a opção em reunião do conselho ou da diretoria. E diretor responsável é por instituição, mesmo quando há centralização de política, avaliação, monitoramento, análise ou comunicação.\n\nReferência: Circular BCB nº 3.978/2020, art. 4º e parágrafo único; art. 9º, § 2º\nTrecho exato da norma: “Admite-se a adoção de política de prevenção à lavagem de dinheiro e ao financiamento do terrorismo única por conglomerado prudencial e por sistema cooperativo de crédito.”"
-  },
-  {
-    "codigo": "PLD-06",
-    "item": "2.29",
-    "ancora": "pld-06",
-    "enunciado": "Um cliente fez depósito em espécie de R$ 60.000,00 e recusou informar a origem dos recursos. A instituição registrou proprietário e portador, mas, diante da recusa, não registrou a recusa nem usou o fato no monitoramento, alegando que sem origem declarada nada havia a registrar. Segundo a Circular nº 3.978/2020, no depósito ou aporte em espécie igual ou superior a R$ 50.000,00,",
-    "alternativas": [
-      "a instituição deve recusar o depósito se o cliente não informar a origem.",
-      "devem ser registrados proprietário, portador e origem dos recursos; se houver recusa em prestar a informação da origem, a instituição registra o fato e usa essa informação nos procedimentos de monitoramento, seleção e análise.",
-      "basta registrar proprietário e portador; origem é informação facultativa acima de R$ 50.000,00. O registro deve conter ainda tipo, valor, data, identificação do titular e do beneficiário e canal utilizado na operação.",
-      "a origem só é registrada em saque em espécie, não em depósito.",
-      "a recusa deve ser comunicada ao cliente como operação suspeita antes do registro."
-    ],
-    "gabarito": 1,
-    "comentario": "Depósito/aporte em espécie de R$ 50 mil ou mais: registro reforçado com proprietário, portador e origem. Se o cliente recusa informar a origem, a recusa não some — ela é registrada e alimenta monitoramento, seleção e análise. A norma não manda recusar o depósito por isso, nem avisar o cliente.\n\nReferência: Circular BCB nº 3.978/2020, art. 34 e parágrafo único\nTrecho exato da norma: “Na hipótese de recusa do cliente ou do portador dos recursos em prestar a informação referida no inciso III do caput, a instituição deve registrar o fato e utilizar essa informação nos procedimentos de monitoramento, seleção e análise”"
+    "comentario": "Não troque os prazos: efetividade é anual, data-base 31/12, ciência até 31/3; plano de ação e acompanhamento, até 30/6. Bienal é a revisão da avaliação interna de risco. E dossiê de análise fica no mínimo dez anos — os cinco anos valem para outros documentos listados no art. 66.\n\nReferência: Circular BCB nº 3.978/2020, art. 62, § 2º; art. 65, § 2º; art. 66, § 2º; art. 67, IV\nTrecho exato da norma: “elaborado anualmente, com data-base de 31 de dezembro; e II - encaminhado, para ciência, até 31 de março do ano seguinte ao da data-base”"
   },
   {
     "codigo": "SANC-01",

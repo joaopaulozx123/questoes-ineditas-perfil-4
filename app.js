@@ -169,6 +169,15 @@ function definirEstado(q, patch) {
   agendarSalvar();
 }
 
+function filtrarAssunto(num, botao) {
+  document.querySelectorAll(".aba-assunto").forEach((b) => b.classList.remove("ativa"));
+  if (botao) botao.classList.add("ativa");
+  document.querySelectorAll("section.item").forEach((sec) => {
+    sec.style.display = !num || sec.id === `item-${num.replace(".", "-")}` ? "" : "none";
+  });
+  if (num) document.getElementById(`item-${num.replace(".", "-")}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
 function montar() {
   if (montado) {
     QUESTOES.forEach(aplicarEstado);
@@ -197,11 +206,17 @@ function montar() {
       divisor.appendChild(el("h2", null, BLOCOS[item.bloco][0]));
       divisor.appendChild(el("p", null, BLOCOS[item.bloco][1]));
       const pills = el("div", "itens-bloco");
+      const todas = el("button", "aba-assunto ativa", "Todas");
+      todas.type = "button";
+      todas.addEventListener("click", () => filtrarAssunto(null, todas));
+      pills.appendChild(todas);
       ITENS.filter((i) => i.bloco === item.bloco && QUESTOES.some((q) => q.item === i.num))
         .forEach((i) => {
-          const a = el("a", null, i.num);
-          a.href = `#item-${i.num.replace(".", "-")}`;
-          pills.appendChild(a);
+          const n = QUESTOES.filter((q) => q.item === i.num).length;
+          const b = el("button", "aba-assunto", `${i.titulo} (${n})`);
+          b.type = "button";
+          b.addEventListener("click", () => filtrarAssunto(i.num, b));
+          pills.appendChild(b);
         });
       divisor.appendChild(pills);
       caixa.appendChild(divisor);
