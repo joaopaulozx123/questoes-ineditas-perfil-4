@@ -13,10 +13,11 @@ import {
   doc,
   getDoc,
   setDoc,
+  deleteField,
   serverTimestamp
 } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js";
 import { firebaseConfig, ALLOWED_EMAIL } from "./config.js";
-import { BLOCOS, ITENS, QUESTOES } from "./questions.js";
+import { BLOCOS, ITENS, QUESTOES, CODIGO_ANTIGO_PARA_NOVO } from "./questions.js";
 
 const LETRAS = ["a", "b", "c", "d", "e"];
 const BLOCO_DO_ITEM = Object.fromEntries(ITENS.map((i) => [i.num, String(i.bloco)]));
@@ -38,6 +39,29 @@ let timerSalvar = null;
 let ultimoHashSalvo = "";
 let salvando = false;
 let pendente = false;
+// Códigos antigos encontrados no progresso salvo: precisam ser apagados do
+// Firestore na próxima gravação, senão o merge os manteria e a marcação
+// antiga ressuscitaria depois de um "tentar de novo"/"recomeçar tudo".
+let codigosAntigosParaApagar = new Set();
+
+// Migra chaves de progresso do código antigo para o novo, sem perder nada:
+// chave desconhecida é preservada como está; se antigo e novo coexistem
+// (ex.: outro aparelho ainda na versão velha), vence o carimbo t mais recente.
+function migrarEstado(bruto) {
+  const migrado = {};
+  if (!bruto || typeof bruto !== "object") return migrado;
+  Object.entries(bruto).forEach(([codigo, valor]) => {
+    const novo = CODIGO_ANTIGO_PARA_NOVO[codigo];
+    if (novo) codigosAntigosParaApagar.add(codigo);
+    const chave = novo || codigo;
+    const atual = migrado[chave];
+    if (!atual || (valor?.t || 0) > (atual.t || 0)
+      || ((valor?.t || 0) === (atual.t || 0) && valor?.c && !atual.c)) {
+      migrado[chave] = valor;
+    }
+  });
+  return migrado;
+}
 
 function configurado() {
   return firebaseConfig.apiKey !== "COLE_AQUI"
@@ -81,7 +105,7 @@ function marcarSync(texto) {
 function agendarSalvar() {
   gravarCache();
   if (!usuario || !db) return;
-  if (hashEstado() === ultimoHashSalvo) return;
+  if (hashEstado() === ultimoHashSalvo && codigosAntigosParaApagar.size === 0) return;
   marcarSync("Alterações aguardando salvamento…");
   clearTimeout(timerSalvar);
   timerSalvar = setTimeout(salvarAgora, 2500);
@@ -90,21 +114,25 @@ function agendarSalvar() {
 async function salvarAgora() {
   if (!usuario || !db) return;
   const hash = hashEstado();
-  if (hash === ultimoHashSalvo) return;
+  if (hash === ultimoHashSalvo && codigosAntigosParaApagar.size === 0) return;
   if (salvando) {
     pendente = true;
     return;
   }
   salvando = true;
   marcarSync("Salvando progresso…");
+  const apagar = [...codigosAntigosParaApagar];
   try {
     const ref = doc(db, "users", usuario.uid, "progress", "main");
+    const answers = { ...estado };
+    apagar.forEach((codigo) => { answers[codigo] = deleteField(); });
     await setDoc(ref, {
       email: usuario.email,
-      answers: estado,
+      answers,
       updatedAt: serverTimestamp()
     }, { merge: true });
     ultimoHashSalvo = hash;
+    apagar.forEach((codigo) => codigosAntigosParaApagar.delete(codigo));
     marcarSync("Progresso salvo na sua conta.");
   } catch (e) {
     console.error(e);
@@ -120,11 +148,11 @@ async function salvarAgora() {
 
 async function carregarProgresso() {
   const cache = lerCache();
-  estado = cache && typeof cache === "object" ? cache : {};
+  estado = migrarEstado(cache);
   try {
     const ref = doc(db, "users", usuario.uid, "progress", "main");
     const snap = await getDoc(ref); // única leitura por login
-    const remoto = snap.exists() ? (snap.data().answers || {}) : {};
+    const remoto = migrarEstado(snap.exists() ? (snap.data().answers || {}) : {});
     // Mescla por questão usando o carimbo t: vence o mais recente.
     const codigos = new Set([...Object.keys(remoto), ...Object.keys(estado)]);
     const mesclado = {};
@@ -136,9 +164,10 @@ async function carregarProgresso() {
     });
     estado = mesclado;
     ultimoHashSalvo = JSON.stringify(remoto);
-    gravarCache();
+    gravarCache(); // cache já regravado só com códigos novos
     marcarSync("Progresso carregado da sua conta.");
-    if (hashEstado() !== ultimoHashSalvo) agendarSalvar();
+    // Grava se algo mudou na mescla ou se há código antigo para apagar do banco.
+    if (hashEstado() !== ultimoHashSalvo || codigosAntigosParaApagar.size > 0) agendarSalvar();
   } catch (e) {
     console.error(e);
     marcarSync("Usando o progresso guardado neste navegador.");
@@ -242,11 +271,16 @@ function montar() {
 
   document.getElementById("busca-codigo").addEventListener("submit", (ev) => {
     ev.preventDefault();
-    const bruto = document.getElementById("campo-codigo").value.trim().toUpperCase().replace(/\s+/g, "");
+    const bruto = document.getElementById("campo-codigo").value.trim().toUpperCase();
     const erro = document.getElementById("busca-erro");
-    const q = QUESTOES.find((x) => x.codigo === bruto);
+    // Aceita código novo com ou sem espaço/hífen após a sigla (CONT 1.2-01,
+    // CONT1.2-01, CONT-1.2-01) e também o código antigo (LAC-CONT-04).
+    const semEspaco = bruto.replace(/\s+/g, "");
+    const novo = (CODIGO_ANTIGO_PARA_NOVO[semEspaco] || semEspaco).replace(/\s+/g, "");
+    const q = QUESTOES.find((x) => x.codigo.replace(/\s+/g, "") === novo
+      || x.codigo.replace(/\s+/g, "") === novo.replace(/^([A-Z]+)-/, "$1"));
     if (!q) {
-      erro.textContent = bruto ? `Código ${bruto} não está na página.` : "Digite o código, por exemplo 7.5-D.";
+      erro.textContent = bruto ? `Código ${bruto} não está na página.` : "Digite o código, por exemplo CONT 1.2-01.";
       return;
     }
     erro.textContent = "";
