@@ -19,6 +19,9 @@ import { firebaseConfig, ALLOWED_EMAIL } from "./config.js";
 import { BLOCOS, ITENS, QUESTOES } from "./questions.js";
 
 const LETRAS = ["a", "b", "c", "d", "e"];
+const BLOCO_DO_ITEM = Object.fromEntries(ITENS.map((i) => [i.num, String(i.bloco)]));
+function blocoDaQuestao(q) { return BLOCO_DO_ITEM[q.item] || q.item.split(".")[0]; }
+function nomeBloco(n) { return (BLOCOS[n] && (BLOCOS[n][2] || BLOCOS[n][0])) || `Bloco ${n}`; }
 const gate = document.getElementById("auth-gate");
 const appEl = document.getElementById("app");
 const loginBtn = document.getElementById("login-google");
@@ -172,10 +175,14 @@ function definirEstado(q, patch) {
 function filtrarAssunto(num, botao) {
   document.querySelectorAll(".aba-assunto").forEach((b) => b.classList.remove("ativa"));
   if (botao) botao.classList.add("ativa");
+  const blocoAlvo = num ? BLOCO_DO_ITEM[num] : null;
   document.querySelectorAll("section.item").forEach((sec) => {
-    sec.style.display = !num || sec.id === `item-${num.replace(".", "-")}` ? "" : "none";
+    sec.style.display = !num || sec.dataset.item === num ? "" : "none";
   });
-  if (num) document.getElementById(`item-${num.replace(".", "-")}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+  document.querySelectorAll(".divisor-bloco").forEach((div) => {
+    div.style.display = !num || div.dataset.bloco === blocoAlvo ? "" : "none";
+  });
+  if (num) document.getElementById(`item-${num.replaceAll(".", "-")}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
 function montar() {
@@ -189,48 +196,48 @@ function montar() {
   const nav = document.getElementById("nav-blocos");
   const caixa = document.getElementById("questoes");
   Object.keys(BLOCOS).forEach((n) => {
-    const qtd = QUESTOES.filter((q) => q.item.split(".")[0] === n).length;
-    const link = el("a", null, `Bloco ${n} · ${qtd}`);
+    const qtd = QUESTOES.filter((q) => blocoDaQuestao(q) === n).length;
+    const link = el("a", null, `${nomeBloco(n)} · ${qtd}`);
     link.href = `#bloco-${n}`;
     nav.appendChild(link);
   });
 
-  let blocoAtual = null;
-  ITENS.forEach((item) => {
-    const questoesItem = QUESTOES.filter((q) => q.item === item.num);
-    if (!questoesItem.length) return;
-    if (item.bloco !== blocoAtual) {
-      blocoAtual = item.bloco;
-      const divisor = el("div", "divisor-bloco");
-      divisor.id = `bloco-${item.bloco}`;
-      divisor.appendChild(el("h2", null, BLOCOS[item.bloco][0]));
-      divisor.appendChild(el("p", null, BLOCOS[item.bloco][1]));
-      const pills = el("div", "itens-bloco");
-      const todas = el("button", "aba-assunto ativa", "Todas");
-      todas.type = "button";
-      todas.addEventListener("click", () => filtrarAssunto(null, todas));
-      pills.appendChild(todas);
-      ITENS.filter((i) => i.bloco === item.bloco && QUESTOES.some((q) => q.item === i.num))
-        .forEach((i) => {
-          const n = QUESTOES.filter((q) => q.item === i.num).length;
-          const b = el("button", "aba-assunto", `${i.titulo} (${n})`);
-          b.type = "button";
-          b.addEventListener("click", () => filtrarAssunto(i.num, b));
-          pills.appendChild(b);
-        });
-      divisor.appendChild(pills);
-      caixa.appendChild(divisor);
-    }
-    const secao = el("section", "item");
-    secao.id = `item-${item.num.replace(".", "-")}`;
-    const h2 = el("h2");
-    h2.appendChild(el("span", "num", `${item.num} `));
-    h2.appendChild(document.createTextNode(item.titulo));
-    secao.appendChild(h2);
-    secao.appendChild(el("p", "edital",
-      questoesItem.length === 1 ? "1 questão inédita neste item." : `${questoesItem.length} questões inéditas neste item.`));
-    questoesItem.forEach((q) => secao.appendChild(montarQuestao(q)));
-    caixa.appendChild(secao);
+  Object.keys(BLOCOS).forEach((n) => {
+    const itensBloco = ITENS.filter((i) => String(i.bloco) === n && QUESTOES.some((q) => q.item === i.num));
+    if (!itensBloco.length) return;
+    const divisor = el("div", "divisor-bloco");
+    divisor.id = `bloco-${n}`;
+    divisor.dataset.bloco = n;
+    divisor.appendChild(el("h2", null, BLOCOS[n][0]));
+    divisor.appendChild(el("p", null, BLOCOS[n][1]));
+    const pills = el("div", "itens-bloco");
+    const todas = el("button", "aba-assunto ativa", "Todas");
+    todas.type = "button";
+    todas.addEventListener("click", () => filtrarAssunto(null, todas));
+    pills.appendChild(todas);
+    itensBloco.forEach((i) => {
+      const qtd = QUESTOES.filter((q) => q.item === i.num).length;
+      const b = el("button", "aba-assunto", `${i.titulo} (${qtd})`);
+      b.type = "button";
+      b.addEventListener("click", () => filtrarAssunto(i.num, b));
+      pills.appendChild(b);
+    });
+    divisor.appendChild(pills);
+    caixa.appendChild(divisor);
+    itensBloco.forEach((item) => {
+      const questoesItem = QUESTOES.filter((q) => q.item === item.num);
+      const secao = el("section", "item");
+      secao.id = `item-${item.num.replaceAll(".", "-")}`;
+      secao.dataset.item = item.num;
+      secao.dataset.bloco = n;
+      const h2 = el("h2");
+      h2.appendChild(document.createTextNode(item.titulo));
+      secao.appendChild(h2);
+      secao.appendChild(el("p", "edital",
+        questoesItem.length === 1 ? "1 questão inédita neste item." : `${questoesItem.length} questões inéditas neste item.`));
+      questoesItem.forEach((q) => secao.appendChild(montarQuestao(q)));
+      caixa.appendChild(secao);
+    });
   });
 
   document.getElementById("busca-codigo").addEventListener("submit", (ev) => {
@@ -381,7 +388,7 @@ function aplicarEstado(q) {
           porBloco[n] = { total: 0, conferidas: 0, acertos: 0, erros: 0 };
         });
         QUESTOES.forEach(function (q) {
-          var bloco = q.item.split(".")[0];
+          var bloco = blocoDaQuestao(q);
           if (!porBloco[bloco]) porBloco[bloco] = { total: 0, conferidas: 0, acertos: 0, erros: 0 };
           porBloco[bloco].total++;
           const st = estadoQuestao(q);
@@ -411,7 +418,7 @@ function aplicarEstado(q) {
         var html = "<table><thead><tr><th>Bloco</th><th>Conferidas</th><th>Acertos</th><th>Erros</th><th>% acerto</th></tr></thead><tbody>";
         Object.keys(BLOCOS).forEach(function (n) {
           var b = stats.porBloco[n];
-          html += "<tr><td>Bloco " + n + "</td><td>" + b.conferidas + "/" + b.total + "</td><td>" +
+          html += "<tr><td>" + nomeBloco(n) + "</td><td>" + b.conferidas + "/" + b.total + "</td><td>" +
             b.acertos + "</td><td>" + b.erros + "</td><td>" + pct(b.acertos, b.conferidas) + "</td></tr>";
         });
         html += "</tbody></table>";
@@ -431,7 +438,7 @@ function aplicarEstado(q) {
         var hoje = new Date();
         var dataBR = hoje.toLocaleDateString("pt-BR");
         var linhas = [];
-        linhas.push("Relatório das questões erradas — Questões inéditas Perfil 1 (BACEN, Segurança Cibernética)");
+        linhas.push("Relatório das questões erradas — Questões inéditas Perfil 1 (BACEN, Supervisão do SFN)");
         linhas.push("Gerado em " + dataBR);
         linhas.push("");
         linhas.push("Resumo geral: " + g.conferidas + " de " + g.total + " conferidas, " +
@@ -441,7 +448,7 @@ function aplicarEstado(q) {
         linhas.push("Por bloco:");
         Object.keys(BLOCOS).forEach(function (n) {
           var b = stats.porBloco[n];
-          linhas.push("- Bloco " + n + ": " + b.conferidas + "/" + b.total + " conferidas, " +
+          linhas.push("- " + nomeBloco(n) + ": " + b.conferidas + "/" + b.total + " conferidas, " +
             b.acertos + (b.acertos === 1 ? " acerto, " : " acertos, ") + b.erros + (b.erros === 1 ? " erro, " : " erros, ") + pct(b.acertos, b.conferidas) + " de acerto.");
         });
         linhas.push("");

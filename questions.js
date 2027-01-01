@@ -1,15 +1,23 @@
 export const BLOCOS = {
  "1": [
   "Contabilidade de Instituições Financeiras",
-  "137 questões inéditas."
+  "137 questões inéditas.",
+  "Contabilidade"
  ],
  "2": [
   "Supervisão do SFN e do SPB",
-  "230 questões inéditas."
+  "207 questões inéditas.",
+  "Supervisão"
  ],
  "3": [
   "Direito Administrativo, Comercial, Empresarial e Penal",
-  "50 questões inéditas."
+  "50 questões inéditas.",
+  "Direito"
+ ],
+ "4": [
+  "Finanças",
+  "23 questões inéditas.",
+  "Finanças"
  ]
 };
 export const ITENS = [
@@ -224,21 +232,6 @@ export const ITENS = [
   "titulo": "10. Câmbio"
  },
  {
-  "num": "2.24",
-  "bloco": 2,
-  "titulo": "12. Gestão de liquidez: risco de liquidez de financiamento e de mercado; gestão de ativos e passivos; descasamentos de prazos; indicadores de liquidez; Liquidity Coverage Ratio (LCR); Net Stable Funding Ratio (NSFR); planos de contingência de liquidez"
- },
- {
-  "num": "2.25",
-  "bloco": 2,
-  "titulo": "13. Risco operacional e tecnológico: conceitos e mensuração do risco operacional; falhas de processos, pessoas e sistemas; fraudes; riscos tecnológicos e cibernéticos; continuidade de negócios; risco de modelos e validação de modelos internos"
- },
- {
-  "num": "2.26",
-  "bloco": 2,
-  "titulo": "17. Concorrência e estrutura do sistema financeiro: mercados de dois lados; efeitos de rede; concorrência e contestabilidade; barreiras à entrada; economias de escala e escopo; concentração bancária; concorrência e inovação financeira"
- },
- {
   "num": "3.1",
   "bloco": 3,
   "titulo": "5. Processo administrativo sancionador"
@@ -262,6 +255,21 @@ export const ITENS = [
   "num": "3.5",
   "bloco": 3,
   "titulo": "14. Crimes contra a ordem econômica"
+ },
+ {
+  "num": "2.24",
+  "bloco": 4,
+  "titulo": "12. Gestão de liquidez: risco de liquidez de financiamento e de mercado; gestão de ativos e passivos; descasamentos de prazos; indicadores de liquidez; Liquidity Coverage Ratio (LCR); Net Stable Funding Ratio (NSFR); planos de contingência de liquidez"
+ },
+ {
+  "num": "2.25",
+  "bloco": 4,
+  "titulo": "13. Risco operacional e tecnológico: conceitos e mensuração do risco operacional; falhas de processos, pessoas e sistemas; fraudes; riscos tecnológicos e cibernéticos; continuidade de negócios; risco de modelos e validação de modelos internos"
+ },
+ {
+  "num": "2.26",
+  "bloco": 4,
+  "titulo": "17. Concorrência e estrutura do sistema financeiro: mercados de dois lados; efeitos de rede; concorrência e contestabilidade; barreiras à entrada; economias de escala e escopo; concentração bancária; concorrência e inovação financeira"
  }
 ];
 export const QUESTOES = [
