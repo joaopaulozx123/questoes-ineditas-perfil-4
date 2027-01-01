@@ -1,7 +1,7 @@
 export const BLOCOS = {
  "1": [
   "Contabilidade de Instituições Financeiras",
-  "129 questões inéditas."
+  "137 questões inéditas."
  ],
  "2": [
   "Supervisão do SFN e do SPB",
@@ -257,7 +257,12 @@ export const ITENS = [
   "num": "2.26",
   "bloco": 2,
   "titulo": "17. Concorrência e estrutura do sistema financeiro: mercados de dois lados; efeitos de rede; concorrência e contestabilidade; barreiras à entrada; economias de escala e escopo; concentração bancária; concorrência e inovação financeira"
- }
+ },
+ {
+  "num": "1.19",
+  "bloco": 1,
+  "titulo": "1.1 Obrigatoriedade e âmbito de aplicação"
+ },
 ];
 export const QUESTOES = [
  {
@@ -6394,5 +6399,125 @@ export const QUESTOES = [
   ],
   "gabarito": 1,
   "comentario": "A) Errada: a aprovação é do detentor de cargo ou função de nível hierárquico superior ao do responsável pela contratação (art. 59, V), cumulativa com a ciência ao diretor do art. 9º (inciso VI); o parágrafo único inclui bancos correspondentes no exterior. B) Correta: arts. 56, 58, caput, e 59, I a VI e parágrafo único. C) Errada: a classificação das atividades de funcionários, parceiros e terceirizados deve ser mantida atualizada, assim como as informações, inclusive por alterações que impliquem mudança de classificação (art. 58, §§ 1º e 3º). D) Errada: natureza da atividade, reputação e investigação ou ação de autoridade supervisora são exigidas nos dois contextos vizinhos — instituição financeira sediada no exterior, inclusive correspondente (art. 59, I, II e parágrafo único), e terceiro participante de arranjo de pagamento (art. 60, I e II); o que distingue o terceiro é, quando for o caso, a licença do instituidor (art. 60, III), de modo que o 'apenas' torna a alternativa falsa. E) Errada: certificar presença física no país onde o contratado está constituído ou licenciado é exigência autônoma (art. 59, III), não dispensada pela adequação dos controles de PLD/FT do inciso IV. Fonte oficial (rota oficial de busca da Circular BCB nº 3.978/2020): https://www.bcb.gov.br/estabilidadefinanceira/buscanormas"
+ },
+{
+  "codigo": "COSIF0-01",
+  "item": "1.19",
+  "ancora": "cosif0-01",
+  "enunciado": "Uma instituição de pagamento autorizada pelo BCB sustenta que o Cosif se destina apenas a instituições financeiras, de modo que ela poderia adotar padrão contábil próprio na escrituração e na evidenciação. Assinale a afirmativa correta.",
+  "alternativas": [
+   "A instituição de pagamento está dispensada do Cosif, pois a obrigatoriedade alcança somente instituições financeiras.",
+   "Ela deve observar o Cosif apenas na escrituração, ficando reconhecimento, mensuração e evidenciação fora do padrão.",
+   "Ela deve observar o Cosif na escrituração, no reconhecimento, na mensuração e na evidenciação contábeis.",
+   "Ela deve observar o Cosif somente se integrar conglomerado prudencial liderado por instituição financeira.",
+   "Ela pode optar pelo Cosif ou por padrão próprio, desde que divulgue a escolha nas demonstrações."
+  ],
+  "gabarito": 2,
+  "comentario": "A) Errada: a Seção 1, item 2, inclui expressamente administradoras de consórcio e instituições de pagamento entre as instituições autorizadas que devem observar o Cosif; não é padrão só de instituições financeiras. B) Errada: o item 2 da Seção 1 lista quatro frentes — escrituração, reconhecimento, mensuração e evidenciação —, sem restringir à escrituração. C) Correta: Seção 1, itens 1 e 2 — a seção estabelece o Padrão Contábil das Instituições Reguladas pelo BCB (Cosif) e as instituições autorizadas, inclusive instituições de pagamento, devem observá-lo nas quatro frentes. D) Errada: a obrigatoriedade decorre de ser instituição autorizada a funcionar pelo BCB (Seção 1, item 2); integrar conglomerado é contexto vizinho do objetivo do Cosif (Seção 2, subseção 1, item 2), não condição da obrigatoriedade. E) Errada: o verbo é 'devem observar' (Seção 1, item 2), sem facultatividade condicionada à divulgação. Fonte oficial (buscar Resolução CMN nº 4.858/2020 e Resolução BCB nº 92/2021, texto vigente): https://www.bcb.gov.br/estabilidadefinanceira/buscanormas"
+ },
+ {
+  "codigo": "COSIF0-02",
+  "item": "1.19",
+  "ancora": "cosif0-02",
+  "enunciado": "Uma administradora de consórcio observa o Cosif na escrituração de sua contabilidade própria, mas adota critérios internos para reconhecimento, mensuração e evidenciação dos grupos administrados, sob o argumento de que os grupos não são instituições autorizadas. Assinale a afirmativa correta.",
+  "alternativas": [
+   "O procedimento é regular, pois a observância do Cosif recai apenas sobre a administradora e apenas na escrituração.",
+   "A administradora deve observar o Cosif nas quatro frentes — escrituração, reconhecimento, mensuração e evidenciação — também nos grupos administrados.",
+   "Nos grupos administrados, o Cosif deve ser observado apenas na evidenciação, por envolverem recursos de terceiros.",
+   "A observância nos grupos administrados só se impõe quando houver consorciados contemplados no período.",
+   "Os critérios internos são admissíveis nos grupos, desde que uniformes, pois uniformizar registros é objetivo do padrão."
+  ],
+  "gabarito": 1,
+  "comentario": "A) Errada: a Seção 1, item 2, lista quatro frentes e o item 3 estende a observância aos grupos administrados. B) Correta: Seção 1, itens 2 e 3 — escrituração, reconhecimento, mensuração e evidenciação, inclusive nos grupos administrados. C) Errada: o item 3 remete às normas do item 2 por inteiro, sem recorte só de evidenciação. D) Errada: o item 3 não condiciona a observância à contemplação, evento vizinho do grupo. E) Errada: uniformizar registros é objetivo do Cosif (Seção 2, subseção 1, item 2), não autorização para padrão próprio; o verbo é 'devem observar' (Seção 1, item 3). Fonte oficial (buscar Resolução CMN nº 4.858/2020 e Resolução BCB nº 92/2021, texto vigente): https://www.bcb.gov.br/estabilidadefinanceira/buscanormas"
+ },
+ {
+  "codigo": "COSIF0-03",
+  "item": "1.12",
+  "ancora": "cosif0-03",
+  "enunciado": "Um analista descreve o Cosif a um colega recém-chegado à área contábil de um banco. Assinale a descrição correta da natureza do Cosif.",
+  "alternativas": [
+   "É uma consolidação das normas de reconhecimento, mensuração e evidenciação da regulamentação do CMN e do BCB e do elenco de contas a observar na escrituração.",
+   "É uma norma autônoma do BCB que substitui a regulamentação do CMN e do BCB sobre reconhecimento, mensuração e evidenciação.",
+   "É apenas o elenco de contas, sem consolidar normas de reconhecimento, mensuração e evidenciação.",
+   "É uma consolidação somente das normas emanadas do CMN, cabendo ao BCB apenas divulgá-la em sua página na internet.",
+   "É a recepção direta, sem intermediação regulamentar, dos pronunciamentos de outras entidades aplicáveis às instituições autorizadas."
+  ],
+  "gabarito": 0,
+  "comentario": "A) Correta: Seção 2, subseção 1, item 1 — consolidação das normas de reconhecimento, mensuração e evidenciação da regulamentação do CMN e do BCB e do elenco de contas. B) Errada: consolidação não é substituição; a Seção 2, subseção 1, item 4, diz que o conteúdo do Cosif não substitui a regulamentação vigente. C) Errada: o elenco de contas é um dos componentes (item 1) e tem capítulo próprio (item 3, alínea b), mas o Cosif também consolida normas. D) Errada: a consolidação alcança regulamentação do CMN e do BCB (item 1); divulgar na página na internet é a forma de estruturação do item 3, não o único papel do BCB. E) Errada: padrões de outras entidades só entram quando recepcionados pela regulamentação do CMN ou do BCB (item 3, alínea d), não por recepção direta. Fonte oficial (buscar Resolução CMN nº 4.858/2020 e Resolução BCB nº 92/2021, texto vigente): https://www.bcb.gov.br/estabilidadefinanceira/buscanormas"
+ },
+ {
+  "codigo": "COSIF0-04",
+  "item": "1.12",
+  "ancora": "cosif0-04",
+  "enunciado": "Dois bancos registram o mesmo evento administrativo em contas distintas, e um deles mantém rubricas redundantes para operações equivalentes. À luz do objetivo do Cosif, assinale a afirmativa correta.",
+  "alternativas": [
+   "O Cosif tem por objetivo uniformizar os registros dos eventos, transações e atos e fatos administrativos, racionalizar a utilização de contas e estabelecer regras e procedimentos para obtenção e divulgação de informações contábeis e financeiras.",
+   "A divergência é indiferente ao Cosif, cujo objetivo se limita a prover informações para a supervisão das instituições reguladas.",
+   "Uniformizar registros é objetivo do Cosif, mas racionalizar contas cabe a cada instituição, conforme seu plano interno.",
+   "O Cosif uniformiza apenas a divulgação, permanecendo livres os registros contábeis de cada instituição.",
+   "A racionalização de contas pelo Cosif pressupõe permissão para as operações registradas nas rubricas mantidas."
+  ],
+  "gabarito": 0,
+  "comentario": "A) Correta: reproduz o início do item 2 da subseção 1 da Seção 2.  B) Errada: prover informações para a supervisão é um dos objetivos (Seção 2, subseção 1, item 2), mas não o único; uniformizar registros e racionalizar contas também constam do mesmo item.  C) Errada: racionalizar a utilização de contas é objetivo do próprio Cosif (item 2), não tarefa delegada a plano interno.  D) Errada: o item 2 fala em uniformizar registros e em estabelecer regras para obtenção e divulgação de informações; não limita a uniformização à divulgação.  E) Errada: a existência de rubricas não pressupõe permissão para operação vedada ou dependente de autorização (Seção 2, subseção 2, item 1). Fonte oficial (buscar Resolução CMN nº 4.858/2020 e Resolução BCB nº 92/2021, texto vigente): https://www.bcb.gov.br/estabilidadefinanceira/buscanormas"
+ },
+ {
+  "codigo": "COSIF0-05",
+  "item": "1.12",
+  "ancora": "cosif0-05",
+  "enunciado": "A respeito da finalidade informacional do Cosif, assinale a afirmativa correta.",
+  "alternativas": [
+   "Prover informações apenas para a supervisão, vedado o uso das demonstrações para análise por usuários externos.",
+   "Substituir a análise dos usuários pela avaliação de desempenho feita pelo próprio padrão contábil.",
+   "Expressar a situação econômico-financeira somente da instituição individual, sem referência aos conglomerados dos quais faz parte.",
+   "Prover informações para a supervisão e para análise, avaliação do desempenho e controle pelos usuários, expressando com fidedignidade e clareza a situação econômico-financeira da instituição e dos conglomerados de que faz parte.",
+   "Garantir fidedignidade e clareza apenas dos documentos contábeis de remessa ao BCB, não das demonstrações financeiras."
+  ],
+  "gabarito": 3,
+  "comentario": "A) Errada: o item 2 da subseção 1 da Seção 2 prevê também análise, avaliação do desempenho e controle pelos usuários da informação contábil.  B) Errada: o Cosif provê informações para a avaliação pelos usuários; não substitui essa análise.  C) Errada: o item 2 menciona expressamente a instituição e os conglomerados dos quais fazem parte.  D) Correta: reproduz a parte final do item 2.  E) Errada: o item 2 refere-se às demonstrações financeiras e aos demais documentos contábeis, sem restringir fidedignidade e clareza aos documentos de remessa. Fonte oficial (buscar Resolução CMN nº 4.858/2020 e Resolução BCB nº 92/2021, texto vigente): https://www.bcb.gov.br/estabilidadefinanceira/buscanormas"
+ },
+ {
+  "codigo": "COSIF0-06",
+  "item": "1.12",
+  "ancora": "cosif0-06",
+  "enunciado": "Um contador precisa consultar, de um lado, os princípios, critérios e procedimentos contábeis da regulamentação do CMN ou do BCB e, de outro, as rubricas contábeis e suas funções. No Cosif divulgado pelo BCB em sua página na internet, esses conteúdos correspondem, respectivamente, às funções de:",
+  "alternativas": [
+   "Normas Básicas e Elenco de Contas.",
+   "Elenco de Contas e Normas Básicas.",
+   "Normas Básicas e Modelos.",
+   "Documentos Complementares e Elenco de Contas.",
+   "Modelos e Documentos Complementares."
+  ],
+  "gabarito": 0,
+  "comentario": "A) Correta: Seção 2, subseção 1, item 3, alíneas a e b — Normas Básicas consolida princípios, critérios e procedimentos; Elenco de Contas consolida rubricas e suas funções. A cobrança é pelo conteúdo/função, não por decoreba de numeração. B) Errada: inverte as funções das alíneas a e b. C) Errada: Modelos apresenta modelos de documentos a elaborar (alínea c), não rubricas e funções. D) Errada: Documentos Complementares apresenta padrões de outras entidades recepcionados (alínea d), não os princípios e critérios da regulamentação. E) Errada: troca os dois conteúdos por funções das alíneas c e d. Fonte oficial (buscar Resolução CMN nº 4.858/2020 e Resolução BCB nº 92/2021, texto vigente): https://www.bcb.gov.br/estabilidadefinanceira/buscanormas"
+ },
+ {
+  "codigo": "COSIF0-07",
+  "item": "1.12",
+  "ancora": "cosif0-07",
+  "enunciado": "Uma instituição procura no Cosif o modelo de documento que deve elaborar e, em seguida, um pronunciamento emitido por outra entidade que foi recepcionado pela regulamentação do CMN. Assinale a afirmativa correta sobre onde esses conteúdos se apresentam na estrutura do Cosif.",
+  "alternativas": [
+   "Ambos se apresentam entre as Normas Básicas, por consolidarem critérios da regulamentação.",
+   "O pronunciamento de outra entidade se apresenta em Documentos Complementares ainda que não tenha sido recepcionado pela regulamentação do CMN ou do BCB.",
+   "O modelo de documento se apresenta em Documentos Complementares, e o pronunciamento recepcionado, em Modelos.",
+   "O modelo de documento se apresenta em Modelos, e o pronunciamento recepcionado, em Documentos Complementares.",
+   "Modelos apresenta as rubricas contábeis e suas funções, e Documentos Complementares, os princípios e procedimentos da regulamentação."
+  ],
+  "gabarito": 3,
+  "comentario": "A) Errada: Normas Básicas consolida princípios, critérios e procedimentos da regulamentação (Seção 2, subseção 1, item 3, alínea a); modelos e pronunciamentos recepcionados têm funções próprias nas alíneas c e d.  B) Errada: a alínea d exige recepção pela regulamentação do CMN ou do BCB; pronunciamento não recepcionado não entra por essa via.  C) Errada: inverte as alíneas c e d.  D) Correta: alínea c (Modelos) e alínea d (Documentos Complementares).  E) Errada: rubricas e funções são do Elenco de Contas (alínea b) e princípios e procedimentos, das Normas Básicas (alínea a). Fonte oficial (buscar Resolução CMN nº 4.858/2020 e Resolução BCB nº 92/2021, texto vigente): https://www.bcb.gov.br/estabilidadefinanceira/buscanormas"
+ },
+ {
+  "codigo": "COSIF0-08",
+  "item": "1.12",
+  "ancora": "cosif0-08",
+  "enunciado": "Analise as afirmativas. I. O conteúdo do Cosif não substitui a regulamentação vigente do CMN ou do BCB. II. A existência de rubrica contábil para uma operação pressupõe permissão para praticá-la, ainda que dependa de prévia autorização do BCB. III. Menções ao 'Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)' na regulamentação vigente referem-se ao Padrão Contábil das Instituições Reguladas pelo BCB. Está correto o que se afirma em:",
+  "alternativas": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "gabarito": 2,
+  "comentario": "A) Errada: a III também está correta (Seção 2, subseção 2, item 2). B) Errada: a II é falsa — critérios, procedimentos e existência de rubricas não pressupõem permissão para operação vedada ou dependente de prévia autorização (subseção 2, item 1); e falta a III. C) Correta: I reproduz a subseção 1, item 4; III reproduz a subseção 2, item 2; II contraria a subseção 2, item 1. D) Errada: inclui a II, falsa, e exclui a I, correta. E) Errada: a II atribui à rubrica efeito autorizador que a norma nega expressamente. Fonte oficial (buscar Resolução CMN nº 4.858/2020 e Resolução BCB nº 92/2021, texto vigente): https://www.bcb.gov.br/estabilidadefinanceira/buscanormas"
  }
 ];
