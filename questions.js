@@ -14,34 +14,14 @@ export const BLOCOS = {
 };
 export const ITENS = [
  {
-  "num": "2.1",
-  "bloco": 2,
-  "titulo": "10. Câmbio"
- },
- {
-  "num": "3.1",
-  "bloco": 3,
-  "titulo": "5. Processo administrativo sancionador"
- },
- {
-  "num": "1.1",
+  "num": "1.19",
   "bloco": 1,
-  "titulo": "2.12 Obrigações sociais e trabalhistas"
+  "titulo": "1.1 Obrigatoriedade e âmbito de aplicação"
  },
  {
-  "num": "1.2",
+  "num": "1.12",
   "bloco": 1,
-  "titulo": "2.18 Auditoria cooperativa"
- },
- {
-  "num": "1.3",
-  "bloco": 1,
-  "titulo": "2.19 Grupos de consórcio"
- },
- {
-  "num": "1.4",
-  "bloco": 1,
-  "titulo": "1.4 Documentos"
+  "titulo": "1.2 Objetivo e Estrutura"
  },
  {
   "num": "1.5",
@@ -49,79 +29,14 @@ export const ITENS = [
   "titulo": "1.3 Elenco e função das contas"
  },
  {
+  "num": "1.4",
+  "bloco": 1,
+  "titulo": "1.4 Documentos"
+ },
+ {
   "num": "1.6",
   "bloco": 1,
   "titulo": "2.2 Instrumentos financeiros"
- },
- {
-  "num": "1.7",
-  "bloco": 1,
-  "titulo": "2.10 Provisões, passivos, contingências passivas e contingências ativas"
- },
- {
-  "num": "1.8",
-  "bloco": 1,
-  "titulo": "2.20 Empresas em liquidação extrajudicial"
- },
- {
-  "num": "1.9",
-  "bloco": 1,
-  "titulo": "2.14 Demonstrações financeiras de divulgação"
- },
- {
-  "num": "1.10",
-  "bloco": 1,
-  "titulo": "2.15 Documentos contábeis de remessa"
- },
- {
-  "num": "1.11",
-  "bloco": 1,
-  "titulo": "3. CPCs recepcionados — CPC 41 Resultado por Ação"
- },
- {
-  "num": "2.2",
-  "bloco": 2,
-  "titulo": "2.12 Apuração do indicador de Liquidez de Curto Prazo (LCR)"
- },
- {
-  "num": "2.3",
-  "bloco": 2,
-  "titulo": "2.12 Apuração do indicador de Liquidez de Longo Prazo (NSFR)"
- },
- {
-  "num": "2.4",
-  "bloco": 2,
-  "titulo": "2.13 Divulgação do relatório de Pilar 3"
- },
- {
-  "num": "2.5",
-  "bloco": 2,
-  "titulo": "2.1 Segmentação prudencial"
- },
- {
-  "num": "2.6",
-  "bloco": 2,
-  "titulo": "2.5 Apuração dos requerimentos mínimos de patrimônio de referência (PR), de nível I e de capital principal e sobre o adicional de capital principal (ACP)"
- },
- {
-  "num": "2.7",
-  "bloco": 2,
-  "titulo": "2.8 Apuração do capital principal, patrimônio de referência (PR) nível I e nível II"
- },
- {
-  "num": "2.8",
-  "bloco": 2,
-  "titulo": "2.11 Gerenciamento integrado de riscos"
- },
- {
-  "num": "2.9",
-  "bloco": 2,
-  "titulo": "7. Prevenção à lavagem de dinheiro e ao financiamento do terrorismo nas instituições supervisionadas (Lei nº 9.613/1998 e alterações)"
- },
- {
-  "num": "1.12",
-  "bloco": 1,
-  "titulo": "1.2 Objetivo e Estrutura"
  },
  {
   "num": "1.13",
@@ -149,9 +64,49 @@ export const ITENS = [
   "titulo": "2.9 Ativos e passivos fiscais"
  },
  {
+  "num": "1.7",
+  "bloco": 1,
+  "titulo": "2.10 Provisões, passivos, contingências passivas e contingências ativas"
+ },
+ {
   "num": "1.18",
   "bloco": 1,
   "titulo": "2.11 Pagamento Baseado em Ações"
+ },
+ {
+  "num": "1.1",
+  "bloco": 1,
+  "titulo": "2.12 Obrigações sociais e trabalhistas"
+ },
+ {
+  "num": "1.9",
+  "bloco": 1,
+  "titulo": "2.14 Demonstrações financeiras de divulgação"
+ },
+ {
+  "num": "1.10",
+  "bloco": 1,
+  "titulo": "2.15 Documentos contábeis de remessa"
+ },
+ {
+  "num": "1.2",
+  "bloco": 1,
+  "titulo": "2.18 Auditoria cooperativa"
+ },
+ {
+  "num": "1.3",
+  "bloco": 1,
+  "titulo": "2.19 Grupos de consórcio"
+ },
+ {
+  "num": "1.8",
+  "bloco": 1,
+  "titulo": "2.20 Empresas em liquidação extrajudicial"
+ },
+ {
+  "num": "1.11",
+  "bloco": 1,
+  "titulo": "3. CPCs recepcionados — CPC 41 Resultado por Ação"
  },
  {
   "num": "2.10",
@@ -164,14 +119,24 @@ export const ITENS = [
   "titulo": "Regulação sobre a organização e o funcionamento das instituições autorizadas a funcionar pelo Banco Central"
  },
  {
+  "num": "2.5",
+  "bloco": 2,
+  "titulo": "2.1 Segmentação prudencial"
+ },
+ {
+  "num": "2.6",
+  "bloco": 2,
+  "titulo": "2.5 Apuração dos requerimentos mínimos de patrimônio de referência (PR), de nível I e de capital principal e sobre o adicional de capital principal (ACP)"
+ },
+ {
   "num": "2.12",
   "bloco": 2,
   "titulo": "2.6. Apuração da Razão de Alavancagem (RA)"
  },
  {
-  "num": "2.13",
+  "num": "2.7",
   "bloco": 2,
-  "titulo": "3. Análise e interpretação de demonstrações financeiras de Instituições Financeiras e demais instituições autorizadas a funcionar pelo Banco Central"
+  "titulo": "2.8 Apuração do capital principal, patrimônio de referência (PR) nível I e nível II"
  },
  {
   "num": "2.14",
@@ -209,9 +174,29 @@ export const ITENS = [
   "titulo": "2.10.3. Risco de terceiros"
  },
  {
-  "num": "2.21",
+  "num": "2.8",
   "bloco": 2,
-  "titulo": "7. Prevenção à lavagem de dinheiro e ao financiamento do terrorismo nas instituições supervisionadas: avaliação da efetividade dos controles"
+  "titulo": "2.11 Gerenciamento integrado de riscos"
+ },
+ {
+  "num": "2.2",
+  "bloco": 2,
+  "titulo": "2.12 Apuração do indicador de Liquidez de Curto Prazo (LCR)"
+ },
+ {
+  "num": "2.3",
+  "bloco": 2,
+  "titulo": "2.12 Apuração do indicador de Liquidez de Longo Prazo (NSFR)"
+ },
+ {
+  "num": "2.4",
+  "bloco": 2,
+  "titulo": "2.13 Divulgação do relatório de Pilar 3"
+ },
+ {
+  "num": "2.13",
+  "bloco": 2,
+  "titulo": "3. Análise e interpretação de demonstrações financeiras de Instituições Financeiras e demais instituições autorizadas a funcionar pelo Banco Central"
  },
  {
   "num": "2.22",
@@ -219,29 +204,24 @@ export const ITENS = [
   "titulo": "5.1. Princípios para Infraestruturas do Mercado Financeiro (CPMI-IOSCO)"
  },
  {
+  "num": "2.9",
+  "bloco": 2,
+  "titulo": "7. Prevenção à lavagem de dinheiro e ao financiamento do terrorismo nas instituições supervisionadas (Lei nº 9.613/1998 e alterações)"
+ },
+ {
+  "num": "2.21",
+  "bloco": 2,
+  "titulo": "7. Prevenção à lavagem de dinheiro e ao financiamento do terrorismo nas instituições supervisionadas: avaliação da efetividade dos controles"
+ },
+ {
   "num": "2.23",
   "bloco": 2,
   "titulo": "8. Sistema de Pagamentos Brasileiros (Lei nº 10.214/2001 e alterações)"
  },
  {
-  "num": "3.2",
-  "bloco": 3,
-  "titulo": "6. Penalidades aplicáveis à atividade sancionadora: legalidade, tipicidade, culpabilidade, proporcionalidade, motivação, contraditório, ampla defesa e segurança jurídica. Dosimetria das penalidades. Medidas coercitivas e acautelatórias, multa cominatória, termo de compromisso e acordo administrativo em processo de supervisão. Prescrição da pretensão punitiva"
- },
- {
-  "num": "3.3",
-  "bloco": 3,
-  "titulo": "5.1 Responsabilidade de administradores e de controladores de Instituições Financeiras e demais instituições autorizadas a funcionar pelo Banco Central"
- },
- {
-  "num": "3.4",
-  "bloco": 3,
-  "titulo": "8. Responsabilidade civil das sociedades em geral e das Instituições Financeiras e demais instituições autorizadas a funcionar pelo Banco Central"
- },
- {
-  "num": "3.5",
-  "bloco": 3,
-  "titulo": "14. Crimes contra a ordem econômica"
+  "num": "2.1",
+  "bloco": 2,
+  "titulo": "10. Câmbio"
  },
  {
   "num": "2.24",
@@ -259,10 +239,30 @@ export const ITENS = [
   "titulo": "17. Concorrência e estrutura do sistema financeiro: mercados de dois lados; efeitos de rede; concorrência e contestabilidade; barreiras à entrada; economias de escala e escopo; concentração bancária; concorrência e inovação financeira"
  },
  {
-  "num": "1.19",
-  "bloco": 1,
-  "titulo": "1.1 Obrigatoriedade e âmbito de aplicação"
+  "num": "3.1",
+  "bloco": 3,
+  "titulo": "5. Processo administrativo sancionador"
  },
+ {
+  "num": "3.3",
+  "bloco": 3,
+  "titulo": "5.1 Responsabilidade de administradores e de controladores de Instituições Financeiras e demais instituições autorizadas a funcionar pelo Banco Central"
+ },
+ {
+  "num": "3.2",
+  "bloco": 3,
+  "titulo": "6. Penalidades aplicáveis à atividade sancionadora: legalidade, tipicidade, culpabilidade, proporcionalidade, motivação, contraditório, ampla defesa e segurança jurídica. Dosimetria das penalidades. Medidas coercitivas e acautelatórias, multa cominatória, termo de compromisso e acordo administrativo em processo de supervisão. Prescrição da pretensão punitiva"
+ },
+ {
+  "num": "3.4",
+  "bloco": 3,
+  "titulo": "8. Responsabilidade civil das sociedades em geral e das Instituições Financeiras e demais instituições autorizadas a funcionar pelo Banco Central"
+ },
+ {
+  "num": "3.5",
+  "bloco": 3,
+  "titulo": "14. Crimes contra a ordem econômica"
+ }
 ];
 export const QUESTOES = [
  {
