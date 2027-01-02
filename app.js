@@ -484,11 +484,12 @@ function aplicarEstado(q) {
         document.getElementById("estatisticas-assuntos").innerHTML = htmlAssuntos;
         var btn = document.getElementById("baixar-relatorio");
         var aviso = document.getElementById("estatisticas-aviso");
-        btn.disabled = g.erros === 0;
-        aviso.textContent = g.erros === 0
-          ? "Nenhuma questão errada conferida ainda."
-          : "O relatório traz as " + g.erros + (g.erros === 1 ? " questão errada" : " questões erradas") +
-            " com enunciado, sua marcação, gabarito e comentário — para mandar ao Muse depois.";
+        btn.disabled = g.conferidas === 0;
+        aviso.textContent = g.conferidas === 0
+          ? "Nenhuma questão conferida ainda."
+          : "O relatório completo traz as " + g.erros + (g.erros === 1 ? " questão errada" : " questões erradas") +
+            " e as " + g.acertos + (g.acertos === 1 ? " acertada" : " acertadas") +
+            ", com enunciado, sua marcação, gabarito e comentário — para mandar ao Muse depois e avaliar também acerto por questão fácil ou chute.";
       }
 
       function textoEstatisticasAssuntos() {
@@ -520,13 +521,13 @@ function aplicarEstado(q) {
         }
       }
 
-      function gerarRelatorioErradas() {
+      function gerarRelatorioCompleto() {
         var stats = calcularEstatisticas();
         var g = stats.geral;
         var hoje = new Date();
         var dataBR = hoje.toLocaleDateString("pt-BR");
         var linhas = [];
-        linhas.push("Relatório das questões erradas — Questões inéditas Perfil 1 (BACEN, Supervisão do SFN)");
+        linhas.push("Relatório completo — Questões inéditas Perfil 1 (BACEN, Supervisão do SFN)");
         linhas.push("Gerado em " + dataBR);
         linhas.push("");
         linhas.push("Resumo geral: " + g.conferidas + " de " + g.total + " conferidas, " +
@@ -542,10 +543,8 @@ function aplicarEstado(q) {
         linhas.push("");
         linhas.push(textoEstatisticasAssuntos().trimEnd());
         linhas.push("");
-        linhas.push("Questões erradas (" + g.erros + "):");
-        QUESTOES.forEach(function (q) {
+        function acrescentarQuestao(q) {
           var st = estadoQuestao(q);
-          if (!st.c || st.ok) return;
           linhas.push("");
           linhas.push("------------------------------------------------------------");
           linhas.push("Questão " + q.codigo + " — item " + q.item + ": " + tituloItem(q.item));
@@ -558,16 +557,30 @@ function aplicarEstado(q) {
           linhas.push("");
           linhas.push("Gabarito comentado:");
           linhas.push(textoPuro(q.comentario));
+        }
+        linhas.push("Questões erradas (" + g.erros + "):");
+        QUESTOES.forEach(function (q) {
+          var st = estadoQuestao(q);
+          if (!st.c || st.ok) return;
+          acrescentarQuestao(q);
+        });
+        linhas.push("");
+        linhas.push("Questões acertadas (" + g.acertos + "):");
+        QUESTOES.forEach(function (q) {
+          var st = estadoQuestao(q);
+          if (!st.c || !st.ok) return;
+          acrescentarQuestao(q);
         });
         linhas.push("");
         linhas.push("------------------------------------------------------------");
-        linhas.push("Muse, analise minhas questões erradas acima: aponte os temas em que estou mais fraco,");
-        linhas.push("explique os assuntos que eu não dominei e sugira o que reforçar no material.");
+        linhas.push("Muse, analise minhas questões erradas e acertadas acima: aponte os temas em que estou mais fraco,");
+        linhas.push("explique os assuntos que eu não dominei, avalie nas acertadas se o acerto indica domínio ou pode ter sido");
+        linhas.push("questão fácil, eliminação ou chute (falso positivo), e sugira o que reforçar no material.");
         return linhas.join("\n") + "\n";
       }
 
       function baixarRelatorio() {
-        var conteudo = gerarRelatorioErradas();
+        var conteudo = gerarRelatorioCompleto();
         var hoje = new Date();
         var iso = hoje.getFullYear() + "-" +
           String(hoje.getMonth() + 1).padStart(2, "0") + "-" +
@@ -576,7 +589,7 @@ function aplicarEstado(q) {
         var url = URL.createObjectURL(blob);
         var a = document.createElement("a");
         a.href = url;
-        a.download = "relatorio-erradas-ineditas-perfil4-" + iso + ".txt";
+        a.download = "relatorio-completo-ineditas-perfil1-" + iso + ".txt";
         document.body.appendChild(a);
         a.click();
         a.remove();
