@@ -1,7 +1,7 @@
 export const BLOCOS = {
  "1": [
   "Contabilidade de Instituições Financeiras",
-  "137 questões inéditas.",
+  "138 questões inéditas.",
   "Contabilidade"
  ],
  "2": [
@@ -977,6 +977,21 @@ export const QUESTOES = [
   ],
   "gabarito": 2,
   "comentario": "A) Errada: OBRIGAÇÕES POR CONTEMPLAÇÕES A ENTREGAR 4.9.8.91.00.00-3 é passivo exigível e trata de contemplações já ocorridas a entregar, não do valor a contemplar. B) Errada: o ativo realizável reúne caixa, depósitos e aplicações; o a contemplar fica na compensação. C) Correta: VALOR DOS BENS OU SERVIÇOS A CONTEMPLAR 3.0.7.82.00.00-4, na COMPENSAÇÃO ATIVA 3.0.0.00.00.00-7, e BENS OU SERVIÇOS A CONTEMPLAR - VALOR 9.0.7.82.00.00-8, na COMPENSAÇÃO PASSIVA 9.0.0.00.00.00-1. D) Errada: o Fundo de Reserva 4.9.8.98.15.00-6 integra os recursos do grupo no passivo exigível, não o valor a contemplar. E) Errada: contribuições devidas ao grupo (3.0.7.78.00.00-3, compensação ativa) e recursos mensais a receber de consorciados (9.0.7.75.00.00-8, compensação passiva) são rubricas vizinhas do Documento nº 6; o valor a contemplar tem rubricas próprias dos dois lados — 3.0.7.82.00.00-4 e 9.0.7.82.00.00-8. Fonte oficial: https://manuais.bcb.gov.br/app/manual/cosif/publico/1793890086IKRN6Q ; https://www.bcb.gov.br/estabilidadefinanceira/buscanormas"
+ },
+ {
+  "codigo": "CONT 1.3-05",
+  "item": "1.5",
+  "ancora": "cosif-1-3-arrendamento-01",
+  "enunciado": "Considere as afirmativas sobre a classificação de fatos no elenco de contas do Cosif (capítulo 2).\nI. Os valores a receber de cliente em operação em que a instituição é arrendadora classificam-se em ativo de arrendamento, no ativo permanente, ao passo que o direito de uso de bem arrendado pela própria instituição, como arrendatária, classifica-se em operações de arrendamento, no ativo realizável.\nII. As rendas da atividade classificam-se no resultado credor, em receitas operacionais, e as despesas da atividade no resultado devedor, em despesas operacionais; receita não é conta de ativo patrimonial, embora o resultado credor seja apresentado na seção do passivo do elenco, por sua natureza credora.\nIII. A classificação do risco de crédito de instrumentos financeiros e de arrendamento, para fins de controle, registra-se na compensação ativa e na compensação passiva, sem se somar ao ativo ou ao passivo patrimonial.\nIV. Saldos a receber ou a pagar com outra instituição classificam-se em relações interfinanceiras, no ativo realizável ou no passivo exigível, conforme o caso; saldos entre dependências da própria instituição classificam-se em relações interdependências, também nos dois lados.\nEstá incorreto o que se afirma em",
+  "alternativas": [
+   "I, apenas.",
+   "II, apenas.",
+   "III, apenas.",
+   "IV, apenas.",
+   "I e IV, apenas."
+  ],
+  "gabarito": 0,
+  "comentario": "A) Correta, pois I é a afirmativa incorreta: houve troca dos grupos vizinhos. No capítulo 2 do Cosif, seção Ativo, subseção Ativo Realizável, o grupo 1.7 é OPERAÇÕES DE ARRENDAMENTO — valores a receber quando a instituição é arrendadora; já na subseção Ativo Permanente, o grupo 2.3 é ATIVO DE ARRENDAMENTO — direito de uso quando a instituição é arrendatária e usa o bem. Quem recebe do cliente não está no permanente, e quem usa o bem arrendado não está no realizável. B) Errada: II está correta. No capítulo 2, seção Passivo, subseção Resultado Credor (7), estão receitas operacionais (7.1), receitas não operacionais (7.3) e apuração de resultado (7.9); na subseção Resultado Devedor (8), despesas operacionais (8.1), despesas não operacionais (8.3) e apuração de resultado (8.9). Receita é fluxo do período, de natureza credora — aumenta o patrimônio líquido na apuração —, não bem ou direito do ativo patrimonial; estar na seção do passivo do elenco não a transforma em obrigação do passivo exigível (4), assim como despesa, de natureza devedora, não é ativo. C) Errada: III está correta. No capítulo 2, subseção Compensação Ativa (3), o grupo 3.3 é INSTRUMENTOS FINANCEIROS E ARRENDAMENTO: RISCO DE CRÉDITO, com contrapartida na compensação passiva (9). É conta de controle: acompanha classificação e risco sem constituir, por si, direito a receber do ativo realizável nem obrigação do passivo exigível. D) Errada: IV está correta. Relações interfinanceiras aparecem no ativo realizável (1.4) e no passivo exigível (4.4), conforme a instituição tenha a receber ou a pagar a outra instituição; relações interdependências aparecem no ativo realizável (1.5) e no passivo exigível (4.5), para saldos entre dependências da própria instituição. A contraparte decide o nome — outra instituição × própria casa — e o sinal, receber × pagar, decide o lado. E) Errada: só I está incorreta; IV reproduz os grupos 1.4/4.4 e 1.5/4.5 do capítulo 2, sem troca entre interfinanceiras e interdependências. Fonte oficial: Manual do Cosif (capítulo 2, Elenco de Contas) https://manuais.bcb.gov.br/app/manual/cosif/publico/1793890151apQ4Fg ; busca de normas do BCB (Instruções Normativas BCB nº 426 a 433/2023, conforme o grupo) https://www.bcb.gov.br/estabilidadefinanceira/buscanormas"
  },
  {
   "codigo": "CONT 2.2-01",
