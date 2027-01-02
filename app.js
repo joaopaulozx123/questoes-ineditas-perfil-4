@@ -23,13 +23,20 @@ const LETRAS = ["a", "b", "c", "d", "e"];
 // Classificação do acerto: só nas acertadas, depois de conferir, para separar
 // domínio de falso positivo (dúvida, chute ou questão fácil demais).
 const CLASSIFICACOES = [
-  { id: "sabia", rotulo: "Sabia", cor: "#1e7d32" },
-  { id: "duvida", rotulo: "Dúvida", cor: "#e6a817" },
+  { id: "sabia", rotulo: "Sabia/domino", cor: "#137333" },
+  { id: "duvida-pontual", rotulo: "Dúvida pontual", cor: "#d9b400" },
+  { id: "muita-duvida", rotulo: "Muita dúvida", cor: "#e8590c" },
   { id: "chute", rotulo: "Chute", cor: "#b3261e" },
   { id: "facil", rotulo: "Fácil demais", cor: "#546e7a" }
 ];
+// Compatibilidade: a classificação antiga "duvida" (4 botões) conta como
+// "Dúvida pontual". O valor salvo não é reescrito; só a leitura normaliza,
+// para não tocar no progresso já gravado (local/Firebase).
+function normalizarClassificacao(id) {
+  return id === "duvida" ? "duvida-pontual" : (id || null);
+}
 function rotuloClassificacao(id) {
-  const c = CLASSIFICACOES.find((x) => x.id === id);
+  const c = CLASSIFICACOES.find((x) => x.id === normalizarClassificacao(id));
   return c ? c.rotulo : null;
 }
 const BLOCO_DO_ITEM = Object.fromEntries(ITENS.map((i) => [i.num, String(i.bloco)]));
@@ -396,7 +403,7 @@ function montarClassificacao(q) {
     b.type = "button";
     b.setAttribute("aria-pressed", "false");
     b.addEventListener("click", () => {
-      const atual = estadoQuestao(q).cls || null;
+      const atual = normalizarClassificacao(estadoQuestao(q).cls);
       definirEstado(q, { cls: atual === c.id ? null : c.id });
       pintar();
       atualizarPlacar();
@@ -405,7 +412,7 @@ function montarClassificacao(q) {
     return b;
   });
   function pintar() {
-    const atual = estadoQuestao(q).cls || null;
+    const atual = normalizarClassificacao(estadoQuestao(q).cls);
     botoes.forEach((b, i) => {
       const sel = CLASSIFICACOES[i].id === atual;
       b.classList.toggle("selecionada", sel);
@@ -487,7 +494,8 @@ function aplicarEstado(q) {
             geral.conferidas++; porBloco[bloco].conferidas++; porItem[q.item].conferidas++;
             if (st.ok) {
               geral.acertos++; porBloco[bloco].acertos++; porItem[q.item].acertos++;
-              if (st.cls && porClassificacao[st.cls] != null) porClassificacao[st.cls]++;
+              var clsNorm = normalizarClassificacao(st.cls);
+              if (clsNorm && porClassificacao[clsNorm] != null) porClassificacao[clsNorm]++;
               else porClassificacao.semClassificacao++;
             }
             else { geral.erros++; porBloco[bloco].erros++; porItem[q.item].erros++; }
@@ -646,7 +654,7 @@ function aplicarEstado(q) {
         linhas.push("Muse, analise minhas questões erradas e acertadas acima: aponte os temas em que estou mais fraco,");
         linhas.push("explique os assuntos que eu não dominei, avalie nas acertadas se o acerto indica domínio ou pode ter sido");
         linhas.push("questão fácil, eliminação ou chute (falso positivo), usando a classificação que marquei em cada acertada");
-        linhas.push("(Sabia, Dúvida, Chute ou Fácil demais), e sugira o que reforçar no material.");
+        linhas.push("(Sabia/domino, Dúvida pontual, Muita dúvida, Chute ou Fácil demais), e sugira o que reforçar no material.");
         return linhas.join("\n") + "\n";
       }
 
