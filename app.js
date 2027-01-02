@@ -418,6 +418,8 @@ function aplicarEstado(q) {
       function calcularEstatisticas() {
         var geral = { total: QUESTOES.length, conferidas: 0, acertos: 0, erros: 0 };
         var porBloco = {};
+        var porItem = {};
+        ITENS.forEach(function (i) { porItem[i.num] = { total: 0, conferidas: 0, acertos: 0, erros: 0 }; });
         Object.keys(BLOCOS).forEach(function (n) {
           porBloco[n] = { total: 0, conferidas: 0, acertos: 0, erros: 0 };
         });
@@ -425,18 +427,24 @@ function aplicarEstado(q) {
           var bloco = blocoDaQuestao(q);
           if (!porBloco[bloco]) porBloco[bloco] = { total: 0, conferidas: 0, acertos: 0, erros: 0 };
           porBloco[bloco].total++;
+          if (!porItem[q.item]) porItem[q.item] = { total: 0, conferidas: 0, acertos: 0, erros: 0 };
+          porItem[q.item].total++;
           const st = estadoQuestao(q);
           if (st.c) {
-            geral.conferidas++; porBloco[bloco].conferidas++;
-            if (st.ok) { geral.acertos++; porBloco[bloco].acertos++; }
-            else { geral.erros++; porBloco[bloco].erros++; }
+            geral.conferidas++; porBloco[bloco].conferidas++; porItem[q.item].conferidas++;
+            if (st.ok) { geral.acertos++; porBloco[bloco].acertos++; porItem[q.item].acertos++; }
+            else { geral.erros++; porBloco[bloco].erros++; porItem[q.item].erros++; }
           }
         });
-        return { geral: geral, porBloco: porBloco };
+        return { geral: geral, porBloco: porBloco, porItem: porItem };
       }
 
       function pct(acertos, conferidas) {
         return conferidas ? Math.round((acertos / conferidas) * 100) + "%" : "—";
+      }
+
+      function escHtml(t) {
+        return String(t || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
       }
 
       function atualizarEstatisticas() {
@@ -457,6 +465,23 @@ function aplicarEstado(q) {
         });
         html += "</tbody></table>";
         document.getElementById("estatisticas-blocos").innerHTML = html;
+        var htmlAssuntos = "";
+        Object.keys(BLOCOS).forEach(function (n) {
+          var itensBloco = ITENS.filter(function (i) {
+            return String(i.bloco) === n && stats.porItem[i.num] && stats.porItem[i.num].total > 0;
+          });
+          if (!itensBloco.length) return;
+          htmlAssuntos += "<h4 class=\"estatisticas-assuntos-materia\">" + escHtml(BLOCOS[n][0]) + "</h4>";
+          htmlAssuntos += "<table><thead><tr><th>Assunto</th><th>Feitas</th><th>Acertos</th><th>Erros</th><th>% acerto</th></tr></thead><tbody>";
+          itensBloco.forEach(function (i) {
+            var a = stats.porItem[i.num];
+            htmlAssuntos += "<tr" + (a.conferidas ? "" : " class=\"sem-feitas\"") + "><td>" + escHtml(i.titulo) +
+              "</td><td>" + a.conferidas + "/" + a.total + "</td><td>" + a.acertos + "</td><td>" + a.erros +
+              "</td><td>" + pct(a.acertos, a.conferidas) + "</td></tr>";
+          });
+          htmlAssuntos += "</tbody></table>";
+        });
+        document.getElementById("estatisticas-assuntos").innerHTML = htmlAssuntos;
         var btn = document.getElementById("baixar-relatorio");
         var aviso = document.getElementById("estatisticas-aviso");
         btn.disabled = g.erros === 0;
@@ -464,6 +489,35 @@ function aplicarEstado(q) {
           ? "Nenhuma questão errada conferida ainda."
           : "O relatório traz as " + g.erros + (g.erros === 1 ? " questão errada" : " questões erradas") +
             " com enunciado, sua marcação, gabarito e comentário — para mandar ao Muse depois.";
+      }
+
+      function textoEstatisticasAssuntos() {
+        var stats = calcularEstatisticas();
+        var linhas = ["Estatísticas por assunto — Questões inéditas Perfil 1 (feitas = conferidas)"];
+        Object.keys(BLOCOS).forEach(function (n) {
+          var itensBloco = ITENS.filter(function (i) {
+            return String(i.bloco) === n && stats.porItem[i.num] && stats.porItem[i.num].total > 0;
+          });
+          if (!itensBloco.length) return;
+          linhas.push("");
+          linhas.push(BLOCOS[n][0] + ":");
+          itensBloco.forEach(function (i) {
+            var a = stats.porItem[i.num];
+            linhas.push("- " + i.titulo + ": feitas " + a.conferidas + "/" + a.total +
+              ", acertos " + a.acertos + ", erros " + a.erros + ", " + pct(a.acertos, a.conferidas) + " de acerto.");
+          });
+        });
+        return linhas.join("\n") + "\n";
+      }
+
+      async function copiarEstatisticasAssuntos() {
+        var aviso = document.getElementById("copiar-assuntos-aviso");
+        try {
+          await navigator.clipboard.writeText(textoEstatisticasAssuntos());
+          aviso.textContent = "Estatísticas por assunto copiadas.";
+        } catch (e) {
+          aviso.textContent = "Não consegui copiar automaticamente neste navegador.";
+        }
       }
 
       function gerarRelatorioErradas() {
@@ -485,6 +539,8 @@ function aplicarEstado(q) {
           linhas.push("- " + nomeBloco(n) + ": " + b.conferidas + "/" + b.total + " conferidas, " +
             b.acertos + (b.acertos === 1 ? " acerto, " : " acertos, ") + b.erros + (b.erros === 1 ? " erro, " : " erros, ") + pct(b.acertos, b.conferidas) + " de acerto.");
         });
+        linhas.push("");
+        linhas.push(textoEstatisticasAssuntos().trimEnd());
         linhas.push("");
         linhas.push("Questões erradas (" + g.erros + "):");
         QUESTOES.forEach(function (q) {
@@ -546,6 +602,7 @@ function aplicarEstado(q) {
           aplicarTema(document.documentElement.dataset.tema === "escuro" ? "claro" : "escuro", true);
         });
         document.getElementById("baixar-relatorio").addEventListener("click", baixarRelatorio);
+        document.getElementById("copiar-assuntos").addEventListener("click", copiarEstatisticasAssuntos);
       }
 
 function atualizarPlacar() {

@@ -19,6 +19,16 @@
     })();
   </script>
   <link rel="stylesheet" href="./styles.css">
+  <style>
+    .estatisticas-assuntos-titulo{margin:18px 0 4px;font-size:1rem}
+    .estatisticas-assuntos-ajuda{margin:0 0 10px;opacity:.8;font-size:.9rem}
+    .estatisticas-assuntos-materia{margin:14px 0 6px;font-size:.95rem}
+    #estatisticas-assuntos table{width:100%;border-collapse:collapse;font-size:.92rem}
+    #estatisticas-assuntos th,#estatisticas-assuntos td{padding:6px 8px;text-align:right;border-bottom:1px solid color-mix(in srgb,currentColor 18%,transparent);white-space:nowrap}
+    #estatisticas-assuntos th:first-child,#estatisticas-assuntos td:first-child{text-align:left;white-space:normal}
+    #estatisticas-assuntos tr.sem-feitas{opacity:.55}
+    @media(max-width:640px){#estatisticas-assuntos th,#estatisticas-assuntos td{padding:5px 4px;font-size:.85rem}}
+  </style>
 </head>
 <body>
   <section id="auth-gate" class="auth-gate">
@@ -56,6 +66,11 @@
         <div class="estatisticas-corpo">
         <p class="estatisticas-geral" id="estatisticas-geral"></p>
         <div id="estatisticas-blocos"></div>
+        <h3 class="estatisticas-assuntos-titulo">Por assunto (item do edital)</h3>
+        <p class="estatisticas-assuntos-ajuda">Feitas = conferidas. Use estes números para lançar feitas e acertos de cada assunto na gestão de estudos.</p>
+        <div id="estatisticas-assuntos"></div>
+        <button type="button" class="baixar-relatorio" id="copiar-assuntos">Copiar estatísticas por assunto</button>
+        <p class="estatisticas-aviso" id="copiar-assuntos-aviso" role="status"></p>
         <button type="button" class="baixar-relatorio" id="baixar-relatorio" disabled>Baixar relatório das erradas (.txt)</button>
         <p class="estatisticas-aviso" id="estatisticas-aviso">Nenhuma questão errada conferida ainda.</p>
         </div>
