@@ -52,7 +52,13 @@ const syncStatus = document.getElementById("sync-status");
 let auth = null;
 let db = null;
 let usuario = null;
-let estado = {}; // codigo -> {s, c, ok, t, cls?} (cls só nas acertadas classificadas)
+let estado = {}; // codigo -> {s, c, ok, t, cls?, obs?} (cls só nas acertadas classificadas; obs = observação da questão)
+// Rascunhos de observação ainda não confirmados: digitar não grava nada
+// (nem local, nem Firebase); só o botão Salvar/Enter grava o campo obs.
+const rascunhosObs = new Map();
+window.addEventListener("beforeunload", (e) => {
+  if (rascunhosObs.size) { e.preventDefault(); e.returnValue = ""; }
+});
 let montado = false;
 let timerSalvar = null;
 let ultimoHashSalvo = "";
@@ -308,8 +314,9 @@ function montar() {
   });
 
   document.getElementById("reiniciar-tudo").addEventListener("click", () => {
-    if (!confirm("Apagar todas as marcações e recomeçar?")) return;
+    if (!confirm("Apagar todas as marcações, classificações e observações e recomeçar?")) return;
     estado = {};
+    rascunhosObs.clear();
     QUESTOES.forEach(aplicarEstado);
     atualizarPlacar();
     agendarSalvar();
@@ -376,7 +383,12 @@ function montarQuestao(q) {
     atualizarPlacar();
   });
   refazer.addEventListener("click", () => {
-    delete estado[q.codigo];
+    // Tentar de novo limpa marcação e classificação, mas preserva a
+    // observação já salva da questão (e grava o estado limpo, para o
+    // merge do Firestore não ressuscitar a tentativa antiga).
+    const obsSalva = estadoQuestao(q).obs;
+    estado[q.codigo] = { s: -1, c: false, ok: false, cls: null, t: Date.now() };
+    if (obsSalva) estado[q.codigo].obs = obsSalva;
     agendarSalvar();
     aplicarEstado(q);
     atualizarPlacar();
@@ -424,6 +436,72 @@ function montarClassificacao(q) {
   return bloco;
 }
 
+// Observação por questão: aparece depois de conferir (acertada ou errada),
+// para anotar o ponto da dúvida/erro. Salva só ao confirmar (botão Salvar,
+// sempre visível, ou Enter; Shift+Enter quebra linha; Esc volta ao texto
+// salvo) — digitar não grava nem sincroniza nada, como na gestão.
+function montarObservacao(q) {
+  const bloco = el("div", "obs-questao");
+  const idCampo = `obs-${q.ancora}`;
+  const titulo = el("label", "obs-questao-titulo", "Observação desta questão");
+  titulo.htmlFor = idCampo;
+  titulo.appendChild(el("small", null, "Anote o ponto da dúvida ou do erro. Salva só ao confirmar: botão Salvar ou Enter (Shift+Enter quebra linha, Esc desfaz)."));
+  bloco.appendChild(titulo);
+  const linha = el("div", "obs-questao-linha");
+  const campo = el("textarea", "obs-questao-campo");
+  campo.id = idCampo;
+  campo.rows = 2;
+  campo.placeholder = "Ex.: confundi X com Y; dúvida pontual em…";
+  campo.setAttribute("aria-label", `Observação da questão ${q.codigo} (salva ao confirmar)`);
+  const salvar = el("button", "obs-questao-salvar", "Salvar");
+  salvar.type = "button";
+  salvar.disabled = true;
+  salvar.setAttribute("aria-label", `Salvar observação da questão ${q.codigo}`);
+  linha.append(campo, salvar);
+  bloco.appendChild(linha);
+
+  const textoSalvo = () => estadoQuestao(q).obs || "";
+  campo.value = rascunhosObs.has(q.codigo) ? rascunhosObs.get(q.codigo) : textoSalvo();
+  let timerSalvo = null;
+  function pintar() {
+    const suja = campo.value !== textoSalvo();
+    bloco.classList.toggle("dirty", suja);
+    if (suja) bloco.classList.remove("salvo");
+    salvar.disabled = !suja;
+    if (suja) salvar.textContent = "Salvar";
+    return suja;
+  }
+  function confirmar() {
+    if (campo.value === textoSalvo()) return;
+    definirEstado(q, { obs: campo.value });
+    rascunhosObs.delete(q.codigo);
+    pintar();
+    bloco.classList.add("salvo");
+    salvar.disabled = true;
+    salvar.textContent = "Salvo ✓";
+    clearTimeout(timerSalvo);
+    timerSalvo = setTimeout(() => {
+      bloco.classList.remove("salvo");
+      salvar.textContent = "Salvar";
+    }, 1100);
+  }
+  campo.addEventListener("input", () => {
+    if (pintar()) rascunhosObs.set(q.codigo, campo.value);
+    else rascunhosObs.delete(q.codigo);
+  });
+  campo.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); confirmar(); }
+    else if (e.key === "Escape") {
+      campo.value = textoSalvo();
+      rascunhosObs.delete(q.codigo);
+      pintar();
+    }
+  });
+  salvar.addEventListener("click", confirmar);
+  pintar();
+  return bloco;
+}
+
 function aplicarEstado(q) {
   const art = document.getElementById(q.ancora);
   if (!art?._partes) return;
@@ -456,6 +534,7 @@ function aplicarEstado(q) {
     com.appendChild(texto);
     res.appendChild(com);
     if (st.ok) res.appendChild(montarClassificacao(q));
+    res.appendChild(montarObservacao(q));
     resultado.appendChild(res);
   }
 }
@@ -626,6 +705,7 @@ function aplicarEstado(q) {
           linhas.push("------------------------------------------------------------");
           linhas.push("Questão " + q.codigo + " — item " + q.item + ": " + tituloItem(q.item));
           if (st.ok) linhas.push("Classificação do acerto: " + (rotuloClassificacao(st.cls) || "sem classificar"));
+          if (st.obs && st.obs.trim()) linhas.push("Minha observação: " + st.obs.trim());
           linhas.push("");
           linhas.push("Enunciado:");
           linhas.push(textoPuro(q.enunciado));
@@ -654,7 +734,8 @@ function aplicarEstado(q) {
         linhas.push("Muse, analise minhas questões erradas e acertadas acima: aponte os temas em que estou mais fraco,");
         linhas.push("explique os assuntos que eu não dominei, avalie nas acertadas se o acerto indica domínio ou pode ter sido");
         linhas.push("questão fácil, eliminação ou chute (falso positivo), usando a classificação que marquei em cada acertada");
-        linhas.push("(Sabia/domino, Dúvida pontual, Muita dúvida, Chute ou Fácil demais), e sugira o que reforçar no material.");
+        linhas.push("(Sabia/domino, Dúvida pontual, Muita dúvida, Chute ou Fácil demais) e as observações que escrevi em cada questão,");
+        linhas.push("e sugira o que reforçar no material.");
         return linhas.join("\n") + "\n";
       }
 
