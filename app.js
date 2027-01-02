@@ -20,6 +20,18 @@ import { firebaseConfig, ALLOWED_EMAIL } from "./config.js";
 import { BLOCOS, ITENS, QUESTOES, CODIGO_ANTIGO_PARA_NOVO } from "./questions.js";
 
 const LETRAS = ["a", "b", "c", "d", "e"];
+// Classificação do acerto: só nas acertadas, depois de conferir, para separar
+// domínio de falso positivo (dúvida, chute ou questão fácil demais).
+const CLASSIFICACOES = [
+  { id: "sabia", rotulo: "Sabia", cor: "#1e7d32" },
+  { id: "duvida", rotulo: "Dúvida", cor: "#e6a817" },
+  { id: "chute", rotulo: "Chute", cor: "#b3261e" },
+  { id: "facil", rotulo: "Fácil demais", cor: "#546e7a" }
+];
+function rotuloClassificacao(id) {
+  const c = CLASSIFICACOES.find((x) => x.id === id);
+  return c ? c.rotulo : null;
+}
 const BLOCO_DO_ITEM = Object.fromEntries(ITENS.map((i) => [i.num, String(i.bloco)]));
 function blocoDaQuestao(q) { return BLOCO_DO_ITEM[q.item] || q.item.split(".")[0]; }
 function nomeBloco(n) { return (BLOCOS[n] && (BLOCOS[n][2] || BLOCOS[n][0])) || `Bloco ${n}`; }
@@ -33,7 +45,7 @@ const syncStatus = document.getElementById("sync-status");
 let auth = null;
 let db = null;
 let usuario = null;
-let estado = {}; // codigo -> {s, c, ok, t}
+let estado = {}; // codigo -> {s, c, ok, t, cls?} (cls só nas acertadas classificadas)
 let montado = false;
 let timerSalvar = null;
 let ultimoHashSalvo = "";
@@ -367,6 +379,44 @@ function montarQuestao(q) {
   return art;
 }
 
+// Botões de classificação do acerto. Um clique salva (campo cls junto ao
+// estado da questão, mesmo salvamento agrupado local+Firebase); clicar na
+// mesma opção desmarca (cls: null, para o merge do Firestore não ressuscitar
+// o valor antigo); clicar em outra troca.
+function montarClassificacao(q) {
+  const bloco = el("div", "classificacao");
+  const titulo = el("p", "classificacao-titulo", "Como foi esse acerto?");
+  titulo.appendChild(el("small", null, "Classifique para separar domínio de falso positivo. Toque de novo na mesma opção para desmarcar."));
+  bloco.appendChild(titulo);
+  const grupo = el("div", "classificacao-botoes");
+  grupo.setAttribute("role", "group");
+  grupo.setAttribute("aria-label", "Classificação do acerto");
+  const botoes = CLASSIFICACOES.map((c) => {
+    const b = el("button", `cls-btn cls-${c.id}`, c.rotulo);
+    b.type = "button";
+    b.setAttribute("aria-pressed", "false");
+    b.addEventListener("click", () => {
+      const atual = estadoQuestao(q).cls || null;
+      definirEstado(q, { cls: atual === c.id ? null : c.id });
+      pintar();
+      atualizarPlacar();
+    });
+    grupo.appendChild(b);
+    return b;
+  });
+  function pintar() {
+    const atual = estadoQuestao(q).cls || null;
+    botoes.forEach((b, i) => {
+      const sel = CLASSIFICACOES[i].id === atual;
+      b.classList.toggle("selecionada", sel);
+      b.setAttribute("aria-pressed", sel ? "true" : "false");
+    });
+  }
+  pintar();
+  bloco.appendChild(grupo);
+  return bloco;
+}
+
 function aplicarEstado(q) {
   const art = document.getElementById(q.ancora);
   if (!art?._partes) return;
@@ -398,6 +448,7 @@ function aplicarEstado(q) {
     texto.innerHTML = md(q.comentario);
     com.appendChild(texto);
     res.appendChild(com);
+    if (st.ok) res.appendChild(montarClassificacao(q));
     resultado.appendChild(res);
   }
 }
@@ -417,6 +468,8 @@ function aplicarEstado(q) {
 
       function calcularEstatisticas() {
         var geral = { total: QUESTOES.length, conferidas: 0, acertos: 0, erros: 0 };
+        var porClassificacao = { semClassificacao: 0 };
+        CLASSIFICACOES.forEach(function (c) { porClassificacao[c.id] = 0; });
         var porBloco = {};
         var porItem = {};
         ITENS.forEach(function (i) { porItem[i.num] = { total: 0, conferidas: 0, acertos: 0, erros: 0 }; });
@@ -432,11 +485,15 @@ function aplicarEstado(q) {
           const st = estadoQuestao(q);
           if (st.c) {
             geral.conferidas++; porBloco[bloco].conferidas++; porItem[q.item].conferidas++;
-            if (st.ok) { geral.acertos++; porBloco[bloco].acertos++; porItem[q.item].acertos++; }
+            if (st.ok) {
+              geral.acertos++; porBloco[bloco].acertos++; porItem[q.item].acertos++;
+              if (st.cls && porClassificacao[st.cls] != null) porClassificacao[st.cls]++;
+              else porClassificacao.semClassificacao++;
+            }
             else { geral.erros++; porBloco[bloco].erros++; porItem[q.item].erros++; }
           }
         });
-        return { geral: geral, porBloco: porBloco, porItem: porItem };
+        return { geral: geral, porBloco: porBloco, porItem: porItem, porClassificacao: porClassificacao };
       }
 
       function pct(acertos, conferidas) {
@@ -457,6 +514,14 @@ function aplicarEstado(q) {
           "<span class=\"erro\">" + g.erros + (g.erros === 1 ? " erro" : " erros") + "</span> · " +
           restantes + (restantes === 1 ? " restante" : " restantes") + " · " +
           "aproveitamento nas conferidas: <strong>" + pct(g.acertos, g.conferidas) + "</strong>";
+        var pc = stats.porClassificacao;
+        document.getElementById("estatisticas-classificacao").innerHTML = g.acertos === 0
+          ? "Classificação dos acertos: nenhuma acertada ainda."
+          : "Classificação dos acertos: " + CLASSIFICACOES.map(function (c) {
+              return "<span class=\"cls-ponto\" style=\"background:" + c.cor + "\"></span>" +
+                c.rotulo + " <strong>" + pc[c.id] + "</strong>";
+            }).join(" · ") +
+            " · sem classificar <strong>" + pc.semClassificacao + "</strong>";
         var html = "<table><thead><tr><th>Bloco</th><th>Conferidas</th><th>Acertos</th><th>Erros</th><th>% acerto</th></tr></thead><tbody>";
         Object.keys(BLOCOS).forEach(function (n) {
           var b = stats.porBloco[n];
@@ -533,6 +598,10 @@ function aplicarEstado(q) {
         linhas.push("Resumo geral: " + g.conferidas + " de " + g.total + " conferidas, " +
           g.acertos + (g.acertos === 1 ? " acerto, " : " acertos, ") + g.erros + (g.erros === 1 ? " erro, " : " erros, ") + (g.total - g.conferidas) +
           " restantes; aproveitamento nas conferidas: " + pct(g.acertos, g.conferidas) + ".");
+        var pc = stats.porClassificacao;
+        linhas.push("Classificação das acertadas: " + CLASSIFICACOES.map(function (c) {
+          return c.rotulo + " " + pc[c.id];
+        }).join(", ") + ", sem classificar " + pc.semClassificacao + ".");
         linhas.push("");
         linhas.push("Por bloco:");
         Object.keys(BLOCOS).forEach(function (n) {
@@ -548,6 +617,7 @@ function aplicarEstado(q) {
           linhas.push("");
           linhas.push("------------------------------------------------------------");
           linhas.push("Questão " + q.codigo + " — item " + q.item + ": " + tituloItem(q.item));
+          if (st.ok) linhas.push("Classificação do acerto: " + (rotuloClassificacao(st.cls) || "sem classificar"));
           linhas.push("");
           linhas.push("Enunciado:");
           linhas.push(textoPuro(q.enunciado));
@@ -575,7 +645,8 @@ function aplicarEstado(q) {
         linhas.push("------------------------------------------------------------");
         linhas.push("Muse, analise minhas questões erradas e acertadas acima: aponte os temas em que estou mais fraco,");
         linhas.push("explique os assuntos que eu não dominei, avalie nas acertadas se o acerto indica domínio ou pode ter sido");
-        linhas.push("questão fácil, eliminação ou chute (falso positivo), e sugira o que reforçar no material.");
+        linhas.push("questão fácil, eliminação ou chute (falso positivo), usando a classificação que marquei em cada acertada");
+        linhas.push("(Sabia, Dúvida, Chute ou Fácil demais), e sugira o que reforçar no material.");
         return linhas.join("\n") + "\n";
       }
 
